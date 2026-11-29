@@ -1,0 +1,14 @@
+{
+  "name": "SIRSEÑAS · Lengua de Señas Boliviana",
+  "short_name": "SIRSEÑAS",
+  "description": "Reconocimiento de 32 palabras de la Lengua de Señas Boliviana con la cámara o un video.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef3f4",
+  "theme_color": "#0b3b47",
+  "icons": [
+    { "src": "/estaticos/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

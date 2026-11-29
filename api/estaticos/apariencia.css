@@ -1,0 +1,535 @@
+/* =========================================================
+   SIRSEÑAS · apariencia (se carga después de estilos.css)
+
+   Diseño pensado primero para el celular:
+   - barra de navegación fija abajo, con iconos (como una app);
+   - cámara a todo el ancho, botón grande y la traducción justo debajo;
+   - ajustes y diagnóstico plegados para no saturar la pantalla;
+   - en tableta y escritorio se recupera la disposición en columnas.
+   Paleta: azul petróleo (marca) + coral (estado en vivo), en tema claro y oscuro.
+   ========================================================= */
+
+:root,
+:root:not([data-tema="oscuro"]) {
+  --fondo: #eef3f4;
+  --texto: #15292e;
+  --texto-fuerte: #0a1b1f;
+  --texto-suave: #48616a;
+  --texto-tenue: #6a8189;
+  --texto-vacio: #9aaeb4;
+  --texto-chip: #24434b;
+  --superficie: #ffffff;
+  --superficie-2: #f5f9fa;
+  --superficie-hover: #e6f3f6;
+  --destacada-ini: #e3f2f6;
+  --borde: #dce7ea;
+  --borde-fuerte: #c2d3d8;
+  --acento: #0e7490;
+  --acento-hover: #0b5f77;
+  --acento-oscuro: #0b5f77;
+  --acento-texto: #0b4f61;
+  --acento-texto-2: #0e7490;
+  --barra-ini: #0e7490;
+  --barra-fin: #22a6c3;
+  --sombra-acento: rgba(14, 116, 144, 0.18);
+  --estado-fondo: #e7eff1;
+  --badge-lstm-fondo: #d8f0f5;
+  --badge-lstm-texto: #0b4f61;
+  --badge-stgcn-fondo: #fde9dc;
+  --badge-stgcn-texto: #9a3412;
+  --barra-app-ini: #0b3b47;
+  --barra-app-fin: #0e6b80;
+
+  --coral: #f97316;
+  --radio: 18px;
+  --radio-chico: 12px;
+  --sombra-tarjeta: 0 1px 2px rgba(10, 27, 31, 0.04), 0 8px 24px rgba(10, 27, 31, 0.06);
+  --alto-nav: 64px;
+}
+
+:root[data-tema="oscuro"] {
+  --fondo: #0a1418;
+  --texto: #dce9ec;
+  --texto-fuerte: #f3fafb;
+  --texto-suave: #9bb3ba;
+  --texto-tenue: #6f8890;
+  --texto-vacio: #4b626a;
+  --texto-chip: #c5dade;
+  --superficie: #11222a;
+  --superficie-2: #0d1b21;
+  --superficie-hover: #16303a;
+  --destacada-ini: #133039;
+  --borde: #1d3540;
+  --borde-fuerte: #2b4b57;
+  --acento: #22a6c3;
+  --acento-hover: #1b8fa9;
+  --acento-oscuro: #0e7490;
+  --acento-texto: #a5e3f0;
+  --acento-texto-2: #5cc6dd;
+  --barra-ini: #0e7490;
+  --barra-fin: #38bdd8;
+  --sombra-acento: rgba(34, 166, 195, 0.22);
+  --sobre-acento: #04161b;
+  --estado-fondo: #16303a;
+  --badge-lstm-fondo: #0f3d4a;
+  --badge-lstm-texto: #a5e3f0;
+  --badge-stgcn-fondo: #43200d;
+  --badge-stgcn-texto: #fdba8c;
+  --barra-app-ini: #071a20;
+  --barra-app-fin: #0c3340;
+
+  --sombra-tarjeta: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Base ---------- */
+body {
+  font-family: "Inter", "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
+  background:
+    radial-gradient(1200px 500px at 100% -10%, var(--destacada-ini), transparent 60%),
+    var(--fondo);
+  background-attachment: fixed;
+  -webkit-tap-highlight-color: transparent;
+}
+.texto-corto,
+.etiqueta-arrastre .texto-corto { display: none; }
+/* Sin video elegido, el reproductor vacío no ocupa espacio */
+#vistaPrevia:not([src]) { display: none; }
+
+/* ---------- Barra superior ---------- */
+.barra-app {
+  padding-top: env(safe-area-inset-top);
+  background: linear-gradient(115deg, var(--barra-app-ini), var(--barra-app-fin));
+  box-shadow: 0 6px 24px rgba(7, 26, 32, 0.28);
+}
+.logo-marca {
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.16);
+}
+.nombre-sistema { letter-spacing: 0.12em; }
+.icono-pestana {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.22em;
+  margin-right: 0.35rem;
+}
+.barra-app .pestana { border-radius: 999px; padding: 0.5rem 1rem; }
+.barra-app .pestana.activa {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--barra-app-ini);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+:root[data-tema="oscuro"] .barra-app .pestana.activa { background: var(--acento); border-color: var(--acento); color: #04161b; }
+
+/* ---------- Títulos de módulo y fichas ---------- */
+.titulo-modulo h1 { letter-spacing: -0.01em; }
+.ficha { padding: 0.3rem 0.8rem; font-weight: 600; }
+
+/* ---------- Tarjetas ---------- */
+.tarjeta,
+:root:not([data-tema="oscuro"]) .tarjeta {
+  border-radius: var(--radio);
+  border: 1px solid var(--borde);
+  box-shadow: var(--sombra-tarjeta);
+}
+.cabecera-resultado h2 { font-size: 1.1rem; letter-spacing: -0.01em; }
+
+/* ---------- Botones ---------- */
+.boton-primario {
+  border-radius: var(--radio-chico);
+  background: linear-gradient(135deg, var(--acento), var(--barra-fin));
+  box-shadow: 0 6px 16px var(--sombra-acento);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  min-height: 46px;
+  transition: transform 0.12s, box-shadow 0.2s, filter 0.2s;
+}
+.boton-primario:hover:not(:disabled) { filter: brightness(1.06); background: linear-gradient(135deg, var(--acento), var(--barra-fin)); }
+.boton-primario:active:not(:disabled) { transform: scale(0.98); }
+.boton-primario:disabled { box-shadow: none; }
+.boton-secundario {
+  border-radius: var(--radio-chico);
+  min-height: 42px;
+  font-weight: 600;
+  background: var(--superficie);
+}
+.boton-secundario:hover { border-color: var(--acento); color: var(--acento-texto-2); }
+
+/* ---------- Selectores y campos ---------- */
+.control-select,
+.campo-firmante input,
+.fila-correccion input {
+  border-radius: var(--radio-chico);
+  min-height: 44px;
+}
+.envoltorio-control label { font-size: 0.85rem; color: var(--texto-suave); }
+
+/* ---------- Interruptores (los checkbox se ven como switches) ---------- */
+.interruptor-voz {
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radio-chico);
+  border-color: var(--borde);
+  background: var(--superficie-2);
+  color: var(--texto);
+  font-weight: 500;
+}
+.interruptor-voz span { flex: 1; }
+.interruptor-voz input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 2.75rem;
+  height: 1.6rem;
+  margin: 0;
+  border-radius: 999px;
+  background: var(--borde-fuerte) radial-gradient(circle, #fff 0.52rem, transparent 0.56rem) no-repeat 0 0 / 1.6rem 1.6rem;
+  transition: background-color 0.2s, background-position 0.2s;
+  cursor: pointer;
+}
+.interruptor-voz input[type="checkbox"]:checked {
+  background-color: var(--acento);
+  background-position: 1.15rem 0;
+}
+.interruptor-voz input[type="checkbox"]:focus-visible { outline: 3px solid var(--sombra-acento); outline-offset: 2px; }
+.interruptor-voz input[type="checkbox"]:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ---------- Campos con etiqueta (firmante, palabra nueva, meta) ---------- */
+.campo-firmante {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.45rem 0.85rem 0.5rem;
+  border-radius: var(--radio-chico);
+  border-color: var(--borde-fuerte);
+  background: var(--superficie);
+  width: 100%;
+}
+.campo-firmante > span { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.02em; color: var(--texto-tenue); }
+.campo-firmante input { min-height: 1.9rem; font-size: 1rem; }
+.campo-firmante:focus-within { border-color: var(--acento); box-shadow: 0 0 0 3px var(--sombra-acento); }
+.pie-interior strong { color: var(--texto-fuerte); }
+body.modo-palabras .acciones-camara { grid-template-columns: 1fr; }
+
+/* ---------- Secciones plegables ---------- */
+.plegable {
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-chico);
+  background: var(--superficie-2);
+}
+.plegable > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.75rem 0.95rem;
+  font-weight: 650;
+  font-size: 0.92rem;
+  color: var(--texto);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+}
+.plegable > summary::-webkit-details-marker { display: none; }
+.plegable > summary::after {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid var(--texto-tenue);
+  border-bottom: 2px solid var(--texto-tenue);
+  transform: rotate(45deg);
+  transition: transform 0.2s;
+  margin-right: 0.2rem;
+}
+.plegable[open] > summary::after { transform: rotate(-135deg); }
+.plegable > :not(summary) { margin: 0 0.75rem 0.75rem; }
+.contenido-plegable { display: grid; gap: 0.5rem; }
+.plegable .interruptor-voz { background: var(--superficie); }
+.plegable .indicadores-camara { background: var(--superficie); }
+.nota-plegable { margin-top: 0.75rem; }
+.nota-plegable .nota-confianza { margin-top: 0; }
+
+/* ---------- Cámara ---------- */
+.marco-camara {
+  border-radius: var(--radio);
+  border: none;
+  background: #050d10;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+.aviso-camara { color: #9bb3ba; }
+.estado-vivo { backdrop-filter: blur(6px); background: rgba(5, 13, 16, 0.62); }
+.estado-vivo.senando::before { background: var(--coral); box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.3); }
+.acciones-camara { display: grid; grid-template-columns: 1fr; gap: 0.5rem; }
+
+/* ---------- Traducción ---------- */
+.transcripcion-vivo .chip { border-radius: 999px; font-weight: 600; }
+.palabra-destacada { letter-spacing: -0.01em; }
+
+/* ---------- Diccionario ---------- */
+.boton-sena { padding: 0.4rem 0.9rem; font-weight: 500; }
+.marco-ejemplo { border-radius: var(--radio-chico); overflow: hidden; }
+
+/* ---------- Subir video ---------- */
+.zona-arrastre {
+  border-radius: var(--radio);
+  border: 2px dashed var(--borde-fuerte);
+  background: var(--superficie-2);
+}
+.zona-arrastre:hover,
+.zona-arrastre.activa { border-color: var(--acento); background: var(--superficie-hover); }
+.etiqueta-arrastre { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+.icono-subida {
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0.55rem;
+  border-radius: 14px;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  background: linear-gradient(135deg, var(--acento), var(--barra-fin));
+  box-shadow: 0 6px 16px var(--sombra-acento);
+  margin-bottom: 0.35rem;
+}
+#vistaPrevia { border-radius: var(--radio-chico); }
+
+/* ---------- Diálogo ---------- */
+.dialogo-caja { border-radius: var(--radio); }
+
+/* =========================================================
+   Celular y tableta vertical (hasta 760 px)
+   ========================================================= */
+@media (max-width: 760px) {
+  body { padding-bottom: calc(var(--alto-nav) + env(safe-area-inset-bottom)); }
+  .texto-largo,
+  .etiqueta-arrastre .texto-largo { display: none; }
+  .texto-corto { display: inline; }
+  .etiqueta-arrastre .texto-corto { display: block; }
+
+  /* Barra superior compacta */
+  .barra-app-interior { padding: 0.55rem 0.9rem; gap: 0.5rem; flex-wrap: nowrap; }
+  .logo-marca { width: 36px; height: 36px; border-radius: 11px; }
+  .subtitulo-sistema { display: none; }
+  .nombre-sistema { font-size: 1rem; }
+  .acciones-barra { gap: 0.4rem; }
+  .estado-sistema { padding: 0.3rem 0.6rem; font-size: 0.72rem; }
+  .barra-app .boton-tema { padding: 0; width: 38px; height: 38px; justify-content: center; border-radius: 50%; }
+  .boton-tema .texto-tema { display: none; }
+
+  /* Navegación abajo, como una app */
+  .barra-app .pestanas {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    height: calc(var(--alto-nav) + env(safe-area-inset-bottom));
+    padding: 0.35rem 0.5rem env(safe-area-inset-bottom);
+    background: color-mix(in srgb, var(--superficie) 88%, transparent);
+    backdrop-filter: blur(14px) saturate(1.4);
+    -webkit-backdrop-filter: blur(14px) saturate(1.4);
+    border-top: 1px solid var(--borde);
+    box-shadow: 0 -6px 20px rgba(10, 27, 31, 0.08);
+  }
+  .barra-app .pestana,
+  .barra-app .pestana:hover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.15rem;
+    padding: 0.25rem 0.25rem;
+    border: none;
+    border-radius: 14px;
+    background: transparent;
+    color: var(--texto-tenue);
+    font-size: 0.72rem;
+    font-weight: 600;
+    box-shadow: none;
+  }
+  .barra-app .pestana .icono-pestana {
+    width: 2.9rem;
+    height: 1.85rem;
+    padding: 0.28rem 0;
+    margin: 0;
+    border-radius: 999px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .barra-app .pestana.activa,
+  :root[data-tema="oscuro"] .barra-app .pestana.activa {
+    background: transparent;
+    box-shadow: none;
+    color: var(--acento-texto-2);
+  }
+  .barra-app .pestana.activa .icono-pestana { background: var(--destacada-ini); color: var(--acento-texto-2); }
+
+  /* Contenido */
+  .contenedor { padding: 1rem 0.75rem 1.5rem; gap: 0.9rem; }
+  .titulo-modulo { padding: 0.1rem 0.25rem 0; gap: 0.5rem; }
+  .titulo-modulo h1 { font-size: 1.3rem; }
+  .titulo-modulo p { font-size: 0.86rem; line-height: 1.45; }
+  .ficha { font-size: 0.74rem; }
+  .tarjeta { padding: 1rem; }
+  .disposicion-camara, .disposicion-video { gap: 0.9rem; grid-template-columns: minmax(0, 1fr); }
+  /* Las columnas no crecen por textos largos (p. ej. las opciones de los selectores) */
+  .cuadricula-vista, .cuadricula-camara { grid-template-columns: minmax(0, 1fr); }
+  .disposicion-camara > *, .disposicion-video > *, .cuadricula-vista > *, .controles > *,
+  .contenido-plegable > * { min-width: 0; }
+  .control-select { width: 100%; max-width: 100%; text-overflow: ellipsis; }
+  .plegable { width: 100%; }
+  #modoCamara > .tarjeta + .tarjeta, #modoVideo > .tarjeta + .tarjeta, #seccionDiccionario { margin-top: 0; }
+
+  /* Campos de 16 px: el celular no hace zoom al escribir */
+  input, select, textarea, .control-select { font-size: 16px; }
+
+  /* Cámara a todo el ancho, ocupando buena parte de la pantalla */
+  .tarjeta-camara { padding: 0.6rem; }
+  .cuadricula-camara { gap: 0.75rem; }
+  .marco-camara { aspect-ratio: 3 / 4; max-height: 50vh; max-height: 50svh; border-radius: 14px; }
+  .tarjeta-camara .controles { width: auto; gap: 0.6rem; padding: 0 0.15rem 0.25rem; }
+  .acciones-camara { grid-template-columns: 1.6fr 1fr; }
+  .acciones-camara .boton-primario { min-height: 52px; font-size: 1rem; }
+  .acciones-camara .boton-secundario { min-height: 52px; font-size: 0.85rem; line-height: 1.2; }
+  .tarjeta-camara .envoltorio-control { flex-direction: row; align-items: center; gap: 0.6rem; }
+  .tarjeta-camara .envoltorio-control label { flex: none; }
+  .tarjeta-camara .envoltorio-control .control-select { flex: 1; min-width: 0; }
+  .contenido-plegable .envoltorio-control { flex-direction: column; align-items: stretch; }
+  .indicadores-camara { grid-template-columns: 1fr 1fr; font-size: 0.78rem; }
+  .tarjeta-camara .ayuda { font-size: 0.8rem; }
+
+  /* Traducción: palabras grandes y fáciles de leer */
+  .tarjeta-traduccion .palabra-destacada { font-size: 2rem; }
+  .transcripcion-vivo .chip { font-size: 1rem; padding: 0.4rem 0.85rem; }
+  .cabecera-resultado { gap: 0.4rem; flex-wrap: wrap; }
+
+  /* Evaluación y palabras nuevas */
+  .opciones-muestras, .opciones-guiado { grid-template-columns: 1fr; }
+  .fila-exportar { display: grid; grid-template-columns: 1fr; gap: 0.5rem; }
+  .fila-exportar .boton-secundario { width: 100%; }
+  .tabla-vivo-contenedor { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+  /* Diccionario */
+  .botones-senas { max-height: 210px; }
+  .velocidades .boton-secundario { min-height: 38px; }
+
+  /* Subir video */
+  .zona-arrastre { padding: 1.75rem 1rem; }
+  .cuadricula-vista { grid-template-columns: 1fr; }
+  .tarjeta-subida .controles { width: auto; display: grid; grid-template-columns: 1.6fr 1fr; gap: 0.6rem; }
+  .tarjeta-subida .controles .envoltorio-control { grid-column: 1 / -1; }
+  .tarjeta-subida .controles .boton-primario { min-height: 52px; font-size: 1rem; }
+
+  /* Diálogo como hoja inferior */
+  .dialogo-turno { align-items: flex-end; }
+  .dialogo-caja {
+    width: 100%;
+    max-width: none;
+    border-radius: 22px 22px 0 0;
+    padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  }
+
+  /* Pie discreto */
+  .pie-app { margin-top: 0; }
+  .pie-interior { justify-content: center; text-align: center; font-size: 0.72rem; padding: 0.75rem 1rem 1rem; }
+  .pie-interior > span:nth-child(2) { display: none; }
+}
+
+/* Pantallas muy angostas */
+@media (max-width: 360px) {
+  .estado-sistema .texto-estado { display: none; }
+  .acciones-camara { grid-template-columns: 1fr; }
+}
+
+/* Celular en horizontal: la cámara no tapa toda la pantalla */
+@media (max-width: 960px) and (orientation: landscape) and (max-height: 500px) {
+  .marco-camara { aspect-ratio: 4 / 3; max-height: 78vh; }
+}
+
+/* =========================================================
+   Tableta y escritorio
+   ========================================================= */
+@media (min-width: 761px) {
+  .acciones-camara { grid-template-columns: 1fr 1fr; }
+  .contenido-plegable { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+  .contenido-plegable .envoltorio-control { grid-column: 1 / -1; }
+}
+/* Tableta: cámara y controles lado a lado, con los botones apilados */
+@media (min-width: 761px) and (max-width: 1099px) {
+  .cuadricula-camara { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+  .tarjeta-camara .controles { width: auto; }
+  .acciones-camara { grid-template-columns: 1fr; }
+  .contenido-plegable { grid-template-columns: 1fr; }
+}
+@media (min-width: 1100px) {
+  .tarjeta-camara .controles .acciones-camara,
+  .tarjeta-camara .controles .plegable { grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+/* =========================================================
+   Subtítulos sobre la cámara (últimas palabras traducidas)
+   ========================================================= */
+.subtitulos-camara {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25rem 0.6rem;
+  padding: 2.25rem 0.9rem 0.8rem;
+  background: linear-gradient(to top, rgba(3, 10, 12, 0.88), rgba(3, 10, 12, 0.55) 55%, transparent);
+  color: #fff;
+  text-align: center;
+  pointer-events: none;
+  text-transform: capitalize;
+}
+.subtitulos-camara[hidden] { display: none; }
+.sub-anterior {
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.72);
+}
+.sub-actual {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+.sub-actual small {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  text-shadow: none;
+}
+.sub-actual.provisional { opacity: 0.6; font-style: italic; }
+.sub-actual.nueva { animation: subtitulo-entra 0.35s ease-out; }
+.sub-actual.nueva:not(.provisional) small { background: var(--coral); }
+@keyframes subtitulo-entra {
+  from { transform: translateY(10px) scale(0.92); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@media (min-width: 761px) {
+  .sub-actual { font-size: 2.2rem; }
+}

@@ -541,6 +541,9 @@ botonAnalizar.addEventListener("click", async () => {
     boton.querySelector(".icono-tema").textContent = oscuro ? "☀️" : "🌙";
     boton.querySelector(".texto-tema").textContent = oscuro ? "Modo claro" : "Modo oscuro";
     boton.title = oscuro ? "Cambiar al tema claro" : "Cambiar al tema oscuro";
+    // Color de la barra de estado del celular, igual a la barra de la aplicación
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = oscuro ? "#0a1418" : "#0b3b47";
   }
 
   boton.addEventListener("click", () => {

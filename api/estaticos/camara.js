@@ -269,11 +269,9 @@
   // ---------------------------------------------------------------------
   // Modo "una seña por pausa"
   // ---------------------------------------------------------------------
+  // Siempre activo: el control ya no se muestra en la interfaz (se ignora lo guardado antes).
   const interruptorPausa = document.getElementById("interruptorPausa");
-  try {
-    const guardado = localStorage.getItem("unaSenaPorPausa");
-    if (guardado) interruptorPausa.checked = guardado === "si";
-  } catch (e) { /* sin almacenamiento */ }
+  interruptorPausa.checked = true;
 
   interruptorPausa.addEventListener("change", async () => {
     try { localStorage.setItem("unaSenaPorPausa", interruptorPausa.checked ? "si" : "no"); } catch (e) { /* sin almacenamiento */ }
@@ -309,8 +307,35 @@
     return `<div class="transcripcion-vivo">${chips}</div>`;
   }
 
+  // Subtítulos sobre la cámara: las últimas palabras traducidas, para no tener que bajar a la
+  // tarjeta de la traducción (sobre todo en el celular). La más reciente va grande.
+  const subtitulos = document.getElementById("subtitulosCamara");
+  let ultimaClaveSubtitulo = null;
+
+  function pintarSubtitulos(m) {
+    if (!subtitulos) return;
+    const lista = m ? (estado[m]?.transcripcion ?? []) : [];
+    if (!lista.length) {
+      subtitulos.hidden = true;
+      subtitulos.innerHTML = "";
+      ultimaClaveSubtitulo = null;
+      return;
+    }
+    const ultimas = lista.slice(-4);
+    const ultima = ultimas[ultimas.length - 1];
+    const clave = claveOcurrencia(ultima) + (ultima.provisional ? "?" : "");
+    const anteriores = ultimas.slice(0, -1).filter((o) => !o.provisional)
+      .map((o) => `<span class="sub-anterior">${escapar(visible(o.palabra))}</span>`).join("");
+    subtitulos.innerHTML = `${anteriores}<span class="sub-actual${ultima.provisional ? " provisional" : ""}` +
+      `${clave !== ultimaClaveSubtitulo ? " nueva" : ""}">${escapar(visible(ultima.palabra))}` +
+      `<small>${pct(ultima.confianza)}</small></span>`;
+    ultimaClaveSubtitulo = clave;
+    subtitulos.hidden = false;
+  }
+
   function renderizar() {
     if (document.body.classList.contains("modo-palabras")) {
+      pintarSubtitulos(null);
       // Captura de palabras nuevas: solo el estado de la seña, sin modelos ni traducción
       columnas.className = "columnas-resultados";
       columnas.innerHTML = `<div class="columna-modelo"><div class="tarjeta-destacada">
@@ -331,6 +356,7 @@
         <h3>Traducción</h3>
         ${htmlTranscripcion(m)}
       </div>`).join("");
+    pintarSubtitulos(modelos[0]);
   }
 
   function dibujarPuntos(puntos) {
@@ -480,10 +506,9 @@
   let delegadoNavegador = null;       // "GPU" o "CPU"
   let ultimoTsDeteccion = 0;
 
-  try {
-    const guardado = localStorage.getItem("deteccionManos");
-    if (guardado) selectorDeteccion.value = guardado;
-  } catch (e) { /* sin almacenamiento */ }
+  // Detección en el navegador por defecto (el selector ya no se muestra); si no se puede cargar
+  // MediaPipe web, prepararDeteccion() pasa sola al servidor.
+  selectorDeteccion.value = "navegador";
 
   const detectaNavegador = () => selectorDeteccion.value === "navegador" && landmarker !== null;
 
