@@ -1,0 +1,19 @@
+# Entorno y cachés
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datos pesados o de personas (se distribuyen aparte, en el paquete de Colab)
+datos/corpus/videos/
+capturas/
+trabajo/
+modelos_respaldo/
+colab/paquete/
+# Muestras de la cámara: coordenadas de personas (no se versionan; van en el paquete de Colab)
+datos/camara/
+
+# Documentos de la tesis (se entregan aparte) y configuración local
+documentacion_tesis/
+.claude/
+*.md

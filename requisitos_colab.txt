@@ -1,0 +1,13 @@
+# Versiones fijas del ENTRENAMIENTO. Las instala el cuaderno de Colab y son las mismas del entorno
+# local (requisitos.txt), así el modelo entrenado en Colab y el que se entrene en tu equipo salen
+# del mismo software. Requiere Python 3.12 o posterior (Colab lo trae).
+tensorflow==2.21.0
+keras==3.15.1
+mediapipe==1.2.3
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.1.1
+matplotlib==3.11.2
+opencv-python==5.1.0.95
+h5py==3.14.0

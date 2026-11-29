@@ -1,0 +1,11 @@
+{
+ "lstm": "lstm",
+ "st_gcn": "stgcn",
+ "criterio": "mejor val_accuracy (validación), no la prueba ciega",
+ "val_accuracy": {
+  "lstm_manos": 0.7843642830848694,
+  "lstm": 0.8230240345001221,
+  "lstm_mejorada": 0.8195876479148865,
+  "stgcn": 0.7654638886451721
+ }
+}

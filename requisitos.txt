@@ -1,0 +1,10 @@
+# Entorno local de SIRSEÑAS (Python 3.12). Se instala con instalar.ps1.
+# Entrenamiento: las mismas versiones que Colab
+-r requisitos_colab.txt
+# Prototipo web
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+# Pruebas automáticas
+pytest==9.2.0
+httpx2==2.16.2

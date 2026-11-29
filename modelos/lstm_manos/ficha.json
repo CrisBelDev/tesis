@@ -1,0 +1,65 @@
+{
+ "experimento": "lstm_manos",
+ "descripcion": "LSTM Bidireccional, solo manos",
+ "tipo": "lstm",
+ "clases": [
+  "ayudar",
+  "buenas tardes",
+  "buenos dias",
+  "cerca",
+  "chau",
+  "claro",
+  "cocinar",
+  "comer",
+  "comprar",
+  "dormir",
+  "escribir",
+  "esposa",
+  "esposo",
+  "falso",
+  "familia",
+  "hola",
+  "hospital",
+  "ir",
+  "lo siento",
+  "mama",
+  "no",
+  "nombre",
+  "oscuro",
+  "papa",
+  "porfavor",
+  "practicar",
+  "puedo",
+  "si",
+  "te amo",
+  "verdad",
+  "gracias",
+  "lejos"
+ ],
+ "entrenamiento": {
+  "mejor_epoca": 28,
+  "mejor_val_accuracy": 0.7843642830848694,
+  "parametros": 447648,
+  "duracion": "0h 15m 03s",
+  "tf": "2.21.0",
+  "gpu": true
+ },
+ "prueba_ciega": {
+  "exactitud_video": 0.8029739776951673,
+  "aciertos": 216,
+  "videos": 269,
+  "f1_macro_video": 0.8012585252013564,
+  "p_binomial_80": 0.48785334490698873
+ },
+ "en_vivo": {
+  "exactitud": 1.0,
+  "aciertos": 171,
+  "muestras": 171
+ },
+ "persona_nueva": {
+  "exactitud": 0.7058823529411765,
+  "aciertos": 12,
+  "muestras": 17
+ },
+ "exportado": "2026-11-29T21:52:02"
+}

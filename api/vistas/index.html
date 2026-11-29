@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIRSEÑAS · Sistema de Reconocimiento de Lengua de Señas Boliviana</title>
+  <script>
+    // Aplica el tema guardado antes de pintar la página (claro por defecto).
+    try {
+      if (localStorage.getItem("tema") === "oscuro") document.documentElement.dataset.tema = "oscuro";
+    } catch (e) { /* sin almacenamiento: tema claro */ }
+  </script>
+  <link rel="stylesheet" href="/estaticos/estilos.css?v=9.9" />
+</head>
+<body>
+  <header class="barra-app">
+    <div class="barra-app-interior">
+      <div class="marca">
+        <div class="logo-marca" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 17V7.5a1.8 1.8 0 0 1 3.6 0V15"/><path d="M13.6 14V5.5a1.8 1.8 0 0 1 3.6 0V14"/>
+            <path d="M17.2 14V7a1.8 1.8 0 0 1 3.6 0v8"/><path d="M20.8 15v-3.5a1.8 1.8 0 0 1 3.6 0V18a9 9 0 0 1-9 9h-1.2a8 8 0 0 1-6.3-3.1L4.5 19a1.9 1.9 0 0 1 2.9-2.4L10 19"/>
+          </svg>
+        </div>
+        <div class="textos-marca">
+          <span class="nombre-sistema">SIRSEÑAS</span>
+          <span class="subtitulo-sistema">Sistema de Reconocimiento de Lengua de Señas Boliviana</span>
+        </div>
+      </div>
+
+      <nav class="pestanas" role="tablist" aria-label="Módulos del sistema">
+        <button type="button" class="pestana activa" role="tab" aria-selected="true" data-modo="video">
+          <span aria-hidden="true">🎞️</span> Análisis de video
+        </button>
+        <button type="button" class="pestana" role="tab" aria-selected="false" data-modo="camara">
+          <span aria-hidden="true">📷</span> Traducción en vivo
+        </button>
+        <button type="button" class="pestana" role="tab" aria-selected="false" data-modo="palabras"
+                title="Registrar señas de palabras que no están en el vocabulario (el modelo no predice)">
+          <span aria-hidden="true">📼</span> Palabras nuevas
+        </button>
+      </nav>
+
+      <div class="acciones-barra">
+        <span id="estadoSistema" class="estado-sistema" title="Estado del servidor y de los modelos">
+          <span class="punto-estado"></span><span class="texto-estado">Conectando…</span>
+        </span>
+        <button id="botonTema" class="boton-tema" type="button" aria-label="Cambiar tema de color">
+          <span class="icono-tema" aria-hidden="true">🌙</span>
+          <span class="texto-tema">Modo oscuro</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="titulo-modulo" data-modo="video">
+      <div>
+        <h1>Análisis de video</h1>
+        <p>Sube un video con una o varias señas y obtén las palabras reconocidas, su confianza y la verificación por palabra.</p>
+      </div>
+      <div class="ficha-modelos">
+        <span class="ficha"><strong class="num-palabras">32</strong> palabras</span>
+        <span class="ficha lstm">LSTM <strong data-exactitud="lstm">—</strong></span>
+        <span class="ficha stgcn">ST-GCN <strong data-exactitud="st_gcn">—</strong></span>
+      </div>
+    </section>
+
+    <section class="titulo-modulo" data-modo="palabras" hidden>
+      <div>
+        <h1>Palabras nuevas</h1>
+        <p>Graba señas de palabras que aún no están en el vocabulario. El modelo no las reconoce: solo se guardan para entrenarlo más adelante.</p>
+      </div>
+    </section>
+
+    <section class="titulo-modulo" data-modo="camara" hidden>
+      <div>
+        <h1>Traducción en vivo</h1>
+        <p>Realiza las señas frente a la cámara: el sistema las traduce en tiempo real y te permite evaluar cada resultado.</p>
+      </div>
+      <div class="ficha-modelos">
+        <span class="ficha"><strong class="num-palabras">32</strong> palabras</span>
+        <span class="ficha lstm">LSTM <strong data-exactitud="lstm">—</strong></span>
+        <span class="ficha stgcn">ST-GCN <strong data-exactitud="st_gcn">—</strong></span>
+      </div>
+    </section>
+
+    <!-- ===================== Modo: cámara en tiempo real ===================== -->
+    <div id="modoCamara" class="disposicion-camara" hidden>
+      <section class="tarjeta tarjeta-camara">
+        <div class="cuadricula-vista cuadricula-camara">
+          <div class="marco-camara">
+            <video id="videoCamara" autoplay muted playsinline></video>
+            <canvas id="lienzoPuntos"></canvas>
+            <div id="avisoCamara" class="aviso-camara">La cámara está apagada</div>
+            <span id="estadoVivo" class="estado-vivo" hidden></span>
+            <div id="avisoPausa" class="aviso-pausa" hidden>⏸ Cámara en pausa · evalúa la seña</div>
+          </div>
+
+          <div class="controles">
+            <div class="envoltorio-control">
+              <label for="selectorModeloCamara"><strong>Modelo:</strong></label>
+              <select id="selectorModeloCamara" class="control-select">
+                <option value="lstm" selected>LSTM Bidireccional</option>
+                <option value="st_gcn">ST-GCN Espaciotemporal (grafo)</option>
+                <option value="comparacion">Comparar ambos modelos</option>
+              </select>
+            </div>
+
+            <div class="envoltorio-control">
+              <label for="selectorDeteccion"><strong>Detección de manos:</strong></label>
+              <select id="selectorDeteccion" class="control-select">
+                <option value="navegador" selected>En el navegador (GPU, más rápida)</option>
+                <option value="servidor">En el servidor (configuración del entrenamiento)</option>
+              </select>
+            </div>
+
+            <button id="botonCamara" class="boton-primario" type="button">Iniciar cámara</button>
+            <button id="botonLimpiarCamara" class="boton-secundario" type="button">Limpiar traducción</button>
+
+            <label class="interruptor-voz" title="Lee en voz alta cada palabra cuando se confirma">
+              <input id="interruptorVoz" type="checkbox" />
+              <span>🔊 Leer en voz alta</span>
+            </label>
+
+            <label class="interruptor-voz" title="Traduce una sola palabra entre dos pausas (manos abajo). Evita que el movimiento de bajar las manos se traduzca como otra palabra.">
+              <input id="interruptorPausa" type="checkbox" checked />
+              <span>✋ Una seña por pausa</span>
+            </label>
+
+            <label class="interruptor-voz" title="Al confirmar cada seña la cámara se pausa para que indiques si el modelo acertó; los resultados se acumulan abajo.">
+              <input id="interruptorEvaluacion" type="checkbox" />
+              <span>🧪 Modo evaluación</span>
+            </label>
+
+            <div class="indicadores-camara">
+              <span title="Cuadros por segundo que entrega la cámara al navegador">Cámara: <strong id="indFpsCamara">—</strong></span>
+              <span title="Cuadros por segundo en que se detectan las manos con MediaPipe">Procesados: <strong id="indFps">—</strong></span>
+              <span title="Dónde corre MediaPipe">Detector: <strong id="indDetector">—</strong></span>
+              <span>Manos: <strong id="indManos">—</strong></span>
+              <span title="Rostro y hombros detectados (MediaPipe Pose); se guardan en las muestras como referencia">Rostro y hombros: <strong id="indCuerpo">—</strong></span>
+              <span>Latencia: <strong id="indLatencia">—</strong></span>
+              <span>Ventanas: <strong id="indVentanas">0</strong></span>
+              <span title="Cuadros que el navegador no envió porque el servidor seguía ocupado">Omitidos: <strong id="indOmitidos">0 %</strong></span>
+              <div id="diagnosticoFps" class="diagnostico-fps" hidden></div>
+            </div>
+            <p class="ayuda">
+              Colócate de frente, con las manos y el torso dentro del encuadre y buena iluminación.
+              Haz cada seña completa y baja las manos un momento entre una seña y otra.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="tarjeta tarjeta-traduccion">
+        <div class="cabecera-resultado">
+          <h2 id="tituloTraduccion">Traducción en tiempo real</h2>
+          <span id="chipGuiado" class="etiqueta-estado" hidden></span>
+          <span id="indicadorCamara" class="etiqueta-estado en-espera">Cámara apagada</span>
+        </div>
+        <div id="panelEvaluacionVivo" class="panel-evaluacion-vivo" hidden></div>
+        <div id="columnasCamara" class="columnas-resultados"></div>
+        <p class="nota-confianza">
+          El sistema evalúa los últimos 30 cuadros (1 segundo) cada 10 cuadros, con el mismo
+          procesamiento que el análisis de video. Una palabra se agrega a la traducción cuando supera
+          la confianza mínima en al menos 2 ventanas seguidas; las palabras con borde punteado todavía
+          pueden confirmarse o descartarse con la siguiente ventana.
+          Con <strong>Una seña por pausa</strong>, entre dos pausas (manos abajo) se traduce solo la palabra con
+          más evidencia y se confirma al bajar las manos; así el movimiento de bajarlas no se traduce como otra
+          palabra. Desactívalo para encadenar señas sin pausas, igual que en el análisis de video.
+        </p>
+        <div id="errorCamara" class="caja-error" hidden></div>
+      </section>
+
+      <section class="tarjeta" id="seccionEvaluacionVivo" hidden>
+        <div class="cabecera-resultado">
+          <h2 id="tituloEvaluacion">Evaluación en vivo</h2>
+          <span class="etiqueta-estado en-espera" id="contadorEvaluaciones">0 señas</span>
+        </div>
+        <p class="ayuda">
+          Cada seña se graba desde que aparece una mano hasta que bajas las manos; entonces el modelo la
+          clasifica completa y la cámara se pausa para que indiques si acertó. Si no reconoció tu seña, usa «No reconoció mi seña». Los resultados se guardan en este
+          navegador hasta que reinicies la evaluación.
+        </p>
+        <div class="opciones-muestras">
+          <label class="interruptor-voz" title="Guarda los landmarks (30 fps, formato del entrenamiento) de cada seña evaluada en datos/retroalimentacion/">
+            <input id="interruptorGuardarMuestras" type="checkbox" checked />
+            <span>💾 Guardar muestras para retroalimentación</span>
+          </label>
+          <label class="interruptor-voz" title="Guarda también el video de la seña (.webm) para volver a extraer los landmarks en el futuro">
+            <input id="interruptorGuardarVideo" type="checkbox" checked />
+            <span>🎥 Incluir el video de la seña</span>
+          </label>
+          <label class="campo-firmante" title="Código de la persona que realiza las señas; sirve para separar firmantes al reentrenar">
+            <span>Firmante</span>
+            <input id="codigoFirmante" type="text" maxlength="40" placeholder="p. ej. F01" autocomplete="off" />
+          </label>
+          <label class="campo-firmante" title="Personas que se turnan; al cumplir la meta se pasa a la siguiente">
+            <span>Turno de firmantes</span>
+            <input id="listaFirmantes" type="text" maxlength="200" placeholder="firmante1, firmante2" autocomplete="off" />
+          </label>
+        </div>
+        <div class="opciones-guiado" id="bloqueGuiado">
+          <label class="interruptor-voz" title="Eliges la seña que vas a repetir y cada seña confirmada se guarda con esa etiqueta, sin pausar la cámara">
+            <input id="interruptorGuiado" type="checkbox" />
+            <span>⚡ Grabación guiada (guarda sin pausar)</span>
+          </label>
+          <label class="campo-firmante">
+            <span>Seña a grabar</span>
+            <input id="senaObjetivo" type="text" list="listaSenasObjetivo" maxlength="40" placeholder="p. ej. mamá" autocomplete="off" />
+          </label>
+          <datalist id="listaSenasObjetivo"></datalist>
+          <label class="campo-firmante">
+            <span>Meta</span>
+            <input id="metaRepeticiones" type="number" min="1" max="200" value="20" />
+          </label>
+        </div>
+        <p id="progresoGuiado" class="estado-muestras" hidden></p>
+        <p class="ayuda solo-palabras">
+          Escribe la palabra nueva y tu código de firmante, inicia la cámara y repite la seña. Cada vez que
+          bajas las manos se guarda una muestra (suena un pitido). El modelo no intenta reconocerla.
+          Si una repetición salió mal, pulsa «Descartar la última» o la tecla D.
+        </p>
+        <div class="opciones-guiado" id="bloqueCaptura">
+          <label class="interruptor-voz" title="Para palabras que no están en el vocabulario: el modelo no predice; cada seña se guarda en datos/palabras_nuevas/">
+            <input id="interruptorCaptura" type="checkbox" />
+            <span>📼 Capturar palabra nueva (sin predicción)</span>
+          </label>
+          <label class="campo-firmante">
+            <span>Palabra nueva</span>
+            <input id="palabraNueva" type="text" maxlength="40" placeholder="p. ej. lejos" autocomplete="off" />
+          </label>
+          <label class="campo-firmante">
+            <span>Meta</span>
+            <input id="metaCaptura" type="number" min="1" max="500" value="40" />
+          </label>
+        </div>
+        <p id="progresoCaptura" class="estado-muestras" hidden></p>
+        <div class="fila-descartar">
+          <button id="botonDescartarUltima" class="boton-secundario" type="button" disabled
+                  title="Quita la última muestra guardada (se mueve a _descartadas/). Tecla D">↩ Descartar la última (D)</button>
+        </div>
+        <p id="estadoMuestras" class="estado-muestras" hidden></p>
+        <div id="metricasEvaluacionVivo" class="metricas-vivo"></div>
+        <div id="retroalimentacionVivo" class="retroalimentacion-vivo"></div>
+        <div class="tabla-vivo-contenedor">
+          <table class="tabla-vivo">
+            <thead><tr><th>#</th><th>Seña realizada</th><th id="cabeceraPrediccion">Predicción</th><th>Resultado</th></tr></thead>
+            <tbody id="cuerpoEvaluacionVivo"></tbody>
+          </table>
+        </div>
+        <div class="fila-exportar">
+          <button id="botonNoReconocio" class="boton-secundario" type="button">✋ No reconoció mi seña</button>
+          <button id="botonExportarVivo" class="boton-secundario" type="button">Descargar evaluación (CSV)</button>
+          <button id="botonReiniciarVivo" class="boton-secundario" type="button">Reiniciar evaluación</button>
+        </div>
+      </section>
+
+      <section class="tarjeta" id="seccionDiccionario">
+        <div class="cabecera-resultado">
+          <h2>Diccionario de señas</h2>
+          <span class="etiqueta-estado en-espera" id="contadorDiccionario">32 palabras</span>
+        </div>
+        <p class="ayuda">
+          Consulta cómo se realiza cada una de las palabras que reconoce el modelo. Cada ejemplo es un
+          video del corpus de entrenamiento. También puedes hacer clic en una palabra de la traducción.
+        </p>
+        <div class="diccionario">
+          <div class="lista-diccionario">
+            <input id="buscadorSenas" class="control-select" type="search" placeholder="Buscar palabra…" autocomplete="off" />
+            <div id="botonesSenas" class="botones-senas"></div>
+          </div>
+          <div class="visor-sena">
+            <div class="marco-ejemplo">
+              <video id="videoEjemplo" muted loop playsinline></video>
+              <div id="avisoEjemplo" class="aviso-camara">Elige una palabra para ver la seña</div>
+            </div>
+            <div class="pie-ejemplo">
+              <div>
+                <div id="tituloEjemplo" class="palabra-destacada">—</div>
+                <small id="detalleEjemplo" class="ayuda"></small>
+              </div>
+              <div class="velocidades" role="group" aria-label="Velocidad de reproducción">
+                <button type="button" class="boton-secundario velocidad" data-velocidad="0.5">0,5×</button>
+                <button type="button" class="boton-secundario velocidad activa" data-velocidad="1">1×</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================= Modo: subir video ========================= -->
+    <div id="modoVideo" class="disposicion-video">
+    <section class="tarjeta tarjeta-subida">
+      <div class="zona-arrastre" id="zonaArrastre">
+        <input id="entradaVideo" type="file"
+               accept="video/mp4,video/webm,video/quicktime,video/x-msvideo,video/x-matroska,.mkv,.m4v" />
+        <div class="etiqueta-arrastre">
+          <strong>Arrastra un archivo de video aquí</strong>
+          <span>o haz clic para explorar en tu computadora (mp4, webm, mov, avi, mkv)</span>
+        </div>
+      </div>
+
+      <div class="cuadricula-vista">
+        <video id="vistaPrevia" controls muted playsinline></video>
+
+        <div class="controles">
+          <div class="envoltorio-control">
+            <label for="selectorModelo"><strong>Modelo:</strong></label>
+            <select id="selectorModelo" class="control-select">
+              <option value="lstm" selected>LSTM Bidireccional</option>
+              <option value="st_gcn">ST-GCN Espaciotemporal (grafo)</option>
+              <option value="comparacion">Comparar ambos modelos</option>
+            </select>
+          </div>
+
+          <button id="botonAnalizar" class="boton-primario" disabled>Analizar video</button>
+          <button id="botonLimpiar"  class="boton-secundario" type="button">Limpiar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Resultados -->
+    <section class="tarjeta" id="seccionResultado" hidden>
+      <div class="cabecera-resultado">
+        <h2>Resultados del análisis</h2>
+        <span id="indicadorEstado" class="etiqueta-estado en-espera">Esperando</span>
+      </div>
+
+      <!-- Progreso -->
+      <div id="seccionProgreso" class="seccion-progreso" hidden>
+        <div class="fondo-barra grande"><div id="rellenoProgreso" class="relleno-barra"></div></div>
+        <div class="texto-progreso">
+          <span id="textoEtapa">Subiendo video...</span>
+          <span id="textoPorcentaje">0%</span>
+        </div>
+        <div id="palabrasEnVivo" class="palabras-en-vivo" hidden></div>
+      </div>
+
+      <div id="estadisticasVideo" class="estadisticas-video" hidden></div>
+
+      <div id="bannerComparacion" class="banner-comparacion" hidden></div>
+
+      <!-- Resultados por modelo (1 columna o 2 en comparación) -->
+      <div id="columnasResultados" class="columnas-resultados"></div>
+
+      <p id="notaConfianza" class="nota-confianza" hidden>
+        La <strong>confianza</strong> es la probabilidad (de 0 a 100 %) que el modelo asigna a la palabra;
+        se calcula como el promedio en el tramo del video donde se detectó la seña. Verde: 85 % o más;
+        amarillo: entre la confianza mínima y 85 %; por debajo de la confianza mínima la seña no se muestra.
+        No equivale a la exactitud. <span id="exactitudNota">Exactitud medida en el conjunto de prueba (videos que no se usaron en el
+        entrenamiento): ver el informe de modelos/informe/resumen.md.</span>
+      </p>
+
+      <div class="fila-exportar">
+        <button id="botonExportar" class="boton-secundario" type="button" hidden>Descargar evaluación (CSV)</button>
+      </div>
+
+      <div id="cajaError" class="caja-error" hidden></div>
+    </section>
+    </div>
+
+  </main>
+
+  <div id="dialogoTurno" class="dialogo-turno" hidden role="alertdialog" aria-modal="true" aria-labelledby="tituloTurno">
+    <div class="dialogo-caja">
+      <h3 id="tituloTurno"></h3>
+      <p id="textoTurno"></p>
+      <div class="dialogo-botones">
+        <button id="botonTurnoSi" class="boton-primario" type="button"></button>
+        <button id="botonTurnoNo" class="boton-secundario" type="button">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="pie-app">
+    <div class="pie-interior">
+      <span><strong>SIRSEÑAS</strong> · Prototipo de tesis de grado</span>
+      <span>SIRSEÑAS · MediaPipe Tasks (manos + rostro y hombros) · LSTM y ST-GCN entrenados en Colab · 32 palabras de la LSB</span>
+      <span id="pieExactitud">Exactitud por video en el conjunto de prueba: LSTM <span data-exactitud="lstm">—</span> · ST-GCN <span data-exactitud="st_gcn">—</span></span>
+    </div>
+  </footer>
+
+  <script src="/estaticos/app.js?v=7.2"></script>
+  <script src="/estaticos/camara.js?v=3.5"></script>
+</body>
+</html>
