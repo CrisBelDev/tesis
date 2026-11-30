@@ -20,7 +20,7 @@
     } catch (e) { /* sin almacenamiento: tema claro */ }
   </script>
   <link rel="stylesheet" href="/estaticos/estilos.css?v=9.9" />
-  <link rel="stylesheet" href="/estaticos/apariencia.css?v=1.1" />
+  <link rel="stylesheet" href="/estaticos/apariencia.css?v=1.2" />
 </head>
 <body>
   <header class="barra-app">
@@ -110,6 +110,10 @@
             <span id="estadoVivo" class="estado-vivo" hidden></span>
             <div id="avisoPausa" class="aviso-pausa" hidden>⏸ Cámara en pausa · evalúa la seña</div>
             <div id="subtitulosCamara" class="subtitulos-camara" aria-live="polite" hidden></div>
+            <button id="botonVoltearCamara" class="boton-voltear" type="button" hidden aria-label="Cambiar a la cámara trasera">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.8l1.4-2h4.6l1.4 2h1.8A2.5 2.5 0 0 1 20 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5z"/><path d="M9 12.2a3 3 0 0 1 5.2-1.7M15 13.8a3 3 0 0 1-5.2 1.7"/><path d="M14.4 8.8v1.9h-1.9M9.6 17.2v-1.9h1.9"/></svg>
+              <span class="texto-voltear">Frontal</span>
+            </button>
           </div>
 
           <div class="controles">
@@ -415,6 +419,6 @@
     }
   </script>
   <script src="/estaticos/app.js?v=7.3"></script>
-  <script src="/estaticos/camara.js?v=3.6"></script>
+  <script src="/estaticos/camara.js?v=3.7"></script>
 </body>
 </html>

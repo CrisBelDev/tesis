@@ -533,3 +533,51 @@ body.modo-palabras .acciones-camara { grid-template-columns: 1fr; }
 @media (min-width: 761px) {
   .sub-actual { font-size: 2.2rem; }
 }
+
+/* Los subtítulos se desvanecen unos segundos después de la última palabra */
+.subtitulos-camara { transition: opacity 0.6s ease; }
+.subtitulos-camara.desvanecido { opacity: 0; }
+
+/* =========================================================
+   Cámara frontal / trasera
+   ========================================================= */
+/* La trasera muestra la imagen tal cual (sin espejo) */
+.marco-camara.camara-trasera video,
+.marco-camara.camara-trasera canvas { transform: none; }
+
+.boton-voltear {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 2.6rem;
+  padding: 0 0.85rem 0 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  background: rgba(5, 13, 16, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #fff;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.12s;
+}
+.boton-voltear[hidden] { display: none; }
+.boton-voltear:hover { background: rgba(5, 13, 16, 0.75); }
+.boton-voltear:active { transform: scale(0.95); }
+.boton-voltear:disabled { opacity: 0.55; cursor: wait; }
+.boton-voltear svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.marco-camara.camara-trasera .boton-voltear { background: var(--coral); border-color: transparent; }

@@ -309,15 +309,20 @@
 
   // Subtítulos sobre la cámara: las últimas palabras traducidas, para no tener que bajar a la
   // tarjeta de la traducción (sobre todo en el celular). La más reciente va grande.
+  // Se desvanecen unos segundos después de la última palabra y vuelven con la siguiente.
   const subtitulos = document.getElementById("subtitulosCamara");
+  const DURACION_SUBTITULO_MS = 5000;
   let ultimaClaveSubtitulo = null;
+  let temporizadorSubtitulo = null;
 
   function pintarSubtitulos(m) {
     if (!subtitulos) return;
     const lista = m ? (estado[m]?.transcripcion ?? []) : [];
     if (!lista.length) {
+      clearTimeout(temporizadorSubtitulo);
       subtitulos.hidden = true;
       subtitulos.innerHTML = "";
+      subtitulos.classList.remove("desvanecido");
       ultimaClaveSubtitulo = null;
       return;
     }
@@ -329,6 +334,12 @@
     subtitulos.innerHTML = `${anteriores}<span class="sub-actual${ultima.provisional ? " provisional" : ""}` +
       `${clave !== ultimaClaveSubtitulo ? " nueva" : ""}">${escapar(visible(ultima.palabra))}` +
       `<small>${pct(ultima.confianza)}</small></span>`;
+    if (clave !== ultimaClaveSubtitulo) {
+      // Palabra nueva (o confirmada): se muestra y empieza de nuevo la cuenta para desvanecerse
+      clearTimeout(temporizadorSubtitulo);
+      subtitulos.classList.remove("desvanecido");
+      temporizadorSubtitulo = setTimeout(() => subtitulos.classList.add("desvanecido"), DURACION_SUBTITULO_MS);
+    }
     ultimaClaveSubtitulo = clave;
     subtitulos.hidden = false;
   }
@@ -790,10 +801,13 @@
     cambiarIndicador("Encendiendo cámara…", "procesando");
     try {
       flujo = await navigator.mediaDevices.getUserMedia({
-        video: { width: { ideal: 640 }, height: { ideal: 480 }, frameRate: { ideal: 30 } },
+        video: { width: { ideal: 640 }, height: { ideal: 480 }, frameRate: { ideal: 30 },
+                 facingMode: { ideal: camaraTrasera ? "environment" : "user" } },
         audio: false,
       });
       video.srcObject = flujo;
+      pintarOrientacion();
+      revisarVariasCamaras();
       await video.play();
       await prepararDeteccion();
       await nuevaSesion();
@@ -861,6 +875,54 @@
   }
 
   botonCamara.addEventListener("click", () => (activo ? detener() : iniciar()));
+
+  // ---------------------------------------------------------------------
+  // Cámara frontal o trasera
+  // ---------------------------------------------------------------------
+  // Con la trasera, quien oye apunta el celular a la persona que hace las señas. El modelo
+  // recibe siempre la imagen original de la cámara (sin espejo), así que reconoce igual con las
+  // dos; solo la vista de la frontal se muestra en espejo, que es más natural para uno mismo.
+  const botonVoltear = document.getElementById("botonVoltearCamara");
+  const marcoCamara = video.closest(".marco-camara");
+  let camaraTrasera = false;
+  try { camaraTrasera = localStorage.getItem("camaraTrasera") === "si"; } catch (e) { /* sin almacenamiento */ }
+
+  function pintarOrientacion() {
+    marcoCamara.classList.toggle("camara-trasera", camaraTrasera);
+    const destino = camaraTrasera ? "la cámara frontal" : "la cámara trasera";
+    botonVoltear.title = `Cambiar a ${destino}`;
+    botonVoltear.setAttribute("aria-label", `Cambiar a ${destino}`);
+    botonVoltear.querySelector(".texto-voltear").textContent = camaraTrasera ? "Trasera" : "Frontal";
+  }
+
+  // El botón aparece si el equipo tiene más de una cámara (o es táctil: antes de dar permiso
+  // el navegador puede no decir cuántas cámaras hay).
+  async function revisarVariasCamaras() {
+    let varias = matchMedia("(pointer: coarse)").matches;
+    try {
+      const dispositivos = await navigator.mediaDevices?.enumerateDevices?.() ?? [];
+      if (dispositivos.filter((d) => d.kind === "videoinput").length > 1) varias = true;
+    } catch (e) { /* sin acceso a la lista de cámaras */ }
+    botonVoltear.hidden = !varias;
+  }
+
+  botonVoltear.addEventListener("click", async () => {
+    camaraTrasera = !camaraTrasera;
+    try { localStorage.setItem("camaraTrasera", camaraTrasera ? "si" : "no"); } catch (e) { /* sin almacenamiento */ }
+    pintarOrientacion();
+    if (!activo) return;
+    // Se reinicia con la otra cámara: nueva sesión, porque puede cambiar la proporción de la imagen.
+    botonVoltear.disabled = true;
+    try {
+      await detener();
+      await iniciar();
+    } finally {
+      botonVoltear.disabled = false;
+    }
+  });
+
+  pintarOrientacion();
+  revisarVariasCamaras();
 
   botonLimpiar.addEventListener("click", async () => {
     cajaError.hidden = true;
