@@ -664,7 +664,7 @@ def guardar_muestra_camara(id_sesion: str, tiempo_inicio: Optional[float], tiemp
             X, M, H, P = sesion.extraer_segmento(int(id_segmento))
         else:
             X, M, H, P = sesion.extraer_muestra(tiempo_inicio, tiempo_fin)
-    return guardar_muestra(X, M, H=H, P=P, id_sesion=id_sesion, **datos)
+    return guardar_muestra(X, M, H=H, P=P, id_sesion=id_sesion, aspecto=sesion.aspecto, **datos)
 
 
 def guardar_palabra_nueva(id_sesion: str, palabra: str, id_segmento: Optional[int], firmante: str,
@@ -681,7 +681,8 @@ def guardar_palabra_nueva(id_sesion: str, palabra: str, id_segmento: Optional[in
         X, M, H, P = sesion.extraer_segmento(int(id_segmento)) if id_segmento is not None else sesion.extraer_muestra(None, None)
     return guardar_muestra(X, M, H=H, P=P, id_sesion=id_sesion, sena_realizada=palabra, en_vocabulario=False,
                            prediccion=None, confianza=None, modelo="captura", detector=detector, firmante=firmante,
-                           video=video, extension_video=extension_video, raiz=RUTA_PALABRAS_NUEVAS)
+                           video=video, extension_video=extension_video, raiz=RUTA_PALABRAS_NUEVAS,
+                           aspecto=sesion.aspecto)
 
 
 def finalizar_sesion(id_sesion: str) -> Dict[str, Any]:

@@ -1,5 +1,6 @@
-"""Configuración del prototipo SIRSEÑAS (32 palabras, modelos entrenados en Colab)."""
+"""Configuración del prototipo SIRSEÑAS (modelos entrenados en Colab)."""
 
+import json
 import os
 from pathlib import Path
 
@@ -9,19 +10,43 @@ RAIZ_PROYECTO = Path(__file__).resolve().parent.parent          # F:\simulacion3
 #   oficial.json dice qué experimento ocupa la casilla «lstm» y cuál la «st_gcn» del prototipo.
 DIRECTORIO_MODELOS = Path(os.getenv("SIRSENAS_MODELOS", str(RAIZ_PROYECTO / "modelos")))
 RUTA_OFICIAL = DIRECTORIO_MODELOS / "oficial.json"
-RUTA_CLASES = RAIZ_PROYECTO / "datos" / "referencia" / "clases.json"
+
+
+def _ruta_clases() -> Path:
+    """Las palabras las define el modelo instalado (ficha de la LSTM oficial), así el prototipo
+    sigue al modelo cuando cambia el vocabulario; si no hay modelos, la lista de datos/referencia."""
+    try:
+        exp = json.loads(RUTA_OFICIAL.read_text(encoding="utf-8")).get("lstm")
+        ficha = DIRECTORIO_MODELOS / str(exp) / "ficha.json"
+        if exp and ficha.exists():
+            return ficha
+    except (OSError, ValueError):
+        pass
+    return RAIZ_PROYECTO / "datos" / "referencia" / "clases.json"
+
+
+def _num_clases(ruta: Path) -> int:
+    try:
+        d = json.loads(ruta.read_text(encoding="utf-8"))
+        return len(d.get("clases") or d.get("nombres_clases") or []) if isinstance(d, dict) else len(d)
+    except (OSError, ValueError):
+        return 0
+
+
+RUTA_CLASES = _ruta_clases()
 # MediaPipe Tasks (los mismos .task en el navegador, el servidor y el entrenamiento en Colab)
 RUTA_MODELO_MANOS_WEB = RAIZ_PROYECTO / "datos" / "mediapipe" / "hand_landmarker.task"
 RUTA_MODELO_POSE_WEB = RAIZ_PROYECTO / "datos" / "mediapipe" / "pose_landmarker_full.task"
 
+# Un solo vocabulario: el del modelo instalado. Su clave es el número de palabras ("32", "35"…).
+VOCABULARIO_DEFECTO = str(_num_clases(RUTA_CLASES) or 32)
 VOCABULARIOS = {
-    "32": {
-        "nombre": "32 palabras",
+    VOCABULARIO_DEFECTO: {
+        "nombre": f"{VOCABULARIO_DEFECTO} palabras",
         "estado": "SIRSEÑAS (entrenado en Colab)",
         "clases": RUTA_CLASES,
     },
 }
-VOCABULARIO_DEFECTO = "32"
 # Relación ancho/alto por defecto de la cámara si el navegador no la envía (640×480)
 ASPECTO_CAMARA_DEFECTO = 4 / 3
 

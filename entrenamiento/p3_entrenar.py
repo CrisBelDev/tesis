@@ -11,7 +11,10 @@ Se guardan solo pesos (TRABAJO/modelos/<nombre>_pesos.npz) y el estado en JSON; 
 permite reanudar la época en curso si Colab se desconecta.
 """
 
+import hashlib
+import json
 import os
+import shutil
 import sys
 import time
 from pathlib import Path
@@ -72,15 +75,25 @@ class Lotes(tf.keras.utils.Sequence):
         self.orden = self.rng.permutation(len(self.Y))
 
 
+def huella_datos(nombres) -> str:
+    """Identifica las palabras y los datos de entrenamiento y validación: si cambian (p. ej. se
+    agregan palabras o muestras), los modelos ya entrenados no sirven y se entrena desde cero."""
+    h = hashlib.sha256(json.dumps(list(nombres), ensure_ascii=False).encode("utf-8"))
+    for c in ("train", "validation"):
+        h.update(np.load(C.TENSORES / f"y_{c}.npy").astype(np.int64).tobytes())
+    return h.hexdigest()[:16]
+
+
 class PuntoControl(tf.keras.callbacks.Callback):
-    def __init__(self, nombre, log):
+    def __init__(self, nombre, log, huella):
         super().__init__()
-        self.nombre, self.log = nombre, log
+        self.nombre, self.log, self.huella = nombre, log, huella
         self.ruta_pesos = C.D_ENTRENADOS / f"{nombre}_pesos.npz"
         self.ruta_estado = C.D_ENTRENADOS / f"{nombre}_estado.json"
 
     def on_train_begin(self, logs=None):
         self.estado = C.leer_json(self.ruta_estado, {"mejor_val_accuracy": -1.0, "mejor_epoca": 0, "terminado": False})
+        self.estado["huella"] = self.huella
 
     def on_epoch_begin(self, epoch, logs=None):
         self.t0 = time.time()
@@ -110,12 +123,21 @@ def entrenar(exp):
     cfg = EXPERIMENTOS[exp]
     log = C.registro(f"p3_entrenar_{exp}")
     C.fijar_semillas()
-    estado = C.leer_json(C.D_ENTRENADOS / f"{exp}_estado.json", {})
-    if estado.get("terminado") and (C.D_ENTRENADOS / f"{exp}_pesos.npz").exists():
-        log.info("[%s] ya entrenado (mejor época %s); se omite", exp, estado.get("mejor_epoca"))
-        return
     nombres = C.clases()
     nc = len(nombres)
+    huella = huella_datos(nombres)
+    estado = C.leer_json(C.D_ENTRENADOS / f"{exp}_estado.json", {})
+    if estado and estado.get("huella") != huella:
+        # Otras palabras u otros datos: lo entrenado antes (incluido un entrenamiento a medias) no sirve
+        log.info("[%s] cambiaron las palabras o los datos (%d palabras): se entrena desde cero", exp, nc)
+        for f in (f"{exp}_estado.json", f"{exp}_pesos.npz"):
+            (C.D_ENTRENADOS / f).unlink(missing_ok=True)
+        (C.D_LOG / f"{exp}_epocas.csv").unlink(missing_ok=True)
+        shutil.rmtree(C.D_ENTRENADOS / f"respaldo_{exp}", ignore_errors=True)
+        estado = {}
+    if estado.get("terminado") and (C.D_ENTRENADOS / f"{exp}_pesos.npz").exists():
+        log.info("[%s] ya entrenado con estos datos (mejor época %s); se omite", exp, estado.get("mejor_epoca"))
+        return
     xtr, xva = cargar_entradas(exp, "train"), cargar_entradas(exp, "validation")
     ytr_i, yva_i = np.load(C.TENSORES / "y_train.npy"), np.load(C.TENSORES / "y_validation.npy")
     ytr, yva = np.eye(nc, dtype=np.float32)[ytr_i], np.eye(nc, dtype=np.float32)[yva_i]
@@ -128,7 +150,7 @@ def entrenar(exp):
     log.info("[%s] parámetros: %d", exp, modelo.count_params())
     callbacks = [
         tf.keras.callbacks.BackupAndRestore(str(C.D_ENTRENADOS / f"respaldo_{exp}")),
-        PuntoControl(exp, log),
+        PuntoControl(exp, log, huella),
         tf.keras.callbacks.ReduceLROnPlateau(monitor="val_loss", factor=0.5, patience=10, min_lr=1e-5),
         tf.keras.callbacks.CSVLogger(str(C.D_LOG / f"{exp}_epocas.csv"), append=True),
     ]

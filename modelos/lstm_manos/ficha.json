@@ -44,12 +44,12 @@
   "tf": "2.21.0",
   "gpu": true
  },
- "prueba_ciega": {
+ "prueba": {
   "exactitud_video": 0.8029739776951673,
   "aciertos": 216,
   "videos": 269,
   "f1_macro_video": 0.8012585252013564,
-  "p_binomial_80": 0.48785334490698873
+  "p_binomial_80": 0.4878533449069884
  },
  "en_vivo": {
   "exactitud": 1.0,
@@ -61,5 +61,5 @@
   "aciertos": 12,
   "muestras": 17
  },
- "exportado": "2026-11-29T21:52:02"
+ "exportado": "2026-11-30T01:20:12"
 }

@@ -22,7 +22,8 @@ def transmitir(sec, alterar_pose=None, alterar_mano=None, aspecto=None):
     """Envía la secuencia cuadro a cuadro a una sesión de cámara, como el navegador."""
     from api.servicios.tiempo_real import SesionCamara
     X, M, H, P, a = sec
-    s = SesionCamara("lstm", "32", 0.70, True, aspecto or a)
+    from api.config import VOCABULARIO_DEFECTO
+    s = SesionCamara("lstm", VOCABULARIO_DEFECTO, 0.70, True, aspecto or a)
     encuadres = set()
     for t in range(len(M)):
         izq = H[t, 0].copy() if M[t, 0] else None

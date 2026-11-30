@@ -22,12 +22,12 @@ def test_salud(cliente):
 
 
 def test_metadatos_32_palabras(cliente):
-    clases = json.loads((RAIZ / "datos/referencia/clases.json").read_text(encoding="utf-8"))
+    from api.config import VOCABULARIO_DEFECTO
     r = cliente.get("/metadatos")
     assert r.status_code == 200
-    v = r.json()["vocabularios"]["32"]
+    v = r.json()["vocabularios"][VOCABULARIO_DEFECTO]
     assert v["exactitud_por_video"]["lstm"] > 0.8
-    assert len(clases) == 32
+    assert len(v["clases"]) == int(VOCABULARIO_DEFECTO) >= 32
 
 
 def test_interfaz(cliente):
@@ -39,7 +39,8 @@ def test_sesion_camara(cliente):
     r = cliente.post("/camara/iniciar", json={"modelo": "lstm", "aspecto": 4 / 3})
     assert r.status_code == 200
     s = r.json()
-    assert len(s["clases"]) == 32
+    from api.config import VOCABULARIO_DEFECTO
+    assert len(s["clases"]) == int(VOCABULARIO_DEFECTO)
     fin = cliente.post("/camara/finalizar", params={"id_sesion": s["id_sesion"]})
     assert fin.status_code == 200
 

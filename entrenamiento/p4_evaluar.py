@@ -72,6 +72,8 @@ def matriz(y, p, nombres, titulo, ruta):
 
 
 def evaluar_camara(prob, P, nombres):
+    """Exactitud por muestra (votación suave de sus ventanas), por firmante, por palabra y en las
+    palabras que no están en el corpus (las que siguen a las 30 primeras de la lista de clases)."""
     pv, info = por_grupo(prob, P)
     pred = np.array([nombres[i] for i in pv.argmax(1)])
     real, conf = info.clase.values, pv.max(1)
@@ -82,7 +84,10 @@ def evaluar_camara(prob, P, nombres):
     for f in sorted(info.firmante.dropna().unique()):
         mk = (info.firmante == f).values
         r[f"exactitud_{f}"] = float(ok[mk].mean())
-    nuevas = info.clase.isin(["gracias", "lejos"]).values
+    r["firmantes"] = {f: [int(ok[(info.firmante == f).values].sum()), int((info.firmante == f).sum())]
+                      for f in sorted(info.firmante.dropna().unique())}
+    r["por_palabra"] = {c: [int(ok[real == c].sum()), int((real == c).sum())] for c in sorted(np.unique(real))}
+    nuevas = info.clase.isin(nombres[30:]).values
     if nuevas.any():
         r["palabras_nuevas"] = [int(ok[nuevas].sum()), int(nuevas.sum())]
     r["pares"] = pares(real, pred)
@@ -165,7 +170,9 @@ def entorno():
 def escribir_md(res):
     pc = lambda x: "—" if x is None else f"{100 * x:.2f} %"
     desc = {e: c["descripcion"] for e, c in EXPERIMENTOS.items()}
-    L = ["# SIRSEÑAS – resultados (32 palabras)", "",
+    nombres = C.clases()
+    L = [f"# SIRSEÑAS – resultados ({len(nombres)} palabras)", "",
+         f"Palabras que no están en el corpus (solo muestras de cámara): {', '.join(nombres[30:]) or '—'}.", "",
          f"Referencia: LSTM de la tesis (v4, solo manos, 30 palabras) = {pc(res['v4_tesis']['exactitud_video'])} por video.", "",
          "## Conjunto de prueba (videos del corpus, la misma partición de la tesis)", "",
          "| Modelo | Por video | Por ventana | F1 macro | p (> 80 %) | Cota inf. 95 % | McNemar vs v4 (solo v4 / solo nuevo / p) | Mejor época |",
@@ -177,16 +184,25 @@ def escribir_md(res):
                  + f" | {m['entrenamiento'].get('mejor_epoca')} |")
     for k, titulo, nota in (("en_vivo", "En vivo (cámara, muestras no vistas al entrenar)",
                              "Mismos firmantes que la retroalimentación de entrenamiento: estimación optimista."),
-                            ("persona_nueva", "Persona nueva (firmante3, no está en el entrenamiento)",
-                             "Una persona que no sabe señas, una repetición por palabra: evidencia preliminar de generalización.")):
+                            ("persona_nueva", "Personas nuevas (no están en el entrenamiento)",
+                             "Firmantes reservados solo para evaluar: la medida más honesta de generalización a personas nuevas.")):
         filas = [(e, m[k]) for e, m in res["modelos"].items() if k in m]
         if not filas:
             continue
-        L += ["", f"## {titulo}", "", nota, "", "| Modelo | Exactitud | Balanceada | Con confianza ≥ 70 % | gracias + lejos |", "|---|---|---|---|---|"]
+        firmantes = sorted({f for _, v in filas for f in v.get("firmantes", {})})
+        L += ["", f"## {titulo}", "", nota, "",
+              "| Modelo | Exactitud | Balanceada | Con confianza ≥ 70 % | Palabras nuevas | " + " | ".join(firmantes) + " |",
+              "|---|---|---|---|---|" + "---|" * len(firmantes)]
         for e, v in filas:
             pn = v.get("palabras_nuevas")
+            por_f = [f"{v['firmantes'][f][0]}/{v['firmantes'][f][1]}" if f in v.get("firmantes", {}) else "—" for f in firmantes]
             L.append(f"| {desc[e]} | {pc(v['exactitud'])} ({v['aciertos']}/{v['muestras']}) | {pc(v['exactitud_balanceada'])} | "
-                     f"{pc(v['aciertos_con_confianza_70'])} | " + (f"{pn[0]}/{pn[1]}" if pn else "—") + " |")
+                     f"{pc(v['aciertos_con_confianza_70'])} | " + (f"{pn[0]}/{pn[1]}" if pn else "—") + " | " + " | ".join(por_f) + " |")
+        if nombres[30:]:
+            L += ["", f"Palabras nuevas en «{k}» (aciertos/muestras por modelo):", ""]
+            for e, v in filas:
+                pp = v.get("por_palabra", {})
+                L.append(f"- **{desc[e]}**: " + "; ".join(f"{c} {pp[c][0]}/{pp[c][1]}" for c in nombres[30:] if c in pp))
     L += ["", "## Pares difíciles en el conjunto de prueba (a→b de a, b→a de b)", ""]
     for e, m in res["modelos"].items():
         L.append(f"- **{desc[e]}**: " + "; ".join(f"{p}: {d[0]}/{d[1]} y {d[2]}/{d[3]}" for p, d in m["test"]["pares"].items()))

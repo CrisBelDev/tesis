@@ -77,6 +77,7 @@ def guardar_muestra(
     H: Optional[np.ndarray] = None,
     P: Optional[np.ndarray] = None,
     raiz: Optional[Path] = None,
+    aspecto: Optional[float] = None,
 ) -> Dict[str, Any]:
     """Guarda la muestra en raiz (por defecto datos/retroalimentacion/). Con otra raiz (palabras
     nuevas) cada palabra va en su carpeta, sin la subcarpeta _fuera_del_vocabulario."""
@@ -101,6 +102,8 @@ def guardar_muestra(
         extras["P"] = P.astype(np.float32)
         extras["pose_indices"] = np.asarray(INDICES_POSE, dtype=np.int16)
         extras["pose_nombres"] = np.asarray(NOMBRES_POSE)
+    if aspecto:
+        extras["aspecto"] = np.float32(aspecto)   # ancho/alto de la cámara: el modelo mide el cuerpo con él
     np.savez_compressed(ruta_npz, X=X.astype(np.float32), M=M.astype(bool), fps=FPS_CANONICO, cuadros=len(X), **extras)
 
     ruta_video = None

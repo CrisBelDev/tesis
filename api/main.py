@@ -1,4 +1,4 @@
-"""Servidor FastAPI de SIRSEÑAS: reconocimiento de LSB (32 palabras) con modelos entrenados en Colab."""
+"""Servidor FastAPI de SIRSEÑAS: reconocimiento de palabras de la LSB con modelos entrenados en Colab."""
 
 import logging
 import mimetypes
@@ -149,8 +149,8 @@ async def metadatos():
         "vocabularios": resumen_vocabularios(),
         "modalidad_defecto": MODELO_DEFECTO,
         "modalidades_disponibles": {
-            "lstm": "LSTM con manos + rostro y hombros (32 palabras; el experimento lo fija modelos/oficial.json)",
-            "st_gcn": "ST-GCN, grafo de 53 nodos (manos + rostro y hombros, 32 palabras)",
+            "lstm": f"LSTM con manos + rostro y hombros ({VOCABULARIO_DEFECTO} palabras; el experimento lo fija modelos/oficial.json)",
+            "st_gcn": f"ST-GCN, grafo de 53 nodos (manos + rostro y hombros, {VOCABULARIO_DEFECTO} palabras)",
             "comparacion": "Ejecución dual e independiente de ambos modelos con reporte comparativo",
         },
         "parametros": {
@@ -198,7 +198,7 @@ async def crear_trabajo_endpoint(
     confianza_minima: float = Query(CONFIANZA_MINIMA, ge=0.0, le=1.0, description="Probabilidad mínima del modelo"),
     mejores_k: int = Query(3, ge=1, le=20, description="Cantidad de clases candidatas a reportar"),
     salto_ventana: int = Query(SALTO_VENTANA_VIDEO, ge=1, le=30, description="Avance en cuadros entre ventanas"),
-    vocabulario: str = Query(VOCABULARIO_DEFECTO, description="Vocabulario ('32' palabras)"),
+    vocabulario: str = Query(VOCABULARIO_DEFECTO, description="Vocabulario (número de palabras del modelo instalado)"),
 ):
     """
     Recomendado para videos largos (p. ej. 10 minutos). Devuelve inmediatamente un
@@ -232,7 +232,7 @@ async def transcribir_video_endpoint(
     confianza_minima: float = Query(CONFIANZA_MINIMA, ge=0.0, le=1.0, description="Probabilidad mínima del modelo"),
     mejores_k: int = Query(3, ge=1, le=20, description="Cantidad de clases candidatas a reportar"),
     salto_ventana: int = Query(SALTO_VENTANA_VIDEO, ge=1, le=30, description="Avance en cuadros entre ventanas"),
-    vocabulario: str = Query(VOCABULARIO_DEFECTO, description="Vocabulario ('32' palabras)"),
+    vocabulario: str = Query(VOCABULARIO_DEFECTO, description="Vocabulario (número de palabras del modelo instalado)"),
 ):
     """
     Procesa el video y responde al terminar. El trabajo pesado corre en un hilo aparte,

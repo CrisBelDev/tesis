@@ -1,4 +1,4 @@
-"""Vocabulario del prototipo SIRSEÑAS (32 palabras)."""
+"""Vocabulario del prototipo SIRSEÑAS (el del modelo instalado)."""
 
 import json
 from functools import lru_cache
@@ -20,7 +20,9 @@ def datos_vocabulario(vocabulario: Optional[str]) -> Dict[str, Any]:
 @lru_cache(maxsize=None)
 def cargar_clases(ruta: Path) -> List[str]:
     datos = json.loads(Path(ruta).read_text(encoding="utf-8"))
-    return datos["nombres_clases"] if isinstance(datos, dict) else datos
+    if isinstance(datos, dict):              # ficha.json del modelo o formato antiguo
+        return datos.get("clases") or datos.get("nombres_clases") or []
+    return datos
 
 
 def resumen_vocabularios() -> Dict[str, Any]:

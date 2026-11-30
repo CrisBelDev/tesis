@@ -11,8 +11,8 @@
     "aciertos": 216,
     "videos": 269,
     "f1_macro_video": 0.8012585252013564,
-    "p_binomial_80": 0.48785334490698873,
-    "cota_inferior_95": 0.7587966386028291,
+    "p_binomial_80": 0.4878533449069884,
+    "cota_inferior_95": 0.7587966386030285,
     "predice_palabra_nueva": 1,
     "mcnemar_vs_v4": {
      "solo_v4": 16,
@@ -189,8 +189,8 @@
     "aciertos": 227,
     "videos": 269,
     "f1_macro_video": 0.8522747769507529,
-    "p_binomial_80": 0.039502546848532924,
-    "cota_inferior_95": 0.802788494735709,
+    "p_binomial_80": 0.03950254684853291,
+    "cota_inferior_95": 0.8027884947357083,
     "predice_palabra_nueva": 2,
     "mcnemar_vs_v4": {
      "solo_v4": 12,
@@ -367,8 +367,8 @@
     "aciertos": 214,
     "videos": 269,
     "f1_macro_video": 0.8047718658148003,
-    "p_binomial_80": 0.6076738258218309,
-    "cota_inferior_95": 0.7508733101106352,
+    "p_binomial_80": 0.607673825821831,
+    "cota_inferior_95": 0.7508733101106351,
     "predice_palabra_nueva": 1,
     "mcnemar_vs_v4": {
      "solo_v4": 21,
@@ -545,8 +545,8 @@
     "aciertos": 214,
     "videos": 269,
     "f1_macro_video": 0.8073224928379727,
-    "p_binomial_80": 0.6076738258218309,
-    "cota_inferior_95": 0.7508733101106352,
+    "p_binomial_80": 0.607673825821831,
+    "cota_inferior_95": 0.7508733101106351,
     "predice_palabra_nueva": 2,
     "mcnemar_vs_v4": {
      "solo_v4": 20,
@@ -716,5 +716,20 @@
     "gpu": true
    }
   }
+ },
+ "entorno": {
+  "fecha": "2026-11-30T01:20:10",
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "mediapipe": "1.2.3",
+  "numpy": "2.5.5",
+  "scikit_learn": "1.9.1",
+  "gpu": [
+   "/physical_device:GPU:0"
+  ],
+  "determinista": false,
+  "semilla": 42,
+  "paquete_creado": "2026-11-29T18:36:03"
  }
 }

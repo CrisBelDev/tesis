@@ -24,7 +24,11 @@ def test_pesos_verificados(carpeta):
     from sirsenas.catalogo import ModeloEntrenado
     m = ModeloEntrenado(carpeta)
     assert m.verificacion["verificado"] and m.verificacion["misma_clase"] == 1.0
-    assert m.clases == C.clases()
+    # Las palabras del modelo son las primeras de datos/referencia (que puede tener ya palabras
+    # nuevas preparadas para el próximo entrenamiento) y las mismas en todos los modelos instalados
+    assert C.clases()[:len(m.clases)] == m.clases
+    oficial = json.loads((MODELOS / json.loads((MODELOS / "oficial.json").read_text(encoding="utf-8"))["lstm"] / "ficha.json").read_text(encoding="utf-8"))
+    assert m.clases == oficial["clases"]
 
 
 @pytest.mark.parametrize("carpeta", CARPETAS, ids=lambda d: d.name)
