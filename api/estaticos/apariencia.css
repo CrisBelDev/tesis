@@ -581,3 +581,7 @@ body.modo-palabras .acciones-camara { grid-template-columns: 1fr; }
   stroke-linejoin: round;
 }
 .marco-camara.camara-trasera .boton-voltear { background: var(--coral); border-color: transparent; }
+
+/* Aviso de encuadre: se detectó una mano pero no se ve a la persona (celular muy cerca) */
+.estado-vivo.encuadre { background: rgba(180, 83, 9, 0.92); color: #fff; }
+.estado-vivo.encuadre::before { background: #fde68a; }

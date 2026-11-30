@@ -74,6 +74,15 @@ SALTO_VENTANA_SEGMENTO = 5           # mismo salto que las ventanas de entrenami
 # mediana de varios cuadros; en la traducción continua se toman los últimos 3 s.
 CONTEXTO_CUERPO_CUADROS = int(FPS_CANONICO * 3)
 
+# Encuadre: una mano solo cuenta si se ve a la persona y su tamaño es razonable, como en los datos
+# de entrenamiento. En los cuadros con mano, los dos hombros son visibles en el 100 % del corpus y
+# en el 99,1 % de las muestras de cámara, y la mano mide como máximo 0,99 veces el ancho de los
+# hombros. Así, con el celular muy cerca (sin cuerpo a la vista) no se traduce una mano suelta.
+VISIBILIDAD_MIN_HOMBROS = 0.5
+MAX_MANO_SOBRE_HOMBROS = 1.6
+MAX_MANO_SOBRE_IMAGEN = 0.75          # respaldo si el navegador no envía la pose
+HOMBROS = (7, 8)                      # hombro izquierdo y derecho dentro de los 11 puntos de pose
+
 
 class SesionCamara:
     """Estado de una transmisión de cámara: detector, búfer a 30 FPS e historial de ventanas."""
@@ -114,6 +123,8 @@ class SesionCamara:
         self.ultimo_vector = np.zeros(126, np.float32)
         self.ultima_mascara = np.zeros(2, bool)
         self.ultimo_crudo = (None, None, None)    # (mano izq. (21,3), mano der. (21,3), pose (11,4))
+        self.pose_recibida = False                # si llega pose, se exige ver los hombros
+        self.encuadre: Optional[str] = None       # None, "sin_cuerpo" o "muy_cerca" (último cuadro)
         self.vectores: deque = deque(maxlen=LONGITUD_SECUENCIA)
         self.mascaras: deque = deque(maxlen=LONGITUD_SECUENCIA)
         self.cuadros_desde_evaluacion = 0
@@ -417,6 +428,33 @@ class SesionCamara:
     # Procesamiento de un cuadro
     # ------------------------------------------------------------------
 
+    def _revisar_encuadre(self, izq: Optional[np.ndarray], der: Optional[np.ndarray],
+                          pose: Optional[np.ndarray]):
+        """Descarta las manos que no corresponden a una persona encuadrada (ver VISIBILIDAD_MIN_HOMBROS).
+        Devuelve (izq, der, motivo): motivo es None, "sin_cuerpo" o "muy_cerca"."""
+        if pose is not None:
+            self.pose_recibida = True
+        if izq is None and der is None:
+            return izq, der, None
+        a = self.aspecto
+        if pose is not None:
+            vis = np.nan_to_num(pose[list(HOMBROS), 3], nan=0.0)
+            if not (vis >= VISIBILIDAD_MIN_HOMBROS).all():
+                return None, None, "sin_cuerpo"
+            hi, hd = pose[HOMBROS[0]], pose[HOMBROS[1]]
+            limite = MAX_MANO_SOBRE_HOMBROS * float(np.hypot((hi[0] - hd[0]) * a, hi[1] - hd[1]))
+        elif self.pose_recibida:
+            return None, None, "sin_cuerpo"          # hay pose en la sesión, pero no en este cuadro
+        else:
+            limite = MAX_MANO_SOBRE_IMAGEN           # sin pose: solo el tamaño respecto a la imagen
+
+        def tamano(h):
+            return max((h[:, 0].max() - h[:, 0].min()) * a, h[:, 1].max() - h[:, 1].min())
+
+        filtradas = [m if m is None or tamano(m) <= limite else None for m in (izq, der)]
+        cerca = any(m is not None and f is None for m, f in zip((izq, der), filtradas))
+        return filtradas[0], filtradas[1], "muy_cerca" if cerca else None
+
     def procesar_cuadro(self, cuadro_bgr: np.ndarray, t_ms: float) -> Dict[str, Any]:
         """Detección en el servidor: MediaPipe Hands (la misma configuración del entrenamiento)."""
         inicio = time.perf_counter()
@@ -445,6 +483,7 @@ class SesionCamara:
             self.cuadros_descartados += 1
             return {"estado": "descartado"}
 
+        izq, der, self.encuadre = self._revisar_encuadre(izq, der, pose)
         vector = preprocesar_para_lstm(izq, der)
         mascara = np.array([izq is not None, der is not None], dtype=bool)
         crudo = (izq, der, pose)
@@ -487,6 +526,7 @@ class SesionCamara:
                 "pose": None if pose is None else np.round(pose[:, [0, 1, 3]], 4).tolist(),
             },
             "fps_recepcion": round(self.fps_recepcion, 1),
+            "encuadre": self.encuadre,
             "nueva_ventana": evaluar,
             "segmento": self.estado_segmento(),
         }

@@ -441,6 +441,15 @@
     estadoVivo.hidden = false;
     estadoVivo.textContent = textos[r.estado] ?? r.estado;
     estadoVivo.className = `estado-vivo ${r.estado}`;
+    // El servidor ignora las manos si no se ve a la persona (p. ej. el celular demasiado cerca)
+    const avisosEncuadre = {
+      sin_cuerpo: "Aléjate: deben verse los hombros",
+      muy_cerca: "Muy cerca · aléjate un poco",
+    };
+    if (avisosEncuadre[r.encuadre]) {
+      estadoVivo.textContent = avisosEncuadre[r.encuadre];
+      estadoVivo.className = "estado-vivo encuadre";
+    }
 
     if (r.segmento) {
       const abiertoAntes = segEstado?.abierto;
