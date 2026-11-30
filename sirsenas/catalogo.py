@@ -62,8 +62,18 @@ def a_entradas(exp, ventanas: np.ndarray):
     return np.asarray(ventanas, np.float32)
 
 
+def tiene_modelo(carpeta: Path) -> bool:
+    """La carpeta trae un modelo utilizable: ficha.json y pesos.npz o modelo.keras."""
+    carpeta = Path(carpeta)
+    return (carpeta / "ficha.json").exists() and ((carpeta / "pesos.npz").exists() or (carpeta / "modelo.keras").exists())
+
+
 class ModeloEntrenado:
-    """Un modelo exportado (carpeta con pesos.npz y ficha.json), listo para predecir."""
+    """Un modelo exportado (carpeta con ficha.json y pesos.npz o modelo.keras), listo para predecir.
+
+    Se prefiere pesos.npz: reconstruye la arquitectura y verifica las predicciones de control. Si
+    solo está modelo.keras (formato estándar de Keras), se abre con keras.models.load_model.
+    """
 
     def __init__(self, carpeta: Path):
         import tensorflow as tf
@@ -73,8 +83,16 @@ class ModeloEntrenado:
         self.experimento = self.ficha["experimento"]
         self.clases = self.ficha["clases"]
         self.tipo = EXPERIMENTOS[self.experimento]["tipo"]
-        self.modelo = construir(self.experimento, len(self.clases))
-        self.verificacion = pesos.importar(self.modelo, self.carpeta / "pesos.npz")
+        if (self.carpeta / "pesos.npz").exists():
+            self.formato = "pesos.npz"
+            self.modelo = construir(self.experimento, len(self.clases))
+            self.verificacion = pesos.importar(self.modelo, self.carpeta / "pesos.npz")
+        else:
+            import keras
+            from sirsenas import modelos  # noqa: F401  (registra las capas propias)
+            self.formato = "modelo.keras"
+            self.modelo = keras.models.load_model(self.carpeta / "modelo.keras")
+            self.verificacion = {"formato": "modelo.keras", "verificado": None}
         if self.tipo == "grafo":
             firma = [tf.TensorSpec([None, C.T, V_GRAFO, CANALES_GRAFO], tf.float32), tf.TensorSpec([None, C.T, V_GRAFO, 1], tf.float32)]
             self._llamar = tf.function(lambda g, m: self.modelo([g, m], training=False), input_signature=firma)

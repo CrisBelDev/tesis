@@ -13,6 +13,7 @@ from fastapi import HTTPException
 
 from api.config import DIRECTORIO_MODELOS, MODELO_DEFECTO, RUTA_OFICIAL
 from api.inferencia.predictor import PredictorSirsenas
+from sirsenas.catalogo import tiene_modelo
 
 _instancias: Dict[str, PredictorSirsenas] = {}
 _bloqueo = threading.Lock()
@@ -27,7 +28,7 @@ def oficial() -> Dict[str, Optional[str]]:
 
 
 def experimentos_disponibles():
-    return sorted(p.name for p in DIRECTORIO_MODELOS.glob("*") if (p / "pesos.npz").exists() and (p / "ficha.json").exists())
+    return sorted(p.name for p in DIRECTORIO_MODELOS.glob("*") if tiene_modelo(p))
 
 
 def normalizar_modalidad(modalidad: Optional[str]) -> str:
@@ -51,7 +52,7 @@ def obtener_predictor(tipo_modelo: Optional[str] = None, vocabulario: Optional[s
     if casilla == "comparacion":
         casilla = "lstm"
     exp = oficial().get(casilla) if casilla in ("lstm", "st_gcn") else casilla
-    if not exp or not (DIRECTORIO_MODELOS / exp / "pesos.npz").exists():
+    if not exp or not tiene_modelo(DIRECTORIO_MODELOS / exp):
         raise HTTPException(status_code=503, detail=(
             f"No hay modelo para «{casilla}». Descomprime modelos_sirsenas.zip (descargado de Colab) en {DIRECTORIO_MODELOS}."))
     with _bloqueo:

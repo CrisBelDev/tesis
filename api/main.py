@@ -35,7 +35,8 @@ from api.config import (
     SALTO_VENTANA_VIDEO,
     TAMANO_MAXIMO_VIDEO_MB,
 )
-from api.inferencia.selector_modelo import experimentos_disponibles, normalizar_modalidad, obtener_ambos_predictores, obtener_predictor, oficial
+from api.inferencia.selector_modelo import (experimentos_disponibles, normalizar_modalidad, obtener_ambos_predictores,
+                                            obtener_predictor, oficial, tiene_modelo)
 from api.inferencia.vocabularios import normalizar_vocabulario, resumen_vocabularios
 from api.servicios.servicio_transcripcion import (
     PeticionCuadro,
@@ -124,8 +125,8 @@ async def salud():
         "estado": "operativo",
         "modalidad_defecto": MODELO_DEFECTO,
         "modalidades_disponibles": ["lstm", "st_gcn", "comparacion"] + [e for e in experimentos_disponibles() if e not in ("lstm", "stgcn")],
-        "lstm_disponible": bool(oficial().get("lstm")) and (DIRECTORIO_MODELOS / str(oficial().get("lstm")) / "pesos.npz").exists(),
-        "st_gcn_disponible": bool(oficial().get("st_gcn")) and (DIRECTORIO_MODELOS / str(oficial().get("st_gcn")) / "pesos.npz").exists(),
+        "lstm_disponible": bool(oficial().get("lstm")) and tiene_modelo(DIRECTORIO_MODELOS / str(oficial().get("lstm"))),
+        "st_gcn_disponible": bool(oficial().get("st_gcn")) and tiene_modelo(DIRECTORIO_MODELOS / str(oficial().get("st_gcn"))),
         "modelos_oficiales": {k: oficial().get(k) for k in ("lstm", "st_gcn")},
         "experimentos_disponibles": experimentos_disponibles(),
         "clases_disponibles": RUTA_CLASES.exists(),
