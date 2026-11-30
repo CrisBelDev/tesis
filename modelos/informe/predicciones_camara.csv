@@ -1,22 +1,22 @@
 modelo,conjunto,muestra,real,prediccion,confianza
 lstm_manos,en_vivo,retroalimentacion/hola/20261128_105731_firmante1_307a13.npz,hola,hola,1.0
-lstm_manos,en_vivo,retroalimentacion/hola/20261128_105820_firmante1_89b29f.npz,hola,hola,0.999
-lstm_manos,en_vivo,retroalimentacion/hola/20261128_105904_firmante1_e6b991.npz,hola,hola,0.996
-lstm_manos,en_vivo,retroalimentacion/hola/20261128_105940_firmante1_77070a.npz,hola,hola,0.877
-lstm_manos,en_vivo,retroalimentacion/mama/20261128_134649_firmante2_49ad36.npz,mama,mama,0.999
-lstm_manos,en_vivo,retroalimentacion/mama/20261128_134834_firmante2_c847e8.npz,mama,mama,0.999
-lstm_manos,en_vivo,retroalimentacion/mama/20261128_135116_firmante2_b5f3a2.npz,mama,mama,0.999
-lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152621_firmante1_b4b1d5.npz,cerca,cerca,0.996
-lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152828_firmante1_bca3f2.npz,cerca,cerca,0.992
+lstm_manos,en_vivo,retroalimentacion/hola/20261128_105820_firmante1_89b29f.npz,hola,hola,0.984
+lstm_manos,en_vivo,retroalimentacion/hola/20261128_105904_firmante1_e6b991.npz,hola,hola,1.0
+lstm_manos,en_vivo,retroalimentacion/hola/20261128_105940_firmante1_77070a.npz,hola,hola,1.0
+lstm_manos,en_vivo,retroalimentacion/mama/20261128_134649_firmante2_49ad36.npz,mama,mama,1.0
+lstm_manos,en_vivo,retroalimentacion/mama/20261128_134834_firmante2_c847e8.npz,mama,mama,1.0
+lstm_manos,en_vivo,retroalimentacion/mama/20261128_135116_firmante2_b5f3a2.npz,mama,mama,0.912
+lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152621_firmante1_b4b1d5.npz,cerca,cerca,0.994
+lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152828_firmante1_bca3f2.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152842_firmante1_8053da.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152918_firmante1_193fb0.npz,cerca,cerca,1.0
-lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152942_firmante1_725469.npz,cerca,cerca,0.977
+lstm_manos,en_vivo,retroalimentacion/cerca/20261128_152942_firmante1_725469.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/cerca/20261128_153107_firmante2_5dc5d7.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/cerca/20261128_153144_firmante2_dae001.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/cerca/20261128_153228_firmante2_fe0943.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/ir/20261128_154231_firmante2_7eb904.npz,ir,ir,1.0
 lstm_manos,en_vivo,retroalimentacion/ayudar/20261128_154850_firmante2_80a272.npz,ayudar,ayudar,1.0
-lstm_manos,en_vivo,retroalimentacion/ayudar/20261128_155041_firmante1_026fbc.npz,ayudar,ayudar,0.889
+lstm_manos,en_vivo,retroalimentacion/ayudar/20261128_155041_firmante1_026fbc.npz,ayudar,ayudar,0.905
 lstm_manos,en_vivo,retroalimentacion/ayudar/20261128_155147_firmante1_daecb3.npz,ayudar,ayudar,1.0
 lstm_manos,en_vivo,retroalimentacion/lo siento/20261128_155310_firmante1_7d280f.npz,lo siento,lo siento,1.0
 lstm_manos,en_vivo,retroalimentacion/lo siento/20261128_155318_firmante1_40e459.npz,lo siento,lo siento,1.0
@@ -76,35 +76,35 @@ lstm_manos,en_vivo,retroalimentacion/nombre/20261128_160710_firmante2_95d9b3.npz
 lstm_manos,en_vivo,retroalimentacion/nombre/20261128_160725_firmante2_02534f.npz,nombre,nombre,1.0
 lstm_manos,en_vivo,retroalimentacion/cerca/20261128_161909_firmante1_394f56.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/mama/20261128_162458_firmante2_46c3b4.npz,mama,mama,0.999
-lstm_manos,en_vivo,retroalimentacion/esposa/20261128_163131_firmante2_8f6524.npz,esposa,esposa,0.999
-lstm_manos,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.847
+lstm_manos,en_vivo,retroalimentacion/esposa/20261128_163131_firmante2_8f6524.npz,esposa,esposa,1.0
+lstm_manos,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.736
 lstm_manos,en_vivo,retroalimentacion/cerca/20261128_163421_firmante2_3a42f7.npz,cerca,cerca,1.0
 lstm_manos,en_vivo,retroalimentacion/puedo/20261128_163807_firmante1_39745a.npz,puedo,puedo,1.0
 lstm_manos,en_vivo,retroalimentacion/puedo/20261128_163840_firmante1_e0be35.npz,puedo,puedo,1.0
 lstm_manos,en_vivo,retroalimentacion/puedo/20261128_163920_firmante1_5a7a91.npz,puedo,puedo,1.0
 lstm_manos,en_vivo,retroalimentacion/puedo/20261128_164009_firmante1_502e5a.npz,puedo,puedo,1.0
-lstm_manos,en_vivo,retroalimentacion/hospital/20261128_164532_firmante1_184602.npz,hospital,hospital,0.87
+lstm_manos,en_vivo,retroalimentacion/hospital/20261128_164532_firmante1_184602.npz,hospital,hospital,1.0
 lstm_manos,en_vivo,retroalimentacion/hospital/20261128_164708_firmante1_b26767.npz,hospital,hospital,1.0
 lstm_manos,en_vivo,retroalimentacion/hola/20261128_164853_firmante1_90adf5.npz,hola,hola,1.0
-lstm_manos,en_vivo,retroalimentacion/claro/20261128_173630_firmante2_6496df.npz,claro,claro,0.996
-lstm_manos,en_vivo,retroalimentacion/claro/20261128_173721_firmante2_a2b5e3.npz,claro,claro,0.991
-lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173836_firmante2_1d8b4a.npz,oscuro,oscuro,0.995
+lstm_manos,en_vivo,retroalimentacion/claro/20261128_173630_firmante2_6496df.npz,claro,claro,1.0
+lstm_manos,en_vivo,retroalimentacion/claro/20261128_173721_firmante2_a2b5e3.npz,claro,claro,1.0
+lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173836_firmante2_1d8b4a.npz,oscuro,oscuro,1.0
 lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173850_firmante2_20258c.npz,oscuro,oscuro,1.0
-lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173906_firmante2_1fc54c.npz,oscuro,oscuro,0.992
-lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,oscuro,0.963
-lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,0.874
-lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_174004_firmante2_8e0080.npz,oscuro,oscuro,0.56
-lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_174015_firmante2_fb0352.npz,oscuro,oscuro,0.962
-lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,0.947
-lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174402_firmante2_caf07d.npz,buenas tardes,buenas tardes,0.999
-lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174439_firmante2_243f8f.npz,buenas tardes,buenas tardes,0.89
-lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174526_firmante2_cdd392.npz,buenas tardes,buenas tardes,0.986
-lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174735_firmante1_9a85cd.npz,buenas tardes,buenas tardes,0.996
-lstm_manos,en_vivo,retroalimentacion/cocinar/20261128_175011_firmante1_f3c760.npz,cocinar,cocinar,0.999
+lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173906_firmante2_1fc54c.npz,oscuro,oscuro,0.998
+lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,oscuro,0.601
+lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,0.667
+lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_174004_firmante2_8e0080.npz,oscuro,oscuro,0.979
+lstm_manos,en_vivo,retroalimentacion/oscuro/20261128_174015_firmante2_fb0352.npz,oscuro,oscuro,1.0
+lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,1.0
+lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174402_firmante2_caf07d.npz,buenas tardes,buenas tardes,1.0
+lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174439_firmante2_243f8f.npz,buenas tardes,buenas tardes,1.0
+lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174526_firmante2_cdd392.npz,buenas tardes,buenas tardes,1.0
+lstm_manos,en_vivo,retroalimentacion/buenas tardes/20261128_174735_firmante1_9a85cd.npz,buenas tardes,buenas tardes,0.999
+lstm_manos,en_vivo,retroalimentacion/cocinar/20261128_175011_firmante1_f3c760.npz,cocinar,cocinar,0.993
 lstm_manos,en_vivo,retroalimentacion/cocinar/20261128_175131_firmante1_adb819.npz,cocinar,cocinar,1.0
-lstm_manos,en_vivo,retroalimentacion/comprar/20261128_184749_firmante1_b59406.npz,comprar,comprar,0.998
+lstm_manos,en_vivo,retroalimentacion/comprar/20261128_184749_firmante1_b59406.npz,comprar,comprar,1.0
 lstm_manos,en_vivo,retroalimentacion/comprar/20261128_184858_firmante1_aa7c72.npz,comprar,comprar,1.0
-lstm_manos,en_vivo,retroalimentacion/comprar/20261128_184949_firmante1_498b9a.npz,comprar,comprar,0.999
+lstm_manos,en_vivo,retroalimentacion/comprar/20261128_184949_firmante1_498b9a.npz,comprar,comprar,1.0
 lstm_manos,en_vivo,retroalimentacion/practicar/20261128_185532_firmante1_1229e5.npz,practicar,practicar,1.0
 lstm_manos,en_vivo,retroalimentacion/porfavor/20261128_185920_firmante1_5d198f.npz,porfavor,porfavor,1.0
 lstm_manos,en_vivo,retroalimentacion/porfavor/20261128_190008_firmante1_4ce39b.npz,porfavor,porfavor,1.0
@@ -112,24 +112,24 @@ lstm_manos,en_vivo,retroalimentacion/porfavor/20261128_190106_firmante1_7bf9e2.n
 lstm_manos,en_vivo,retroalimentacion/porfavor/20261128_190344_firmante2_a99467.npz,porfavor,porfavor,1.0
 lstm_manos,en_vivo,retroalimentacion/porfavor/20261128_190435_firmante2_10b39d.npz,porfavor,porfavor,1.0
 lstm_manos,en_vivo,retroalimentacion/porfavor/20261128_190534_firmante2_0fc6c0.npz,porfavor,porfavor,1.0
-lstm_manos,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.979
-lstm_manos,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.812
+lstm_manos,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.928
+lstm_manos,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.836
 lstm_manos,en_vivo,retroalimentacion/chau/20261128_191625_firmante1_7361c7.npz,chau,chau,1.0
-lstm_manos,en_vivo,retroalimentacion/chau/20261128_191833_firmante2_f90f3e.npz,chau,chau,0.999
-lstm_manos,en_vivo,retroalimentacion/comer/20261128_192059_firmante1_0b7813.npz,comer,comer,0.999
-lstm_manos,en_vivo,retroalimentacion/comer/20261128_192145_firmante1_b593a2.npz,comer,comer,0.999
-lstm_manos,en_vivo,retroalimentacion/comer/20261128_192301_firmante2_8b787c.npz,comer,comer,0.999
+lstm_manos,en_vivo,retroalimentacion/chau/20261128_191833_firmante2_f90f3e.npz,chau,chau,1.0
+lstm_manos,en_vivo,retroalimentacion/comer/20261128_192059_firmante1_0b7813.npz,comer,comer,1.0
+lstm_manos,en_vivo,retroalimentacion/comer/20261128_192145_firmante1_b593a2.npz,comer,comer,1.0
+lstm_manos,en_vivo,retroalimentacion/comer/20261128_192301_firmante2_8b787c.npz,comer,comer,1.0
 lstm_manos,en_vivo,retroalimentacion/comer/20261128_192356_firmante2_1c4014.npz,comer,comer,0.75
-lstm_manos,en_vivo,retroalimentacion/dormir/20261128_192705_firmante1_cc05a2.npz,dormir,dormir,0.78
-lstm_manos,en_vivo,retroalimentacion/dormir/20261128_192815_firmante1_8f378e.npz,dormir,dormir,0.994
-lstm_manos,en_vivo,retroalimentacion/dormir/20261128_192944_firmante2_fe4108.npz,dormir,dormir,0.999
-lstm_manos,en_vivo,retroalimentacion/dormir/20261128_193051_firmante2_18c063.npz,dormir,dormir,0.997
+lstm_manos,en_vivo,retroalimentacion/dormir/20261128_192705_firmante1_cc05a2.npz,dormir,dormir,1.0
+lstm_manos,en_vivo,retroalimentacion/dormir/20261128_192815_firmante1_8f378e.npz,dormir,dormir,0.952
+lstm_manos,en_vivo,retroalimentacion/dormir/20261128_192944_firmante2_fe4108.npz,dormir,dormir,1.0
+lstm_manos,en_vivo,retroalimentacion/dormir/20261128_193051_firmante2_18c063.npz,dormir,dormir,1.0
 lstm_manos,en_vivo,retroalimentacion/escribir/20261128_193620_firmante2_d49fb3.npz,escribir,escribir,1.0
 lstm_manos,en_vivo,retroalimentacion/falso/20261128_194128_firmante1_e326e5.npz,falso,falso,1.0
-lstm_manos,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.829
-lstm_manos,en_vivo,retroalimentacion/falso/20261128_194425_firmante2_b756b0.npz,falso,falso,0.998
-lstm_manos,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,0.856
-lstm_manos,en_vivo,retroalimentacion/familia/20261128_195123_firmante2_4aca48.npz,familia,familia,0.997
+lstm_manos,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.834
+lstm_manos,en_vivo,retroalimentacion/falso/20261128_194425_firmante2_b756b0.npz,falso,falso,1.0
+lstm_manos,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,1.0
+lstm_manos,en_vivo,retroalimentacion/familia/20261128_195123_firmante2_4aca48.npz,familia,familia,1.0
 lstm_manos,en_vivo,retroalimentacion/familia/20261128_195150_firmante2_6d70dc.npz,familia,familia,1.0
 lstm_manos,en_vivo,retroalimentacion/familia/20261128_195220_firmante2_e29143.npz,familia,familia,1.0
 lstm_manos,en_vivo,retroalimentacion/familia/20261128_195252_firmante2_bcb722.npz,familia,familia,1.0
@@ -144,7 +144,7 @@ lstm_manos,en_vivo,retroalimentacion/no/20261128_203038_firmante2_98f1ee.npz,no,
 lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203151_firmante1_adf1a8.npz,te amo,te amo,1.0
 lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203226_firmante1_666b47.npz,te amo,te amo,1.0
 lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203300_firmante1_c35b4d.npz,te amo,te amo,1.0
-lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203340_firmante1_9966f0.npz,te amo,te amo,0.851
+lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203340_firmante1_9966f0.npz,te amo,te amo,0.8
 lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203448_firmante2_551ca4.npz,te amo,te amo,1.0
 lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203525_firmante2_fe50b5.npz,te amo,te amo,1.0
 lstm_manos,en_vivo,retroalimentacion/te amo/20261128_203602_firmante2_f99c4a.npz,te amo,te amo,1.0
@@ -154,10 +154,10 @@ lstm_manos,en_vivo,retroalimentacion/si/20261128_210807_firmante1_6fcbf4.npz,si,
 lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152345_firmante1_c3e080.npz,lejos,lejos,1.0
 lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152350_firmante1_461722.npz,lejos,lejos,1.0
 lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152357_firmante1_2ba760.npz,lejos,lejos,1.0
-lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,0.958
+lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,1.0
 lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152409_firmante1_7b821f.npz,lejos,lejos,1.0
-lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,0.904
-lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,0.998
+lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,0.73
+lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,1.0
 lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152422_firmante1_b1af56.npz,lejos,lejos,1.0
 lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_152427_firmante1_217840.npz,lejos,lejos,1.0
 lstm_manos,en_vivo,palabras_nuevas/gracias/20261128_170058_firmante1_e65be6.npz,gracias,gracias,1.0
@@ -167,26 +167,95 @@ lstm_manos,en_vivo,palabras_nuevas/gracias/20261128_170107_firmante1_e684d0.npz,
 lstm_manos,en_vivo,palabras_nuevas/gracias/20261128_170258_firmante2_2a0510.npz,gracias,gracias,1.0
 lstm_manos,en_vivo,palabras_nuevas/gracias/20261128_170305_firmante2_d7ceb1.npz,gracias,gracias,1.0
 lstm_manos,en_vivo,palabras_nuevas/gracias/20261128_170309_firmante2_d734c0.npz,gracias,gracias,1.0
-lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,1.0
-lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,lejos,0.619
+lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,0.941
+lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,lejos,0.562
 lstm_manos,en_vivo,palabras_nuevas/lejos/20261128_205900_firmante2_f6120d.npz,lejos,lejos,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_221640_abel_a7cdcb.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_221646_abel_65aefd.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_222033_marcos_492344.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_222039_marcos_f2f4e4.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_222300_marcos_63b3b1.npz,estoy bien,estoy bien,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_222307_marcos_edc5ce.npz,estoy bien,estoy bien,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_222615_juan_df3955.npz,estoy bien,estoy bien,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_222619_juan_a8460e.npz,estoy bien,estoy bien,1.0
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_222753_juan_fd2908.npz,mas o menos,mas o menos,1.0
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_222757_juan_b6c9b0.npz,mas o menos,mas o menos,1.0
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_223043_ruben_c37e90.npz,mas o menos,mas o menos,1.0
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_223047_ruben_9fbc60.npz,mas o menos,mas o menos,1.0
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_224025_abel_de3093.npz,mas o menos,mas o menos,0.635
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_224028_abel_87717c.npz,mas o menos,mas o menos,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_224136_abel_e2f590.npz,estoy bien,estoy bien,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_224139_abel_b9f6cc.npz,estoy bien,estoy bien,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_224304_juan_304429.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_224308_juan_74308e.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_224455_marcos_34acbb.npz,mas o menos,mas o menos,1.0
+lstm_manos,en_vivo,palabras_nuevas/mas o menos/20261129_224458_marcos_8d48c1.npz,mas o menos,mas o menos,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_224628_ruben_18a54e.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/como estas/20261129_224632_ruben_463f4a.npz,como estas,como estas,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_224732_ruben_412343.npz,estoy bien,estoy bien,1.0
+lstm_manos,en_vivo,palabras_nuevas/estoy bien/20261129_224735_ruben_476842.npz,estoy bien,estoy bien,1.0
 lstm_manos,persona_nueva,retroalimentacion/hola/20261129_102028_firmante1_a25903.npz,hola,hola,1.0
 lstm_manos,persona_nueva,retroalimentacion/gracias/20261129_102046_firmante1_11a661.npz,gracias,gracias,1.0
 lstm_manos,persona_nueva,retroalimentacion/cerca/20261129_102055_firmante1_c7e434.npz,cerca,cerca,1.0
-lstm_manos,persona_nueva,retroalimentacion/mama/20261129_102107_firmante1_898606.npz,mama,mama,0.837
-lstm_manos,persona_nueva,retroalimentacion/papa/20261129_102116_firmante1_c8f93d.npz,papa,mama,0.827
+lstm_manos,persona_nueva,retroalimentacion/mama/20261129_102107_firmante1_898606.npz,mama,mama,0.595
+lstm_manos,persona_nueva,retroalimentacion/papa/20261129_102116_firmante1_c8f93d.npz,papa,papa,0.651
 lstm_manos,persona_nueva,retroalimentacion/lejos/20261129_102149_firmante1_d49ebd.npz,lejos,lejos,1.0
-lstm_manos,persona_nueva,retroalimentacion/hospital/20261129_102200_firmante1_1fce2a.npz,hospital,hospital,0.641
-lstm_manos,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,gracias,0.362
-lstm_manos,persona_nueva,retroalimentacion/oscuro/20261129_102232_firmante1_ac7cbb.npz,oscuro,oscuro,0.999
-lstm_manos,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,verdad,0.941
-lstm_manos,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,hospital,0.565
-lstm_manos,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,si,0.823
+lstm_manos,persona_nueva,retroalimentacion/hospital/20261129_102200_firmante1_1fce2a.npz,hospital,lejos,0.75
+lstm_manos,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,claro,0.389
+lstm_manos,persona_nueva,retroalimentacion/oscuro/20261129_102232_firmante1_ac7cbb.npz,oscuro,oscuro,1.0
+lstm_manos,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,verdad,0.998
+lstm_manos,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,falso,0.625
+lstm_manos,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,chau,0.546
 lstm_manos,persona_nueva,retroalimentacion/no/20261129_102332_firmante1_fdba91.npz,no,no,1.0
-lstm_manos,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,buenas tardes,0.537
-lstm_manos,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,buenas tardes,0.511
-lstm_manos,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,cocinar,0.485
-lstm_manos,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,lejos,0.783
+lstm_manos,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,buenas tardes,0.41
+lstm_manos,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,estoy bien,0.391
+lstm_manos,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,cocinar,0.458
+lstm_manos,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,escribir,0.992
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221716_leo_509e4b.npz,como estas,como estas,0.84
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221722_leo_e7bbc4.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221727_leo_9c11a1.npz,como estas,como estas,0.995
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221734_leo_a7440b.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221740_leo_e303b6.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221746_leo_3b2705.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221753_leo_0f239e.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221759_leo_95546a.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221806_leo_1cc8db.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221812_leo_56f362.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221821_leo_4389b1.npz,como estas,como estas,0.938
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221828_leo_3bceba.npz,como estas,como estas,0.77
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221835_leo_e9822a.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221845_leo_ad79a9.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/como estas/20261129_221851_leo_556be1.npz,como estas,como estas,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222329_leo_4d5132.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222336_leo_d5526b.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222342_leo_c20cec.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222348_leo_3c50ab.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222354_leo_58f952.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222359_leo_19a10c.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222404_leo_58c860.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222409_leo_995f74.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222414_leo_99bef1.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222419_leo_c156a1.npz,estoy bien,estoy bien,0.987
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222424_leo_8fd40c.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222428_leo_097a5f.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222432_leo_201c87.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222438_leo_536402.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/estoy bien/20261129_222443_leo_aef8a3.npz,estoy bien,estoy bien,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222813_leo_c18a7c.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222817_leo_182e72.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222822_leo_f1d326.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222826_leo_6a908d.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222831_leo_293770.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222837_leo_f05158.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222841_leo_d3db5f.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222846_leo_dc828c.npz,mas o menos,mas o menos,0.986
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222852_leo_481379.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222856_leo_3c31d3.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222902_leo_e8d31e.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222907_leo_d0e7b4.npz,mas o menos,mas o menos,1.0
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222912_leo_27ba84.npz,mas o menos,mas o menos,0.754
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222913_leo_bab829.npz,mas o menos,falso,0.475
+lstm_manos,persona_nueva,palabras_nuevas/mas o menos/20261129_222917_leo_8c56db.npz,mas o menos,mas o menos,1.0
 lstm,en_vivo,retroalimentacion/hola/20261128_105731_firmante1_307a13.npz,hola,hola,1.0
 lstm,en_vivo,retroalimentacion/hola/20261128_105820_firmante1_89b29f.npz,hola,hola,1.0
 lstm,en_vivo,retroalimentacion/hola/20261128_105904_firmante1_e6b991.npz,hola,hola,1.0
@@ -265,7 +334,7 @@ lstm,en_vivo,retroalimentacion/nombre/20261128_160725_firmante2_02534f.npz,nombr
 lstm,en_vivo,retroalimentacion/cerca/20261128_161909_firmante1_394f56.npz,cerca,cerca,1.0
 lstm,en_vivo,retroalimentacion/mama/20261128_162458_firmante2_46c3b4.npz,mama,mama,1.0
 lstm,en_vivo,retroalimentacion/esposa/20261128_163131_firmante2_8f6524.npz,esposa,esposa,1.0
-lstm,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.98
+lstm,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.982
 lstm,en_vivo,retroalimentacion/cerca/20261128_163421_firmante2_3a42f7.npz,cerca,cerca,1.0
 lstm,en_vivo,retroalimentacion/puedo/20261128_163807_firmante1_39745a.npz,puedo,puedo,1.0
 lstm,en_vivo,retroalimentacion/puedo/20261128_163840_firmante1_e0be35.npz,puedo,puedo,1.0
@@ -279,11 +348,11 @@ lstm,en_vivo,retroalimentacion/claro/20261128_173721_firmante2_a2b5e3.npz,claro,
 lstm,en_vivo,retroalimentacion/oscuro/20261128_173836_firmante2_1d8b4a.npz,oscuro,oscuro,1.0
 lstm,en_vivo,retroalimentacion/oscuro/20261128_173850_firmante2_20258c.npz,oscuro,oscuro,1.0
 lstm,en_vivo,retroalimentacion/oscuro/20261128_173906_firmante2_1fc54c.npz,oscuro,oscuro,1.0
-lstm,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,oscuro,0.976
-lstm,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,1.0
+lstm,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,claro,0.594
+lstm,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,0.891
 lstm,en_vivo,retroalimentacion/oscuro/20261128_174004_firmante2_8e0080.npz,oscuro,oscuro,1.0
 lstm,en_vivo,retroalimentacion/oscuro/20261128_174015_firmante2_fb0352.npz,oscuro,oscuro,1.0
-lstm,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,0.996
+lstm,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,0.999
 lstm,en_vivo,retroalimentacion/buenas tardes/20261128_174402_firmante2_caf07d.npz,buenas tardes,buenas tardes,1.0
 lstm,en_vivo,retroalimentacion/buenas tardes/20261128_174439_firmante2_243f8f.npz,buenas tardes,buenas tardes,1.0
 lstm,en_vivo,retroalimentacion/buenas tardes/20261128_174526_firmante2_cdd392.npz,buenas tardes,buenas tardes,1.0
@@ -300,23 +369,23 @@ lstm,en_vivo,retroalimentacion/porfavor/20261128_190106_firmante1_7bf9e2.npz,por
 lstm,en_vivo,retroalimentacion/porfavor/20261128_190344_firmante2_a99467.npz,porfavor,porfavor,1.0
 lstm,en_vivo,retroalimentacion/porfavor/20261128_190435_firmante2_10b39d.npz,porfavor,porfavor,1.0
 lstm,en_vivo,retroalimentacion/porfavor/20261128_190534_firmante2_0fc6c0.npz,porfavor,porfavor,1.0
-lstm,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.744
-lstm,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.841
+lstm,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.996
+lstm,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.83
 lstm,en_vivo,retroalimentacion/chau/20261128_191625_firmante1_7361c7.npz,chau,chau,1.0
 lstm,en_vivo,retroalimentacion/chau/20261128_191833_firmante2_f90f3e.npz,chau,chau,1.0
 lstm,en_vivo,retroalimentacion/comer/20261128_192059_firmante1_0b7813.npz,comer,comer,1.0
 lstm,en_vivo,retroalimentacion/comer/20261128_192145_firmante1_b593a2.npz,comer,comer,1.0
 lstm,en_vivo,retroalimentacion/comer/20261128_192301_firmante2_8b787c.npz,comer,comer,1.0
-lstm,en_vivo,retroalimentacion/comer/20261128_192356_firmante2_1c4014.npz,comer,comer,0.754
+lstm,en_vivo,retroalimentacion/comer/20261128_192356_firmante2_1c4014.npz,comer,comer,0.786
 lstm,en_vivo,retroalimentacion/dormir/20261128_192705_firmante1_cc05a2.npz,dormir,dormir,1.0
 lstm,en_vivo,retroalimentacion/dormir/20261128_192815_firmante1_8f378e.npz,dormir,dormir,1.0
 lstm,en_vivo,retroalimentacion/dormir/20261128_192944_firmante2_fe4108.npz,dormir,dormir,1.0
 lstm,en_vivo,retroalimentacion/dormir/20261128_193051_firmante2_18c063.npz,dormir,dormir,1.0
 lstm,en_vivo,retroalimentacion/escribir/20261128_193620_firmante2_d49fb3.npz,escribir,escribir,1.0
 lstm,en_vivo,retroalimentacion/falso/20261128_194128_firmante1_e326e5.npz,falso,falso,1.0
-lstm,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.838
+lstm,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.833
 lstm,en_vivo,retroalimentacion/falso/20261128_194425_firmante2_b756b0.npz,falso,falso,1.0
-lstm,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,0.833
+lstm,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,0.998
 lstm,en_vivo,retroalimentacion/familia/20261128_195123_firmante2_4aca48.npz,familia,familia,1.0
 lstm,en_vivo,retroalimentacion/familia/20261128_195150_firmante2_6d70dc.npz,familia,familia,1.0
 lstm,en_vivo,retroalimentacion/familia/20261128_195220_firmante2_e29143.npz,familia,familia,1.0
@@ -342,10 +411,10 @@ lstm,en_vivo,retroalimentacion/si/20261128_210807_firmante1_6fcbf4.npz,si,si,1.0
 lstm,en_vivo,palabras_nuevas/lejos/20261128_152345_firmante1_c3e080.npz,lejos,lejos,1.0
 lstm,en_vivo,palabras_nuevas/lejos/20261128_152350_firmante1_461722.npz,lejos,lejos,1.0
 lstm,en_vivo,palabras_nuevas/lejos/20261128_152357_firmante1_2ba760.npz,lejos,lejos,1.0
-lstm,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,1.0
+lstm,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,0.987
 lstm,en_vivo,palabras_nuevas/lejos/20261128_152409_firmante1_7b821f.npz,lejos,lejos,1.0
-lstm,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,1.0
-lstm,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,0.973
+lstm,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,0.999
+lstm,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,1.0
 lstm,en_vivo,palabras_nuevas/lejos/20261128_152422_firmante1_b1af56.npz,lejos,lejos,1.0
 lstm,en_vivo,palabras_nuevas/lejos/20261128_152427_firmante1_217840.npz,lejos,lejos,1.0
 lstm,en_vivo,palabras_nuevas/gracias/20261128_170058_firmante1_e65be6.npz,gracias,gracias,1.0
@@ -355,9 +424,33 @@ lstm,en_vivo,palabras_nuevas/gracias/20261128_170107_firmante1_e684d0.npz,gracia
 lstm,en_vivo,palabras_nuevas/gracias/20261128_170258_firmante2_2a0510.npz,gracias,gracias,1.0
 lstm,en_vivo,palabras_nuevas/gracias/20261128_170305_firmante2_d7ceb1.npz,gracias,gracias,1.0
 lstm,en_vivo,palabras_nuevas/gracias/20261128_170309_firmante2_d734c0.npz,gracias,gracias,1.0
-lstm,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,1.0
-lstm,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,lejos,0.633
-lstm,en_vivo,palabras_nuevas/lejos/20261128_205900_firmante2_f6120d.npz,lejos,lejos,1.0
+lstm,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,0.84
+lstm,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,lejos,0.975
+lstm,en_vivo,palabras_nuevas/lejos/20261128_205900_firmante2_f6120d.npz,lejos,lejos,0.962
+lstm,en_vivo,palabras_nuevas/como estas/20261129_221640_abel_a7cdcb.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/como estas/20261129_221646_abel_65aefd.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/como estas/20261129_222033_marcos_492344.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/como estas/20261129_222039_marcos_f2f4e4.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_222300_marcos_63b3b1.npz,estoy bien,estoy bien,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_222307_marcos_edc5ce.npz,estoy bien,estoy bien,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_222615_juan_df3955.npz,estoy bien,estoy bien,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_222619_juan_a8460e.npz,estoy bien,estoy bien,1.0
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_222753_juan_fd2908.npz,mas o menos,mas o menos,1.0
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_222757_juan_b6c9b0.npz,mas o menos,mas o menos,1.0
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_223043_ruben_c37e90.npz,mas o menos,mas o menos,1.0
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_223047_ruben_9fbc60.npz,mas o menos,mas o menos,1.0
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_224025_abel_de3093.npz,mas o menos,mas o menos,0.546
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_224028_abel_87717c.npz,mas o menos,mas o menos,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_224136_abel_e2f590.npz,estoy bien,estoy bien,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_224139_abel_b9f6cc.npz,estoy bien,estoy bien,1.0
+lstm,en_vivo,palabras_nuevas/como estas/20261129_224304_juan_304429.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/como estas/20261129_224308_juan_74308e.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_224455_marcos_34acbb.npz,mas o menos,mas o menos,1.0
+lstm,en_vivo,palabras_nuevas/mas o menos/20261129_224458_marcos_8d48c1.npz,mas o menos,mas o menos,1.0
+lstm,en_vivo,palabras_nuevas/como estas/20261129_224628_ruben_18a54e.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/como estas/20261129_224632_ruben_463f4a.npz,como estas,como estas,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_224732_ruben_412343.npz,estoy bien,estoy bien,1.0
+lstm,en_vivo,palabras_nuevas/estoy bien/20261129_224735_ruben_476842.npz,estoy bien,estoy bien,1.0
 lstm,persona_nueva,retroalimentacion/hola/20261129_102028_firmante1_a25903.npz,hola,hola,1.0
 lstm,persona_nueva,retroalimentacion/gracias/20261129_102046_firmante1_11a661.npz,gracias,gracias,1.0
 lstm,persona_nueva,retroalimentacion/cerca/20261129_102055_firmante1_c7e434.npz,cerca,cerca,1.0
@@ -365,389 +458,572 @@ lstm,persona_nueva,retroalimentacion/mama/20261129_102107_firmante1_898606.npz,m
 lstm,persona_nueva,retroalimentacion/papa/20261129_102116_firmante1_c8f93d.npz,papa,papa,1.0
 lstm,persona_nueva,retroalimentacion/lejos/20261129_102149_firmante1_d49ebd.npz,lejos,lejos,1.0
 lstm,persona_nueva,retroalimentacion/hospital/20261129_102200_firmante1_1fce2a.npz,hospital,hospital,1.0
-lstm,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,gracias,0.574
+lstm,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,claro,0.829
 lstm,persona_nueva,retroalimentacion/oscuro/20261129_102232_firmante1_ac7cbb.npz,oscuro,oscuro,1.0
-lstm,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,verdad,1.0
-lstm,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,falso,0.642
-lstm,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,si,0.828
+lstm,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,verdad,0.971
+lstm,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,falso,0.75
+lstm,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,si,0.627
 lstm,persona_nueva,retroalimentacion/no/20261129_102332_firmante1_fdba91.npz,no,no,1.0
-lstm,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,buenos dias,0.615
-lstm,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,hospital,0.613
-lstm,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,cocinar,0.396
-lstm,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,esposa,0.938
-lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105731_firmante1_307a13.npz,hola,hola,0.97
-lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105820_firmante1_89b29f.npz,hola,hola,0.97
-lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105904_firmante1_e6b991.npz,hola,hola,0.97
-lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105940_firmante1_77070a.npz,hola,hola,0.969
-lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_134649_firmante2_49ad36.npz,mama,mama,0.976
-lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_134834_firmante2_c847e8.npz,mama,mama,0.976
-lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_135116_firmante2_b5f3a2.npz,mama,mama,0.976
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152621_firmante1_b4b1d5.npz,cerca,cerca,0.972
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152828_firmante1_bca3f2.npz,cerca,cerca,0.971
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152842_firmante1_8053da.npz,cerca,cerca,0.97
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152918_firmante1_193fb0.npz,cerca,cerca,0.971
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152942_firmante1_725469.npz,cerca,cerca,0.972
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_153107_firmante2_5dc5d7.npz,cerca,cerca,0.972
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_153144_firmante2_dae001.npz,cerca,cerca,0.972
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_153228_firmante2_fe0943.npz,cerca,cerca,0.972
-lstm_mejorada,en_vivo,retroalimentacion/ir/20261128_154231_firmante2_7eb904.npz,ir,ir,0.963
-lstm_mejorada,en_vivo,retroalimentacion/ayudar/20261128_154850_firmante2_80a272.npz,ayudar,ayudar,0.97
-lstm_mejorada,en_vivo,retroalimentacion/ayudar/20261128_155041_firmante1_026fbc.npz,ayudar,ayudar,0.964
-lstm_mejorada,en_vivo,retroalimentacion/ayudar/20261128_155147_firmante1_daecb3.npz,ayudar,ayudar,0.971
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155310_firmante1_7d280f.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155318_firmante1_40e459.npz,lo siento,lo siento,0.976
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155329_firmante1_2e998f.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155334_firmante1_5ae381.npz,lo siento,lo siento,0.979
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155342_firmante1_b87fcb.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155348_firmante1_f24597.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155353_firmante1_e8a11e.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155403_firmante1_944905.npz,lo siento,lo siento,0.981
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155407_firmante1_7cd8e6.npz,lo siento,lo siento,0.98
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155421_firmante1_808fd3.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155428_firmante1_2cf4c1.npz,lo siento,lo siento,0.979
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155438_firmante1_422202.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155444_firmante1_ce839e.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155515_firmante1_1822f1.npz,lo siento,lo siento,0.979
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155522_firmante1_768920.npz,lo siento,lo siento,0.967
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155542_firmante1_66c908.npz,lo siento,lo siento,0.981
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155547_firmante1_8a9d56.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155553_firmante1_643b76.npz,lo siento,lo siento,0.979
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155612_firmante1_58757a.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155618_firmante1_ff5e5e.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155642_firmante1_641836.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155650_firmante1_b90e12.npz,lo siento,lo siento,0.979
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155706_firmante1_482b2e.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155715_firmante1_5b72cb.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155731_firmante1_712e11.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155737_firmante1_50288d.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155744_firmante1_4cff41.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155758_firmante1_0e401c.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155802_firmante1_de3b76.npz,lo siento,lo siento,0.976
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155813_firmante1_cf475e.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155820_firmante1_4dd7a2.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155833_firmante1_c4519e.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155839_firmante1_32698a.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155849_firmante1_bdb564.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155855_firmante1_8b84ae.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155917_firmante1_df795e.npz,lo siento,lo siento,0.976
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155926_firmante1_5d5d16.npz,lo siento,lo siento,0.978
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155933_firmante1_fcdc37.npz,lo siento,lo siento,0.977
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155945_firmante1_404f1a.npz,lo siento,lo siento,0.976
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155958_firmante1_aaee50.npz,lo siento,lo siento,0.976
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_160009_firmante1_e36c0b.npz,lo siento,lo siento,0.976
-lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_160013_firmante1_1d7414.npz,lo siento,lo siento,0.976
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160346_firmante1_b955e8.npz,nombre,nombre,0.971
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160408_firmante1_fe7d29.npz,nombre,nombre,0.971
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160423_firmante1_e7595e.npz,nombre,nombre,0.971
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160440_firmante1_738740.npz,nombre,nombre,0.972
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160452_firmante1_fa2384.npz,nombre,nombre,0.97
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160512_firmante1_c67e4a.npz,nombre,nombre,0.97
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160556_firmante2_840259.npz,nombre,nombre,0.967
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160611_firmante2_8da3ea.npz,nombre,nombre,0.973
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160619_firmante2_5baa21.npz,nombre,nombre,0.972
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160630_firmante2_ccb8d9.npz,nombre,nombre,0.973
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160652_firmante2_7df570.npz,nombre,nombre,0.971
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160703_firmante2_9f2c3b.npz,nombre,nombre,0.97
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160710_firmante2_95d9b3.npz,nombre,nombre,0.971
-lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160725_firmante2_02534f.npz,nombre,nombre,0.972
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_161909_firmante1_394f56.npz,cerca,cerca,0.974
-lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_162458_firmante2_46c3b4.npz,mama,mama,0.974
-lstm_mejorada,en_vivo,retroalimentacion/esposa/20261128_163131_firmante2_8f6524.npz,esposa,esposa,0.972
-lstm_mejorada,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.973
-lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_163421_firmante2_3a42f7.npz,cerca,cerca,0.972
-lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_163807_firmante1_39745a.npz,puedo,puedo,0.964
-lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_163840_firmante1_e0be35.npz,puedo,puedo,0.964
-lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_163920_firmante1_5a7a91.npz,puedo,puedo,0.963
-lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_164009_firmante1_502e5a.npz,puedo,puedo,0.964
-lstm_mejorada,en_vivo,retroalimentacion/hospital/20261128_164532_firmante1_184602.npz,hospital,hospital,0.97
-lstm_mejorada,en_vivo,retroalimentacion/hospital/20261128_164708_firmante1_b26767.npz,hospital,hospital,0.899
+lstm,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,buenos dias,0.63
+lstm,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,hospital,0.615
+lstm,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,hola,0.574
+lstm,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,escribir,0.982
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221716_leo_509e4b.npz,como estas,como estas,0.89
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221722_leo_e7bbc4.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221727_leo_9c11a1.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221734_leo_a7440b.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221740_leo_e303b6.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221746_leo_3b2705.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221753_leo_0f239e.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221759_leo_95546a.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221806_leo_1cc8db.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221812_leo_56f362.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221821_leo_4389b1.npz,como estas,como estas,0.999
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221828_leo_3bceba.npz,como estas,como estas,0.81
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221835_leo_e9822a.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221845_leo_ad79a9.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/como estas/20261129_221851_leo_556be1.npz,como estas,como estas,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222329_leo_4d5132.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222336_leo_d5526b.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222342_leo_c20cec.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222348_leo_3c50ab.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222354_leo_58f952.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222359_leo_19a10c.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222404_leo_58c860.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222409_leo_995f74.npz,estoy bien,estoy bien,0.92
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222414_leo_99bef1.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222419_leo_c156a1.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222424_leo_8fd40c.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222428_leo_097a5f.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222432_leo_201c87.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222438_leo_536402.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/estoy bien/20261129_222443_leo_aef8a3.npz,estoy bien,estoy bien,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222813_leo_c18a7c.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222817_leo_182e72.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222822_leo_f1d326.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222826_leo_6a908d.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222831_leo_293770.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222837_leo_f05158.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222841_leo_d3db5f.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222846_leo_dc828c.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222852_leo_481379.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222856_leo_3c31d3.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222902_leo_e8d31e.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222907_leo_d0e7b4.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222912_leo_27ba84.npz,mas o menos,mas o menos,1.0
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222913_leo_bab829.npz,mas o menos,si,0.751
+lstm,persona_nueva,palabras_nuevas/mas o menos/20261129_222917_leo_8c56db.npz,mas o menos,mas o menos,1.0
+lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105731_firmante1_307a13.npz,hola,hola,0.971
+lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105820_firmante1_89b29f.npz,hola,hola,0.971
+lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105904_firmante1_e6b991.npz,hola,hola,0.971
+lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_105940_firmante1_77070a.npz,hola,hola,0.97
+lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_134649_firmante2_49ad36.npz,mama,mama,0.973
+lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_134834_firmante2_c847e8.npz,mama,mama,0.974
+lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_135116_firmante2_b5f3a2.npz,mama,mama,0.974
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152621_firmante1_b4b1d5.npz,cerca,cerca,0.965
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152828_firmante1_bca3f2.npz,cerca,cerca,0.966
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152842_firmante1_8053da.npz,cerca,cerca,0.962
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152918_firmante1_193fb0.npz,cerca,cerca,0.963
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_152942_firmante1_725469.npz,cerca,cerca,0.966
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_153107_firmante2_5dc5d7.npz,cerca,cerca,0.964
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_153144_firmante2_dae001.npz,cerca,cerca,0.964
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_153228_firmante2_fe0943.npz,cerca,cerca,0.963
+lstm_mejorada,en_vivo,retroalimentacion/ir/20261128_154231_firmante2_7eb904.npz,ir,ir,0.975
+lstm_mejorada,en_vivo,retroalimentacion/ayudar/20261128_154850_firmante2_80a272.npz,ayudar,ayudar,0.969
+lstm_mejorada,en_vivo,retroalimentacion/ayudar/20261128_155041_firmante1_026fbc.npz,ayudar,ayudar,0.923
+lstm_mejorada,en_vivo,retroalimentacion/ayudar/20261128_155147_firmante1_daecb3.npz,ayudar,ayudar,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155310_firmante1_7d280f.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155318_firmante1_40e459.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155329_firmante1_2e998f.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155334_firmante1_5ae381.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155342_firmante1_b87fcb.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155348_firmante1_f24597.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155353_firmante1_e8a11e.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155403_firmante1_944905.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155407_firmante1_7cd8e6.npz,lo siento,lo siento,0.97
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155421_firmante1_808fd3.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155428_firmante1_2cf4c1.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155438_firmante1_422202.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155444_firmante1_ce839e.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155515_firmante1_1822f1.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155522_firmante1_768920.npz,lo siento,lo siento,0.973
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155542_firmante1_66c908.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155547_firmante1_8a9d56.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155553_firmante1_643b76.npz,lo siento,lo siento,0.97
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155612_firmante1_58757a.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155618_firmante1_ff5e5e.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155642_firmante1_641836.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155650_firmante1_b90e12.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155706_firmante1_482b2e.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155715_firmante1_5b72cb.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155731_firmante1_712e11.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155737_firmante1_50288d.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155744_firmante1_4cff41.npz,lo siento,lo siento,0.973
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155758_firmante1_0e401c.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155802_firmante1_de3b76.npz,lo siento,lo siento,0.974
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155813_firmante1_cf475e.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155820_firmante1_4dd7a2.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155833_firmante1_c4519e.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155839_firmante1_32698a.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155849_firmante1_bdb564.npz,lo siento,lo siento,0.973
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155855_firmante1_8b84ae.npz,lo siento,lo siento,0.973
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155917_firmante1_df795e.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155926_firmante1_5d5d16.npz,lo siento,lo siento,0.974
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155933_firmante1_fcdc37.npz,lo siento,lo siento,0.972
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155945_firmante1_404f1a.npz,lo siento,lo siento,0.97
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_155958_firmante1_aaee50.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_160009_firmante1_e36c0b.npz,lo siento,lo siento,0.971
+lstm_mejorada,en_vivo,retroalimentacion/lo siento/20261128_160013_firmante1_1d7414.npz,lo siento,lo siento,0.974
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160346_firmante1_b955e8.npz,nombre,nombre,0.967
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160408_firmante1_fe7d29.npz,nombre,nombre,0.966
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160423_firmante1_e7595e.npz,nombre,nombre,0.967
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160440_firmante1_738740.npz,nombre,nombre,0.965
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160452_firmante1_fa2384.npz,nombre,nombre,0.966
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160512_firmante1_c67e4a.npz,nombre,nombre,0.965
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160556_firmante2_840259.npz,nombre,nombre,0.97
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160611_firmante2_8da3ea.npz,nombre,nombre,0.967
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160619_firmante2_5baa21.npz,nombre,nombre,0.965
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160630_firmante2_ccb8d9.npz,nombre,nombre,0.968
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160652_firmante2_7df570.npz,nombre,nombre,0.966
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160703_firmante2_9f2c3b.npz,nombre,nombre,0.967
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160710_firmante2_95d9b3.npz,nombre,nombre,0.968
+lstm_mejorada,en_vivo,retroalimentacion/nombre/20261128_160725_firmante2_02534f.npz,nombre,nombre,0.968
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_161909_firmante1_394f56.npz,cerca,cerca,0.965
+lstm_mejorada,en_vivo,retroalimentacion/mama/20261128_162458_firmante2_46c3b4.npz,mama,mama,0.971
+lstm_mejorada,en_vivo,retroalimentacion/esposa/20261128_163131_firmante2_8f6524.npz,esposa,esposa,0.97
+lstm_mejorada,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.97
+lstm_mejorada,en_vivo,retroalimentacion/cerca/20261128_163421_firmante2_3a42f7.npz,cerca,cerca,0.964
+lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_163807_firmante1_39745a.npz,puedo,puedo,0.977
+lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_163840_firmante1_e0be35.npz,puedo,puedo,0.978
+lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_163920_firmante1_5a7a91.npz,puedo,puedo,0.978
+lstm_mejorada,en_vivo,retroalimentacion/puedo/20261128_164009_firmante1_502e5a.npz,puedo,puedo,0.978
+lstm_mejorada,en_vivo,retroalimentacion/hospital/20261128_164532_firmante1_184602.npz,hospital,hospital,0.972
+lstm_mejorada,en_vivo,retroalimentacion/hospital/20261128_164708_firmante1_b26767.npz,hospital,hospital,0.875
 lstm_mejorada,en_vivo,retroalimentacion/hola/20261128_164853_firmante1_90adf5.npz,hola,hola,0.973
-lstm_mejorada,en_vivo,retroalimentacion/claro/20261128_173630_firmante2_6496df.npz,claro,claro,0.964
-lstm_mejorada,en_vivo,retroalimentacion/claro/20261128_173721_firmante2_a2b5e3.npz,claro,claro,0.959
-lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173836_firmante2_1d8b4a.npz,oscuro,oscuro,0.973
-lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173850_firmante2_20258c.npz,oscuro,oscuro,0.974
-lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173906_firmante2_1fc54c.npz,oscuro,oscuro,0.977
-lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,oscuro,0.968
-lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,0.972
-lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_174004_firmante2_8e0080.npz,oscuro,oscuro,0.976
-lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_174015_firmante2_fb0352.npz,oscuro,oscuro,0.968
-lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,0.973
-lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174402_firmante2_caf07d.npz,buenas tardes,buenas tardes,0.975
+lstm_mejorada,en_vivo,retroalimentacion/claro/20261128_173630_firmante2_6496df.npz,claro,claro,0.975
+lstm_mejorada,en_vivo,retroalimentacion/claro/20261128_173721_firmante2_a2b5e3.npz,claro,claro,0.974
+lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173836_firmante2_1d8b4a.npz,oscuro,oscuro,0.97
+lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173850_firmante2_20258c.npz,oscuro,oscuro,0.972
+lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173906_firmante2_1fc54c.npz,oscuro,oscuro,0.975
+lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,oscuro,0.924
+lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,0.967
+lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_174004_firmante2_8e0080.npz,oscuro,oscuro,0.97
+lstm_mejorada,en_vivo,retroalimentacion/oscuro/20261128_174015_firmante2_fb0352.npz,oscuro,oscuro,0.972
+lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,0.972
+lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174402_firmante2_caf07d.npz,buenas tardes,buenas tardes,0.972
 lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174439_firmante2_243f8f.npz,buenas tardes,buenas tardes,0.972
 lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174526_firmante2_cdd392.npz,buenas tardes,buenas tardes,0.972
-lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174735_firmante1_9a85cd.npz,buenas tardes,buenas tardes,0.978
-lstm_mejorada,en_vivo,retroalimentacion/cocinar/20261128_175011_firmante1_f3c760.npz,cocinar,cocinar,0.969
-lstm_mejorada,en_vivo,retroalimentacion/cocinar/20261128_175131_firmante1_adb819.npz,cocinar,cocinar,0.962
-lstm_mejorada,en_vivo,retroalimentacion/comprar/20261128_184749_firmante1_b59406.npz,comprar,comprar,0.96
-lstm_mejorada,en_vivo,retroalimentacion/comprar/20261128_184858_firmante1_aa7c72.npz,comprar,comprar,0.958
-lstm_mejorada,en_vivo,retroalimentacion/comprar/20261128_184949_firmante1_498b9a.npz,comprar,comprar,0.965
-lstm_mejorada,en_vivo,retroalimentacion/practicar/20261128_185532_firmante1_1229e5.npz,practicar,practicar,0.977
-lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_185920_firmante1_5d198f.npz,porfavor,porfavor,0.981
-lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190008_firmante1_4ce39b.npz,porfavor,porfavor,0.978
-lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190106_firmante1_7bf9e2.npz,porfavor,porfavor,0.982
-lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190344_firmante2_a99467.npz,porfavor,porfavor,0.98
-lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190435_firmante2_10b39d.npz,porfavor,porfavor,0.981
-lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190534_firmante2_0fc6c0.npz,porfavor,porfavor,0.981
-lstm_mejorada,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.972
-lstm_mejorada,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.966
-lstm_mejorada,en_vivo,retroalimentacion/chau/20261128_191625_firmante1_7361c7.npz,chau,chau,0.976
-lstm_mejorada,en_vivo,retroalimentacion/chau/20261128_191833_firmante2_f90f3e.npz,chau,chau,0.98
-lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192059_firmante1_0b7813.npz,comer,comer,0.951
-lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192145_firmante1_b593a2.npz,comer,comer,0.945
-lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192301_firmante2_8b787c.npz,comer,comer,0.955
-lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192356_firmante2_1c4014.npz,comer,comer,0.766
-lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_192705_firmante1_cc05a2.npz,dormir,dormir,0.951
-lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_192815_firmante1_8f378e.npz,dormir,dormir,0.959
-lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_192944_firmante2_fe4108.npz,dormir,dormir,0.958
-lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_193051_firmante2_18c063.npz,dormir,dormir,0.957
-lstm_mejorada,en_vivo,retroalimentacion/escribir/20261128_193620_firmante2_d49fb3.npz,escribir,escribir,0.974
-lstm_mejorada,en_vivo,retroalimentacion/falso/20261128_194128_firmante1_e326e5.npz,falso,falso,0.972
-lstm_mejorada,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.808
+lstm_mejorada,en_vivo,retroalimentacion/buenas tardes/20261128_174735_firmante1_9a85cd.npz,buenas tardes,buenas tardes,0.975
+lstm_mejorada,en_vivo,retroalimentacion/cocinar/20261128_175011_firmante1_f3c760.npz,cocinar,cocinar,0.971
+lstm_mejorada,en_vivo,retroalimentacion/cocinar/20261128_175131_firmante1_adb819.npz,cocinar,cocinar,0.973
+lstm_mejorada,en_vivo,retroalimentacion/comprar/20261128_184749_firmante1_b59406.npz,comprar,comprar,0.969
+lstm_mejorada,en_vivo,retroalimentacion/comprar/20261128_184858_firmante1_aa7c72.npz,comprar,comprar,0.969
+lstm_mejorada,en_vivo,retroalimentacion/comprar/20261128_184949_firmante1_498b9a.npz,comprar,comprar,0.971
+lstm_mejorada,en_vivo,retroalimentacion/practicar/20261128_185532_firmante1_1229e5.npz,practicar,practicar,0.974
+lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_185920_firmante1_5d198f.npz,porfavor,porfavor,0.968
+lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190008_firmante1_4ce39b.npz,porfavor,porfavor,0.967
+lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190106_firmante1_7bf9e2.npz,porfavor,porfavor,0.965
+lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190344_firmante2_a99467.npz,porfavor,porfavor,0.967
+lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190435_firmante2_10b39d.npz,porfavor,porfavor,0.969
+lstm_mejorada,en_vivo,retroalimentacion/porfavor/20261128_190534_firmante2_0fc6c0.npz,porfavor,porfavor,0.966
+lstm_mejorada,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.971
+lstm_mejorada,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.772
+lstm_mejorada,en_vivo,retroalimentacion/chau/20261128_191625_firmante1_7361c7.npz,chau,chau,0.979
+lstm_mejorada,en_vivo,retroalimentacion/chau/20261128_191833_firmante2_f90f3e.npz,chau,chau,0.982
+lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192059_firmante1_0b7813.npz,comer,comer,0.969
+lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192145_firmante1_b593a2.npz,comer,comer,0.97
+lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192301_firmante2_8b787c.npz,comer,comer,0.972
+lstm_mejorada,en_vivo,retroalimentacion/comer/20261128_192356_firmante2_1c4014.npz,comer,comer,0.954
+lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_192705_firmante1_cc05a2.npz,dormir,dormir,0.974
+lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_192815_firmante1_8f378e.npz,dormir,dormir,0.975
+lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_192944_firmante2_fe4108.npz,dormir,dormir,0.973
+lstm_mejorada,en_vivo,retroalimentacion/dormir/20261128_193051_firmante2_18c063.npz,dormir,dormir,0.976
+lstm_mejorada,en_vivo,retroalimentacion/escribir/20261128_193620_firmante2_d49fb3.npz,escribir,escribir,0.968
+lstm_mejorada,en_vivo,retroalimentacion/falso/20261128_194128_firmante1_e326e5.npz,falso,falso,0.97
+lstm_mejorada,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.825
 lstm_mejorada,en_vivo,retroalimentacion/falso/20261128_194425_firmante2_b756b0.npz,falso,falso,0.97
-lstm_mejorada,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,0.835
-lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195123_firmante2_4aca48.npz,familia,familia,0.968
-lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195150_firmante2_6d70dc.npz,familia,familia,0.957
-lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195220_firmante2_e29143.npz,familia,familia,0.959
-lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195252_firmante2_bcb722.npz,familia,familia,0.958
-lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202608_firmante1_406af3.npz,no,no,0.965
-lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202643_firmante1_862982.npz,no,no,0.967
-lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202715_firmante1_ece150.npz,no,no,0.968
-lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202752_firmante1_67c57b.npz,no,no,0.973
-lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202904_firmante2_f4ad31.npz,no,no,0.962
-lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202946_firmante2_be6231.npz,no,no,0.966
-lstm_mejorada,en_vivo,retroalimentacion/no/20261128_203011_firmante2_179493.npz,no,no,0.966
+lstm_mejorada,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,0.97
+lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195123_firmante2_4aca48.npz,familia,familia,0.958
+lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195150_firmante2_6d70dc.npz,familia,familia,0.972
+lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195220_firmante2_e29143.npz,familia,familia,0.972
+lstm_mejorada,en_vivo,retroalimentacion/familia/20261128_195252_firmante2_bcb722.npz,familia,familia,0.972
+lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202608_firmante1_406af3.npz,no,no,0.966
+lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202643_firmante1_862982.npz,no,no,0.968
+lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202715_firmante1_ece150.npz,no,no,0.966
+lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202752_firmante1_67c57b.npz,no,no,0.964
+lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202904_firmante2_f4ad31.npz,no,no,0.965
+lstm_mejorada,en_vivo,retroalimentacion/no/20261128_202946_firmante2_be6231.npz,no,no,0.967
+lstm_mejorada,en_vivo,retroalimentacion/no/20261128_203011_firmante2_179493.npz,no,no,0.963
 lstm_mejorada,en_vivo,retroalimentacion/no/20261128_203038_firmante2_98f1ee.npz,no,no,0.968
 lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203151_firmante1_adf1a8.npz,te amo,te amo,0.969
-lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203226_firmante1_666b47.npz,te amo,te amo,0.969
-lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203300_firmante1_c35b4d.npz,te amo,te amo,0.969
-lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203340_firmante1_9966f0.npz,te amo,te amo,0.728
-lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203448_firmante2_551ca4.npz,te amo,te amo,0.971
-lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203525_firmante2_fe50b5.npz,te amo,te amo,0.971
-lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203602_firmante2_f99c4a.npz,te amo,te amo,0.97
+lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203226_firmante1_666b47.npz,te amo,te amo,0.97
+lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203300_firmante1_c35b4d.npz,te amo,te amo,0.968
+lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203340_firmante1_9966f0.npz,te amo,te amo,0.953
+lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203448_firmante2_551ca4.npz,te amo,te amo,0.969
+lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203525_firmante2_fe50b5.npz,te amo,te amo,0.967
+lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203602_firmante2_f99c4a.npz,te amo,te amo,0.968
 lstm_mejorada,en_vivo,retroalimentacion/te amo/20261128_203640_firmante2_09437c.npz,te amo,te amo,0.969
-lstm_mejorada,en_vivo,retroalimentacion/si/20261128_210705_firmante1_d285fe.npz,si,si,0.981
-lstm_mejorada,en_vivo,retroalimentacion/si/20261128_210807_firmante1_6fcbf4.npz,si,si,0.981
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152345_firmante1_c3e080.npz,lejos,lejos,0.973
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152350_firmante1_461722.npz,lejos,lejos,0.973
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152357_firmante1_2ba760.npz,lejos,lejos,0.972
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,0.966
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152409_firmante1_7b821f.npz,lejos,lejos,0.973
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,0.972
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,0.873
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152422_firmante1_b1af56.npz,lejos,lejos,0.973
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152427_firmante1_217840.npz,lejos,lejos,0.972
-lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170058_firmante1_e65be6.npz,gracias,gracias,0.97
-lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170101_firmante1_4f02ac.npz,gracias,gracias,0.97
-lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170104_firmante1_aec691.npz,gracias,gracias,0.962
-lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170107_firmante1_e684d0.npz,gracias,gracias,0.97
-lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170258_firmante2_2a0510.npz,gracias,gracias,0.972
-lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170305_firmante2_d7ceb1.npz,gracias,gracias,0.969
-lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170309_firmante2_d734c0.npz,gracias,gracias,0.972
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,0.96
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,lejos,0.865
-lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_205900_firmante2_f6120d.npz,lejos,lejos,0.963
+lstm_mejorada,en_vivo,retroalimentacion/si/20261128_210705_firmante1_d285fe.npz,si,si,0.974
+lstm_mejorada,en_vivo,retroalimentacion/si/20261128_210807_firmante1_6fcbf4.npz,si,si,0.974
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152345_firmante1_c3e080.npz,lejos,lejos,0.976
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152350_firmante1_461722.npz,lejos,lejos,0.976
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152357_firmante1_2ba760.npz,lejos,lejos,0.975
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,0.947
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152409_firmante1_7b821f.npz,lejos,lejos,0.976
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,0.975
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,0.581
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152422_firmante1_b1af56.npz,lejos,lejos,0.976
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_152427_firmante1_217840.npz,lejos,lejos,0.976
+lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170058_firmante1_e65be6.npz,gracias,gracias,0.975
+lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170101_firmante1_4f02ac.npz,gracias,gracias,0.975
+lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170104_firmante1_aec691.npz,gracias,gracias,0.974
+lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170107_firmante1_e684d0.npz,gracias,gracias,0.975
+lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170258_firmante2_2a0510.npz,gracias,gracias,0.976
+lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170305_firmante2_d7ceb1.npz,gracias,gracias,0.975
+lstm_mejorada,en_vivo,palabras_nuevas/gracias/20261128_170309_firmante2_d734c0.npz,gracias,gracias,0.973
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,0.942
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,lejos,0.808
+lstm_mejorada,en_vivo,palabras_nuevas/lejos/20261128_205900_firmante2_f6120d.npz,lejos,lejos,0.974
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_221640_abel_a7cdcb.npz,como estas,como estas,0.97
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_221646_abel_65aefd.npz,como estas,como estas,0.97
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_222033_marcos_492344.npz,como estas,como estas,0.971
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_222039_marcos_f2f4e4.npz,como estas,como estas,0.971
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_222300_marcos_63b3b1.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_222307_marcos_edc5ce.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_222615_juan_df3955.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_222619_juan_a8460e.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_222753_juan_fd2908.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_222757_juan_b6c9b0.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_223043_ruben_c37e90.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_223047_ruben_9fbc60.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_224025_abel_de3093.npz,mas o menos,mas o menos,0.521
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_224028_abel_87717c.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_224136_abel_e2f590.npz,estoy bien,estoy bien,0.974
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_224139_abel_b9f6cc.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_224304_juan_304429.npz,como estas,como estas,0.964
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_224308_juan_74308e.npz,como estas,como estas,0.97
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_224455_marcos_34acbb.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,en_vivo,palabras_nuevas/mas o menos/20261129_224458_marcos_8d48c1.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_224628_ruben_18a54e.npz,como estas,como estas,0.97
+lstm_mejorada,en_vivo,palabras_nuevas/como estas/20261129_224632_ruben_463f4a.npz,como estas,como estas,0.972
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_224732_ruben_412343.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,en_vivo,palabras_nuevas/estoy bien/20261129_224735_ruben_476842.npz,estoy bien,estoy bien,0.973
 lstm_mejorada,persona_nueva,retroalimentacion/hola/20261129_102028_firmante1_a25903.npz,hola,hola,0.971
-lstm_mejorada,persona_nueva,retroalimentacion/gracias/20261129_102046_firmante1_11a661.npz,gracias,gracias,0.968
-lstm_mejorada,persona_nueva,retroalimentacion/cerca/20261129_102055_firmante1_c7e434.npz,cerca,cerca,0.974
-lstm_mejorada,persona_nueva,retroalimentacion/mama/20261129_102107_firmante1_898606.npz,mama,mama,0.967
-lstm_mejorada,persona_nueva,retroalimentacion/papa/20261129_102116_firmante1_c8f93d.npz,papa,papa,0.95
-lstm_mejorada,persona_nueva,retroalimentacion/lejos/20261129_102149_firmante1_d49ebd.npz,lejos,lejos,0.573
+lstm_mejorada,persona_nueva,retroalimentacion/gracias/20261129_102046_firmante1_11a661.npz,gracias,gracias,0.975
+lstm_mejorada,persona_nueva,retroalimentacion/cerca/20261129_102055_firmante1_c7e434.npz,cerca,cerca,0.965
+lstm_mejorada,persona_nueva,retroalimentacion/mama/20261129_102107_firmante1_898606.npz,mama,mama,0.972
+lstm_mejorada,persona_nueva,retroalimentacion/papa/20261129_102116_firmante1_c8f93d.npz,papa,papa,0.853
+lstm_mejorada,persona_nueva,retroalimentacion/lejos/20261129_102149_firmante1_d49ebd.npz,lejos,lejos,0.963
 lstm_mejorada,persona_nueva,retroalimentacion/hospital/20261129_102200_firmante1_1fce2a.npz,hospital,hospital,0.969
-lstm_mejorada,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,oscuro,0.942
-lstm_mejorada,persona_nueva,retroalimentacion/oscuro/20261129_102232_firmante1_ac7cbb.npz,oscuro,oscuro,0.973
-lstm_mejorada,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,verdad,0.92
-lstm_mejorada,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,falso,0.619
-lstm_mejorada,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,si,0.959
-lstm_mejorada,persona_nueva,retroalimentacion/no/20261129_102332_firmante1_fdba91.npz,no,no,0.966
-lstm_mejorada,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,hospital,0.639
-lstm_mejorada,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,hospital,0.671
-lstm_mejorada,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,esposa,0.241
-lstm_mejorada,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,escribir,0.393
-stgcn,en_vivo,retroalimentacion/hola/20261128_105731_firmante1_307a13.npz,hola,hola,0.948
-stgcn,en_vivo,retroalimentacion/hola/20261128_105820_firmante1_89b29f.npz,hola,hola,0.914
-stgcn,en_vivo,retroalimentacion/hola/20261128_105904_firmante1_e6b991.npz,hola,hola,0.884
-stgcn,en_vivo,retroalimentacion/hola/20261128_105940_firmante1_77070a.npz,hola,hola,0.926
-stgcn,en_vivo,retroalimentacion/mama/20261128_134649_firmante2_49ad36.npz,mama,mama,0.919
-stgcn,en_vivo,retroalimentacion/mama/20261128_134834_firmante2_c847e8.npz,mama,mama,0.935
-stgcn,en_vivo,retroalimentacion/mama/20261128_135116_firmante2_b5f3a2.npz,mama,mama,0.934
-stgcn,en_vivo,retroalimentacion/cerca/20261128_152621_firmante1_b4b1d5.npz,cerca,cerca,0.887
-stgcn,en_vivo,retroalimentacion/cerca/20261128_152828_firmante1_bca3f2.npz,cerca,cerca,0.972
-stgcn,en_vivo,retroalimentacion/cerca/20261128_152842_firmante1_8053da.npz,cerca,cerca,0.937
-stgcn,en_vivo,retroalimentacion/cerca/20261128_152918_firmante1_193fb0.npz,cerca,cerca,0.946
-stgcn,en_vivo,retroalimentacion/cerca/20261128_152942_firmante1_725469.npz,cerca,cerca,0.941
-stgcn,en_vivo,retroalimentacion/cerca/20261128_153107_firmante2_5dc5d7.npz,cerca,cerca,0.945
-stgcn,en_vivo,retroalimentacion/cerca/20261128_153144_firmante2_dae001.npz,cerca,cerca,0.929
-stgcn,en_vivo,retroalimentacion/cerca/20261128_153228_firmante2_fe0943.npz,cerca,cerca,0.97
-stgcn,en_vivo,retroalimentacion/ir/20261128_154231_firmante2_7eb904.npz,ir,ir,0.887
-stgcn,en_vivo,retroalimentacion/ayudar/20261128_154850_firmante2_80a272.npz,ayudar,ayudar,0.913
-stgcn,en_vivo,retroalimentacion/ayudar/20261128_155041_firmante1_026fbc.npz,ayudar,ayudar,0.918
-stgcn,en_vivo,retroalimentacion/ayudar/20261128_155147_firmante1_daecb3.npz,ayudar,ayudar,0.984
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155310_firmante1_7d280f.npz,lo siento,lo siento,0.914
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155318_firmante1_40e459.npz,lo siento,lo siento,0.927
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155329_firmante1_2e998f.npz,lo siento,lo siento,0.923
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155334_firmante1_5ae381.npz,lo siento,lo siento,0.899
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155342_firmante1_b87fcb.npz,lo siento,lo siento,0.902
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155348_firmante1_f24597.npz,lo siento,lo siento,0.884
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155353_firmante1_e8a11e.npz,lo siento,lo siento,0.913
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155403_firmante1_944905.npz,lo siento,lo siento,0.907
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155407_firmante1_7cd8e6.npz,lo siento,lo siento,0.906
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155421_firmante1_808fd3.npz,lo siento,lo siento,0.9
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155428_firmante1_2cf4c1.npz,lo siento,lo siento,0.9
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155438_firmante1_422202.npz,lo siento,lo siento,0.9
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155444_firmante1_ce839e.npz,lo siento,lo siento,0.914
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155515_firmante1_1822f1.npz,lo siento,lo siento,0.927
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155522_firmante1_768920.npz,lo siento,lo siento,0.889
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155542_firmante1_66c908.npz,lo siento,lo siento,0.925
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155547_firmante1_8a9d56.npz,lo siento,lo siento,0.868
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155553_firmante1_643b76.npz,lo siento,lo siento,0.858
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155612_firmante1_58757a.npz,lo siento,lo siento,0.837
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155618_firmante1_ff5e5e.npz,lo siento,lo siento,0.92
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155642_firmante1_641836.npz,lo siento,lo siento,0.884
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155650_firmante1_b90e12.npz,lo siento,lo siento,0.911
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155706_firmante1_482b2e.npz,lo siento,lo siento,0.881
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155715_firmante1_5b72cb.npz,lo siento,lo siento,0.894
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155731_firmante1_712e11.npz,lo siento,lo siento,0.891
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155737_firmante1_50288d.npz,lo siento,lo siento,0.91
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155744_firmante1_4cff41.npz,lo siento,lo siento,0.928
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155758_firmante1_0e401c.npz,lo siento,lo siento,0.799
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155802_firmante1_de3b76.npz,lo siento,lo siento,0.928
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155813_firmante1_cf475e.npz,lo siento,lo siento,0.905
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155820_firmante1_4dd7a2.npz,lo siento,lo siento,0.892
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155833_firmante1_c4519e.npz,lo siento,lo siento,0.882
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155839_firmante1_32698a.npz,lo siento,lo siento,0.869
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155849_firmante1_bdb564.npz,lo siento,lo siento,0.906
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155855_firmante1_8b84ae.npz,lo siento,lo siento,0.925
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155917_firmante1_df795e.npz,lo siento,lo siento,0.9
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155926_firmante1_5d5d16.npz,lo siento,lo siento,0.923
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155933_firmante1_fcdc37.npz,lo siento,lo siento,0.894
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155945_firmante1_404f1a.npz,lo siento,lo siento,0.905
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_155958_firmante1_aaee50.npz,lo siento,lo siento,0.908
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_160009_firmante1_e36c0b.npz,lo siento,lo siento,0.913
-stgcn,en_vivo,retroalimentacion/lo siento/20261128_160013_firmante1_1d7414.npz,lo siento,lo siento,0.922
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160346_firmante1_b955e8.npz,nombre,nombre,0.905
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160408_firmante1_fe7d29.npz,nombre,nombre,0.907
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160423_firmante1_e7595e.npz,nombre,nombre,0.932
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160440_firmante1_738740.npz,nombre,nombre,0.933
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160452_firmante1_fa2384.npz,nombre,nombre,0.932
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160512_firmante1_c67e4a.npz,nombre,nombre,0.962
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160556_firmante2_840259.npz,nombre,nombre,0.882
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160611_firmante2_8da3ea.npz,nombre,nombre,0.926
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160619_firmante2_5baa21.npz,nombre,nombre,0.935
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160630_firmante2_ccb8d9.npz,nombre,nombre,0.951
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160652_firmante2_7df570.npz,nombre,nombre,0.977
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160703_firmante2_9f2c3b.npz,nombre,nombre,0.95
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160710_firmante2_95d9b3.npz,nombre,nombre,0.834
-stgcn,en_vivo,retroalimentacion/nombre/20261128_160725_firmante2_02534f.npz,nombre,nombre,0.928
-stgcn,en_vivo,retroalimentacion/cerca/20261128_161909_firmante1_394f56.npz,cerca,cerca,0.923
-stgcn,en_vivo,retroalimentacion/mama/20261128_162458_firmante2_46c3b4.npz,mama,mama,0.927
-stgcn,en_vivo,retroalimentacion/esposa/20261128_163131_firmante2_8f6524.npz,esposa,esposa,0.93
-stgcn,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.867
-stgcn,en_vivo,retroalimentacion/cerca/20261128_163421_firmante2_3a42f7.npz,cerca,cerca,0.968
-stgcn,en_vivo,retroalimentacion/puedo/20261128_163807_firmante1_39745a.npz,puedo,puedo,0.955
-stgcn,en_vivo,retroalimentacion/puedo/20261128_163840_firmante1_e0be35.npz,puedo,puedo,0.969
-stgcn,en_vivo,retroalimentacion/puedo/20261128_163920_firmante1_5a7a91.npz,puedo,puedo,0.934
-stgcn,en_vivo,retroalimentacion/puedo/20261128_164009_firmante1_502e5a.npz,puedo,puedo,0.952
-stgcn,en_vivo,retroalimentacion/hospital/20261128_164532_firmante1_184602.npz,hospital,hospital,0.942
-stgcn,en_vivo,retroalimentacion/hospital/20261128_164708_firmante1_b26767.npz,hospital,hospital,0.931
-stgcn,en_vivo,retroalimentacion/hola/20261128_164853_firmante1_90adf5.npz,hola,hola,0.886
-stgcn,en_vivo,retroalimentacion/claro/20261128_173630_firmante2_6496df.npz,claro,claro,0.951
-stgcn,en_vivo,retroalimentacion/claro/20261128_173721_firmante2_a2b5e3.npz,claro,claro,0.941
-stgcn,en_vivo,retroalimentacion/oscuro/20261128_173836_firmante2_1d8b4a.npz,oscuro,oscuro,0.965
-stgcn,en_vivo,retroalimentacion/oscuro/20261128_173850_firmante2_20258c.npz,oscuro,oscuro,0.978
-stgcn,en_vivo,retroalimentacion/oscuro/20261128_173906_firmante2_1fc54c.npz,oscuro,oscuro,0.979
-stgcn,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,oscuro,0.951
-stgcn,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,0.97
-stgcn,en_vivo,retroalimentacion/oscuro/20261128_174004_firmante2_8e0080.npz,oscuro,oscuro,0.919
-stgcn,en_vivo,retroalimentacion/oscuro/20261128_174015_firmante2_fb0352.npz,oscuro,oscuro,0.951
-stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,0.935
-stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174402_firmante2_caf07d.npz,buenas tardes,buenas tardes,0.908
-stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174439_firmante2_243f8f.npz,buenas tardes,buenas tardes,0.935
-stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174526_firmante2_cdd392.npz,buenas tardes,buenas tardes,0.956
-stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174735_firmante1_9a85cd.npz,buenas tardes,buenas tardes,0.967
-stgcn,en_vivo,retroalimentacion/cocinar/20261128_175011_firmante1_f3c760.npz,cocinar,cocinar,0.669
-stgcn,en_vivo,retroalimentacion/cocinar/20261128_175131_firmante1_adb819.npz,cocinar,cocinar,0.81
-stgcn,en_vivo,retroalimentacion/comprar/20261128_184749_firmante1_b59406.npz,comprar,comprar,0.792
-stgcn,en_vivo,retroalimentacion/comprar/20261128_184858_firmante1_aa7c72.npz,comprar,comprar,0.867
-stgcn,en_vivo,retroalimentacion/comprar/20261128_184949_firmante1_498b9a.npz,comprar,comprar,0.953
-stgcn,en_vivo,retroalimentacion/practicar/20261128_185532_firmante1_1229e5.npz,practicar,practicar,0.973
-stgcn,en_vivo,retroalimentacion/porfavor/20261128_185920_firmante1_5d198f.npz,porfavor,porfavor,0.938
-stgcn,en_vivo,retroalimentacion/porfavor/20261128_190008_firmante1_4ce39b.npz,porfavor,porfavor,0.933
-stgcn,en_vivo,retroalimentacion/porfavor/20261128_190106_firmante1_7bf9e2.npz,porfavor,porfavor,0.943
-stgcn,en_vivo,retroalimentacion/porfavor/20261128_190344_firmante2_a99467.npz,porfavor,porfavor,0.922
-stgcn,en_vivo,retroalimentacion/porfavor/20261128_190435_firmante2_10b39d.npz,porfavor,porfavor,0.956
-stgcn,en_vivo,retroalimentacion/porfavor/20261128_190534_firmante2_0fc6c0.npz,porfavor,porfavor,0.931
-stgcn,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.976
-stgcn,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.811
-stgcn,en_vivo,retroalimentacion/chau/20261128_191625_firmante1_7361c7.npz,chau,chau,0.939
-stgcn,en_vivo,retroalimentacion/chau/20261128_191833_firmante2_f90f3e.npz,chau,chau,0.836
-stgcn,en_vivo,retroalimentacion/comer/20261128_192059_firmante1_0b7813.npz,comer,comer,0.951
-stgcn,en_vivo,retroalimentacion/comer/20261128_192145_firmante1_b593a2.npz,comer,comer,0.932
-stgcn,en_vivo,retroalimentacion/comer/20261128_192301_firmante2_8b787c.npz,comer,comer,0.948
-stgcn,en_vivo,retroalimentacion/comer/20261128_192356_firmante2_1c4014.npz,comer,comer,0.936
-stgcn,en_vivo,retroalimentacion/dormir/20261128_192705_firmante1_cc05a2.npz,dormir,dormir,0.949
-stgcn,en_vivo,retroalimentacion/dormir/20261128_192815_firmante1_8f378e.npz,dormir,dormir,0.929
-stgcn,en_vivo,retroalimentacion/dormir/20261128_192944_firmante2_fe4108.npz,dormir,dormir,0.95
-stgcn,en_vivo,retroalimentacion/dormir/20261128_193051_firmante2_18c063.npz,dormir,dormir,0.94
-stgcn,en_vivo,retroalimentacion/escribir/20261128_193620_firmante2_d49fb3.npz,escribir,escribir,0.93
-stgcn,en_vivo,retroalimentacion/falso/20261128_194128_firmante1_e326e5.npz,falso,falso,0.933
-stgcn,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.76
-stgcn,en_vivo,retroalimentacion/falso/20261128_194425_firmante2_b756b0.npz,falso,falso,0.915
-stgcn,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,0.837
-stgcn,en_vivo,retroalimentacion/familia/20261128_195123_firmante2_4aca48.npz,familia,familia,0.903
-stgcn,en_vivo,retroalimentacion/familia/20261128_195150_firmante2_6d70dc.npz,familia,familia,0.925
-stgcn,en_vivo,retroalimentacion/familia/20261128_195220_firmante2_e29143.npz,familia,familia,0.937
-stgcn,en_vivo,retroalimentacion/familia/20261128_195252_firmante2_bcb722.npz,familia,familia,0.939
-stgcn,en_vivo,retroalimentacion/no/20261128_202608_firmante1_406af3.npz,no,no,0.911
-stgcn,en_vivo,retroalimentacion/no/20261128_202643_firmante1_862982.npz,no,no,0.942
-stgcn,en_vivo,retroalimentacion/no/20261128_202715_firmante1_ece150.npz,no,no,0.929
-stgcn,en_vivo,retroalimentacion/no/20261128_202752_firmante1_67c57b.npz,no,no,0.884
-stgcn,en_vivo,retroalimentacion/no/20261128_202904_firmante2_f4ad31.npz,no,no,0.929
-stgcn,en_vivo,retroalimentacion/no/20261128_202946_firmante2_be6231.npz,no,no,0.936
-stgcn,en_vivo,retroalimentacion/no/20261128_203011_firmante2_179493.npz,no,no,0.936
-stgcn,en_vivo,retroalimentacion/no/20261128_203038_firmante2_98f1ee.npz,no,no,0.949
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203151_firmante1_adf1a8.npz,te amo,te amo,0.934
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203226_firmante1_666b47.npz,te amo,te amo,0.872
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203300_firmante1_c35b4d.npz,te amo,te amo,0.929
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203340_firmante1_9966f0.npz,te amo,te amo,0.93
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203448_firmante2_551ca4.npz,te amo,te amo,0.943
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203525_firmante2_fe50b5.npz,te amo,te amo,0.935
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203602_firmante2_f99c4a.npz,te amo,te amo,0.923
-stgcn,en_vivo,retroalimentacion/te amo/20261128_203640_firmante2_09437c.npz,te amo,te amo,0.916
-stgcn,en_vivo,retroalimentacion/si/20261128_210705_firmante1_d285fe.npz,si,si,0.939
-stgcn,en_vivo,retroalimentacion/si/20261128_210807_firmante1_6fcbf4.npz,si,si,0.949
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152345_firmante1_c3e080.npz,lejos,lejos,0.913
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152350_firmante1_461722.npz,lejos,lejos,0.915
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152357_firmante1_2ba760.npz,lejos,lejos,0.918
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,0.828
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152409_firmante1_7b821f.npz,lejos,lejos,0.917
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,0.93
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,0.813
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152422_firmante1_b1af56.npz,lejos,lejos,0.909
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_152427_firmante1_217840.npz,lejos,lejos,0.912
+lstm_mejorada,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,oscuro,0.969
+lstm_mejorada,persona_nueva,retroalimentacion/oscuro/20261129_102232_firmante1_ac7cbb.npz,oscuro,oscuro,0.97
+lstm_mejorada,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,verdad,0.97
+lstm_mejorada,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,falso,0.585
+lstm_mejorada,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,si,0.447
+lstm_mejorada,persona_nueva,retroalimentacion/no/20261129_102332_firmante1_fdba91.npz,no,no,0.967
+lstm_mejorada,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,hospital,0.641
+lstm_mejorada,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,hospital,0.681
+lstm_mejorada,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,hola,0.631
+lstm_mejorada,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,falso,0.821
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221716_leo_509e4b.npz,como estas,como estas,0.853
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221722_leo_e7bbc4.npz,como estas,como estas,0.969
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221727_leo_9c11a1.npz,como estas,como estas,0.971
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221734_leo_a7440b.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221740_leo_e303b6.npz,como estas,como estas,0.969
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221746_leo_3b2705.npz,como estas,como estas,0.969
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221753_leo_0f239e.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221759_leo_95546a.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221806_leo_1cc8db.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221812_leo_56f362.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221821_leo_4389b1.npz,como estas,como estas,0.967
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221828_leo_3bceba.npz,como estas,como estas,0.773
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221835_leo_e9822a.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221845_leo_ad79a9.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/como estas/20261129_221851_leo_556be1.npz,como estas,como estas,0.97
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222329_leo_4d5132.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222336_leo_d5526b.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222342_leo_c20cec.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222348_leo_3c50ab.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222354_leo_58f952.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222359_leo_19a10c.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222404_leo_58c860.npz,estoy bien,estoy bien,0.972
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222409_leo_995f74.npz,estoy bien,estoy bien,0.947
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222414_leo_99bef1.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222419_leo_c156a1.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222424_leo_8fd40c.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222428_leo_097a5f.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222432_leo_201c87.npz,estoy bien,estoy bien,0.975
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222438_leo_536402.npz,estoy bien,estoy bien,0.973
+lstm_mejorada,persona_nueva,palabras_nuevas/estoy bien/20261129_222443_leo_aef8a3.npz,estoy bien,estoy bien,0.974
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222813_leo_c18a7c.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222817_leo_182e72.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222822_leo_f1d326.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222826_leo_6a908d.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222831_leo_293770.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222837_leo_f05158.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222841_leo_d3db5f.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222846_leo_dc828c.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222852_leo_481379.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222856_leo_3c31d3.npz,mas o menos,mas o menos,0.98
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222902_leo_e8d31e.npz,mas o menos,mas o menos,0.981
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222907_leo_d0e7b4.npz,mas o menos,mas o menos,0.978
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222912_leo_27ba84.npz,mas o menos,mas o menos,0.977
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222913_leo_bab829.npz,mas o menos,falso,0.286
+lstm_mejorada,persona_nueva,palabras_nuevas/mas o menos/20261129_222917_leo_8c56db.npz,mas o menos,mas o menos,0.98
+stgcn,en_vivo,retroalimentacion/hola/20261128_105731_firmante1_307a13.npz,hola,hola,0.944
+stgcn,en_vivo,retroalimentacion/hola/20261128_105820_firmante1_89b29f.npz,hola,hola,0.718
+stgcn,en_vivo,retroalimentacion/hola/20261128_105904_firmante1_e6b991.npz,hola,hola,0.896
+stgcn,en_vivo,retroalimentacion/hola/20261128_105940_firmante1_77070a.npz,hola,hola,0.921
+stgcn,en_vivo,retroalimentacion/mama/20261128_134649_firmante2_49ad36.npz,mama,mama,0.934
+stgcn,en_vivo,retroalimentacion/mama/20261128_134834_firmante2_c847e8.npz,mama,mama,0.941
+stgcn,en_vivo,retroalimentacion/mama/20261128_135116_firmante2_b5f3a2.npz,mama,mama,0.927
+stgcn,en_vivo,retroalimentacion/cerca/20261128_152621_firmante1_b4b1d5.npz,cerca,cerca,0.792
+stgcn,en_vivo,retroalimentacion/cerca/20261128_152828_firmante1_bca3f2.npz,cerca,cerca,0.882
+stgcn,en_vivo,retroalimentacion/cerca/20261128_152842_firmante1_8053da.npz,cerca,cerca,0.871
+stgcn,en_vivo,retroalimentacion/cerca/20261128_152918_firmante1_193fb0.npz,cerca,cerca,0.905
+stgcn,en_vivo,retroalimentacion/cerca/20261128_152942_firmante1_725469.npz,cerca,cerca,0.873
+stgcn,en_vivo,retroalimentacion/cerca/20261128_153107_firmante2_5dc5d7.npz,cerca,cerca,0.958
+stgcn,en_vivo,retroalimentacion/cerca/20261128_153144_firmante2_dae001.npz,cerca,cerca,0.921
+stgcn,en_vivo,retroalimentacion/cerca/20261128_153228_firmante2_fe0943.npz,cerca,cerca,0.93
+stgcn,en_vivo,retroalimentacion/ir/20261128_154231_firmante2_7eb904.npz,ir,ir,0.946
+stgcn,en_vivo,retroalimentacion/ayudar/20261128_154850_firmante2_80a272.npz,ayudar,ayudar,0.938
+stgcn,en_vivo,retroalimentacion/ayudar/20261128_155041_firmante1_026fbc.npz,ayudar,ayudar,0.805
+stgcn,en_vivo,retroalimentacion/ayudar/20261128_155147_firmante1_daecb3.npz,ayudar,ayudar,0.929
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155310_firmante1_7d280f.npz,lo siento,lo siento,0.924
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155318_firmante1_40e459.npz,lo siento,lo siento,0.913
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155329_firmante1_2e998f.npz,lo siento,lo siento,0.931
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155334_firmante1_5ae381.npz,lo siento,lo siento,0.945
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155342_firmante1_b87fcb.npz,lo siento,lo siento,0.936
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155348_firmante1_f24597.npz,lo siento,lo siento,0.931
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155353_firmante1_e8a11e.npz,lo siento,lo siento,0.94
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155403_firmante1_944905.npz,lo siento,lo siento,0.943
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155407_firmante1_7cd8e6.npz,lo siento,lo siento,0.945
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155421_firmante1_808fd3.npz,lo siento,lo siento,0.934
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155428_firmante1_2cf4c1.npz,lo siento,lo siento,0.931
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155438_firmante1_422202.npz,lo siento,lo siento,0.936
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155444_firmante1_ce839e.npz,lo siento,lo siento,0.936
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155515_firmante1_1822f1.npz,lo siento,lo siento,0.914
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155522_firmante1_768920.npz,lo siento,lo siento,0.928
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155542_firmante1_66c908.npz,lo siento,lo siento,0.952
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155547_firmante1_8a9d56.npz,lo siento,lo siento,0.926
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155553_firmante1_643b76.npz,lo siento,lo siento,0.928
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155612_firmante1_58757a.npz,lo siento,lo siento,0.915
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155618_firmante1_ff5e5e.npz,lo siento,lo siento,0.921
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155642_firmante1_641836.npz,lo siento,lo siento,0.931
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155650_firmante1_b90e12.npz,lo siento,lo siento,0.933
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155706_firmante1_482b2e.npz,lo siento,lo siento,0.93
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155715_firmante1_5b72cb.npz,lo siento,lo siento,0.909
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155731_firmante1_712e11.npz,lo siento,lo siento,0.921
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155737_firmante1_50288d.npz,lo siento,lo siento,0.928
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155744_firmante1_4cff41.npz,lo siento,lo siento,0.839
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155758_firmante1_0e401c.npz,lo siento,lo siento,0.914
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155802_firmante1_de3b76.npz,lo siento,lo siento,0.945
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155813_firmante1_cf475e.npz,lo siento,lo siento,0.927
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155820_firmante1_4dd7a2.npz,lo siento,lo siento,0.929
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155833_firmante1_c4519e.npz,lo siento,lo siento,0.928
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155839_firmante1_32698a.npz,lo siento,lo siento,0.94
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155849_firmante1_bdb564.npz,lo siento,lo siento,0.926
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155855_firmante1_8b84ae.npz,lo siento,lo siento,0.932
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155917_firmante1_df795e.npz,lo siento,lo siento,0.932
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155926_firmante1_5d5d16.npz,lo siento,lo siento,0.934
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155933_firmante1_fcdc37.npz,lo siento,lo siento,0.928
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155945_firmante1_404f1a.npz,lo siento,lo siento,0.935
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_155958_firmante1_aaee50.npz,lo siento,lo siento,0.933
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_160009_firmante1_e36c0b.npz,lo siento,lo siento,0.934
+stgcn,en_vivo,retroalimentacion/lo siento/20261128_160013_firmante1_1d7414.npz,lo siento,lo siento,0.932
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160346_firmante1_b955e8.npz,nombre,nombre,0.929
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160408_firmante1_fe7d29.npz,nombre,nombre,0.927
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160423_firmante1_e7595e.npz,nombre,nombre,0.935
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160440_firmante1_738740.npz,nombre,nombre,0.94
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160452_firmante1_fa2384.npz,nombre,nombre,0.933
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160512_firmante1_c67e4a.npz,nombre,nombre,0.955
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160556_firmante2_840259.npz,nombre,nombre,0.96
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160611_firmante2_8da3ea.npz,nombre,nombre,0.945
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160619_firmante2_5baa21.npz,nombre,nombre,0.967
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160630_firmante2_ccb8d9.npz,nombre,nombre,0.883
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160652_firmante2_7df570.npz,nombre,nombre,0.951
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160703_firmante2_9f2c3b.npz,nombre,nombre,0.929
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160710_firmante2_95d9b3.npz,nombre,nombre,0.906
+stgcn,en_vivo,retroalimentacion/nombre/20261128_160725_firmante2_02534f.npz,nombre,nombre,0.934
+stgcn,en_vivo,retroalimentacion/cerca/20261128_161909_firmante1_394f56.npz,cerca,cerca,0.882
+stgcn,en_vivo,retroalimentacion/mama/20261128_162458_firmante2_46c3b4.npz,mama,mama,0.888
+stgcn,en_vivo,retroalimentacion/esposa/20261128_163131_firmante2_8f6524.npz,esposa,esposa,0.95
+stgcn,en_vivo,retroalimentacion/esposa/20261128_163307_firmante2_bf9972.npz,esposa,esposa,0.938
+stgcn,en_vivo,retroalimentacion/cerca/20261128_163421_firmante2_3a42f7.npz,cerca,cerca,0.887
+stgcn,en_vivo,retroalimentacion/puedo/20261128_163807_firmante1_39745a.npz,puedo,puedo,0.901
+stgcn,en_vivo,retroalimentacion/puedo/20261128_163840_firmante1_e0be35.npz,puedo,puedo,0.91
+stgcn,en_vivo,retroalimentacion/puedo/20261128_163920_firmante1_5a7a91.npz,puedo,puedo,0.862
+stgcn,en_vivo,retroalimentacion/puedo/20261128_164009_firmante1_502e5a.npz,puedo,puedo,0.893
+stgcn,en_vivo,retroalimentacion/hospital/20261128_164532_firmante1_184602.npz,hospital,hospital,0.925
+stgcn,en_vivo,retroalimentacion/hospital/20261128_164708_firmante1_b26767.npz,hospital,hospital,0.9
+stgcn,en_vivo,retroalimentacion/hola/20261128_164853_firmante1_90adf5.npz,hola,hola,0.945
+stgcn,en_vivo,retroalimentacion/claro/20261128_173630_firmante2_6496df.npz,claro,claro,0.94
+stgcn,en_vivo,retroalimentacion/claro/20261128_173721_firmante2_a2b5e3.npz,claro,claro,0.928
+stgcn,en_vivo,retroalimentacion/oscuro/20261128_173836_firmante2_1d8b4a.npz,oscuro,oscuro,0.851
+stgcn,en_vivo,retroalimentacion/oscuro/20261128_173850_firmante2_20258c.npz,oscuro,oscuro,0.817
+stgcn,en_vivo,retroalimentacion/oscuro/20261128_173906_firmante2_1fc54c.npz,oscuro,oscuro,0.867
+stgcn,en_vivo,retroalimentacion/oscuro/20261128_173929_firmante2_6726e4.npz,oscuro,oscuro,0.615
+stgcn,en_vivo,retroalimentacion/oscuro/20261128_173945_firmante2_3824a1.npz,oscuro,oscuro,0.817
+stgcn,en_vivo,retroalimentacion/oscuro/20261128_174004_firmante2_8e0080.npz,oscuro,oscuro,0.842
+stgcn,en_vivo,retroalimentacion/oscuro/20261128_174015_firmante2_fb0352.npz,oscuro,oscuro,0.723
+stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174337_firmante2_fc8f7c.npz,buenas tardes,buenas tardes,0.943
+stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174402_firmante2_caf07d.npz,buenas tardes,buenas tardes,0.893
+stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174439_firmante2_243f8f.npz,buenas tardes,buenas tardes,0.925
+stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174526_firmante2_cdd392.npz,buenas tardes,buenas tardes,0.923
+stgcn,en_vivo,retroalimentacion/buenas tardes/20261128_174735_firmante1_9a85cd.npz,buenas tardes,buenas tardes,0.974
+stgcn,en_vivo,retroalimentacion/cocinar/20261128_175011_firmante1_f3c760.npz,cocinar,cocinar,0.474
+stgcn,en_vivo,retroalimentacion/cocinar/20261128_175131_firmante1_adb819.npz,cocinar,cocinar,0.678
+stgcn,en_vivo,retroalimentacion/comprar/20261128_184749_firmante1_b59406.npz,comprar,comprar,0.955
+stgcn,en_vivo,retroalimentacion/comprar/20261128_184858_firmante1_aa7c72.npz,comprar,comprar,0.951
+stgcn,en_vivo,retroalimentacion/comprar/20261128_184949_firmante1_498b9a.npz,comprar,comprar,0.956
+stgcn,en_vivo,retroalimentacion/practicar/20261128_185532_firmante1_1229e5.npz,practicar,practicar,0.954
+stgcn,en_vivo,retroalimentacion/porfavor/20261128_185920_firmante1_5d198f.npz,porfavor,porfavor,0.952
+stgcn,en_vivo,retroalimentacion/porfavor/20261128_190008_firmante1_4ce39b.npz,porfavor,porfavor,0.926
+stgcn,en_vivo,retroalimentacion/porfavor/20261128_190106_firmante1_7bf9e2.npz,porfavor,porfavor,0.936
+stgcn,en_vivo,retroalimentacion/porfavor/20261128_190344_firmante2_a99467.npz,porfavor,porfavor,0.939
+stgcn,en_vivo,retroalimentacion/porfavor/20261128_190435_firmante2_10b39d.npz,porfavor,porfavor,0.963
+stgcn,en_vivo,retroalimentacion/porfavor/20261128_190534_firmante2_0fc6c0.npz,porfavor,porfavor,0.937
+stgcn,en_vivo,retroalimentacion/buenos dias/20261128_191145_firmante1_b0b986.npz,buenos dias,buenos dias,0.935
+stgcn,en_vivo,retroalimentacion/buenos dias/20261128_191247_firmante1_f4e322.npz,buenos dias,buenos dias,0.729
+stgcn,en_vivo,retroalimentacion/chau/20261128_191625_firmante1_7361c7.npz,chau,chau,0.933
+stgcn,en_vivo,retroalimentacion/chau/20261128_191833_firmante2_f90f3e.npz,chau,chau,0.954
+stgcn,en_vivo,retroalimentacion/comer/20261128_192059_firmante1_0b7813.npz,comer,comer,0.955
+stgcn,en_vivo,retroalimentacion/comer/20261128_192145_firmante1_b593a2.npz,comer,comer,0.951
+stgcn,en_vivo,retroalimentacion/comer/20261128_192301_firmante2_8b787c.npz,comer,comer,0.943
+stgcn,en_vivo,retroalimentacion/comer/20261128_192356_firmante2_1c4014.npz,comer,comer,0.897
+stgcn,en_vivo,retroalimentacion/dormir/20261128_192705_firmante1_cc05a2.npz,dormir,dormir,0.943
+stgcn,en_vivo,retroalimentacion/dormir/20261128_192815_firmante1_8f378e.npz,dormir,dormir,0.951
+stgcn,en_vivo,retroalimentacion/dormir/20261128_192944_firmante2_fe4108.npz,dormir,dormir,0.943
+stgcn,en_vivo,retroalimentacion/dormir/20261128_193051_firmante2_18c063.npz,dormir,dormir,0.895
+stgcn,en_vivo,retroalimentacion/escribir/20261128_193620_firmante2_d49fb3.npz,escribir,escribir,0.937
+stgcn,en_vivo,retroalimentacion/falso/20261128_194128_firmante1_e326e5.npz,falso,falso,0.944
+stgcn,en_vivo,retroalimentacion/falso/20261128_194214_firmante1_38133a.npz,falso,falso,0.682
+stgcn,en_vivo,retroalimentacion/falso/20261128_194425_firmante2_b756b0.npz,falso,falso,0.916
+stgcn,en_vivo,retroalimentacion/falso/20261128_194538_firmante2_4414c4.npz,falso,falso,0.731
+stgcn,en_vivo,retroalimentacion/familia/20261128_195123_firmante2_4aca48.npz,familia,familia,0.596
+stgcn,en_vivo,retroalimentacion/familia/20261128_195150_firmante2_6d70dc.npz,familia,familia,0.884
+stgcn,en_vivo,retroalimentacion/familia/20261128_195220_firmante2_e29143.npz,familia,familia,0.939
+stgcn,en_vivo,retroalimentacion/familia/20261128_195252_firmante2_bcb722.npz,familia,familia,0.927
+stgcn,en_vivo,retroalimentacion/no/20261128_202608_firmante1_406af3.npz,no,no,0.957
+stgcn,en_vivo,retroalimentacion/no/20261128_202643_firmante1_862982.npz,no,no,0.958
+stgcn,en_vivo,retroalimentacion/no/20261128_202715_firmante1_ece150.npz,no,no,0.933
+stgcn,en_vivo,retroalimentacion/no/20261128_202752_firmante1_67c57b.npz,no,no,0.939
+stgcn,en_vivo,retroalimentacion/no/20261128_202904_firmante2_f4ad31.npz,no,no,0.941
+stgcn,en_vivo,retroalimentacion/no/20261128_202946_firmante2_be6231.npz,no,no,0.948
+stgcn,en_vivo,retroalimentacion/no/20261128_203011_firmante2_179493.npz,no,no,0.951
+stgcn,en_vivo,retroalimentacion/no/20261128_203038_firmante2_98f1ee.npz,no,no,0.944
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203151_firmante1_adf1a8.npz,te amo,te amo,0.941
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203226_firmante1_666b47.npz,te amo,te amo,0.913
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203300_firmante1_c35b4d.npz,te amo,te amo,0.939
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203340_firmante1_9966f0.npz,te amo,te amo,0.9
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203448_firmante2_551ca4.npz,te amo,te amo,0.94
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203525_firmante2_fe50b5.npz,te amo,te amo,0.937
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203602_firmante2_f99c4a.npz,te amo,te amo,0.929
+stgcn,en_vivo,retroalimentacion/te amo/20261128_203640_firmante2_09437c.npz,te amo,te amo,0.938
+stgcn,en_vivo,retroalimentacion/si/20261128_210705_firmante1_d285fe.npz,si,si,0.949
+stgcn,en_vivo,retroalimentacion/si/20261128_210807_firmante1_6fcbf4.npz,si,si,0.944
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152345_firmante1_c3e080.npz,lejos,lejos,0.937
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152350_firmante1_461722.npz,lejos,lejos,0.94
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152357_firmante1_2ba760.npz,lejos,lejos,0.936
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152403_firmante1_3ab22c.npz,lejos,lejos,0.851
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152409_firmante1_7b821f.npz,lejos,lejos,0.939
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152413_firmante1_6443cf.npz,lejos,lejos,0.791
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152418_firmante1_07caff.npz,lejos,lejos,0.808
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152422_firmante1_b1af56.npz,lejos,lejos,0.932
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_152427_firmante1_217840.npz,lejos,lejos,0.936
 stgcn,en_vivo,palabras_nuevas/gracias/20261128_170058_firmante1_e65be6.npz,gracias,gracias,0.931
-stgcn,en_vivo,palabras_nuevas/gracias/20261128_170101_firmante1_4f02ac.npz,gracias,gracias,0.911
-stgcn,en_vivo,palabras_nuevas/gracias/20261128_170104_firmante1_aec691.npz,gracias,gracias,0.926
-stgcn,en_vivo,palabras_nuevas/gracias/20261128_170107_firmante1_e684d0.npz,gracias,gracias,0.919
-stgcn,en_vivo,palabras_nuevas/gracias/20261128_170258_firmante2_2a0510.npz,gracias,gracias,0.904
-stgcn,en_vivo,palabras_nuevas/gracias/20261128_170305_firmante2_d7ceb1.npz,gracias,gracias,0.909
-stgcn,en_vivo,palabras_nuevas/gracias/20261128_170309_firmante2_d734c0.npz,gracias,gracias,0.927
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,0.724
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,lejos,0.173
-stgcn,en_vivo,palabras_nuevas/lejos/20261128_205900_firmante2_f6120d.npz,lejos,lejos,0.76
-stgcn,persona_nueva,retroalimentacion/hola/20261129_102028_firmante1_a25903.npz,hola,hola,0.952
-stgcn,persona_nueva,retroalimentacion/gracias/20261129_102046_firmante1_11a661.npz,gracias,gracias,0.809
-stgcn,persona_nueva,retroalimentacion/cerca/20261129_102055_firmante1_c7e434.npz,cerca,cerca,0.93
-stgcn,persona_nueva,retroalimentacion/mama/20261129_102107_firmante1_898606.npz,mama,mama,0.677
-stgcn,persona_nueva,retroalimentacion/papa/20261129_102116_firmante1_c8f93d.npz,papa,papa,0.92
-stgcn,persona_nueva,retroalimentacion/lejos/20261129_102149_firmante1_d49ebd.npz,lejos,lejos,0.927
-stgcn,persona_nueva,retroalimentacion/hospital/20261129_102200_firmante1_1fce2a.npz,hospital,hospital,0.501
-stgcn,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,oscuro,0.364
-stgcn,persona_nueva,retroalimentacion/oscuro/20261129_102232_firmante1_ac7cbb.npz,oscuro,oscuro,0.938
-stgcn,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,buenas tardes,0.154
-stgcn,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,hospital,0.456
-stgcn,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,si,0.184
-stgcn,persona_nueva,retroalimentacion/no/20261129_102332_firmante1_fdba91.npz,no,no,0.879
-stgcn,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,buenas tardes,0.251
-stgcn,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,oscuro,0.169
-stgcn,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,cocinar,0.443
-stgcn,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,hospital,0.237
+stgcn,en_vivo,palabras_nuevas/gracias/20261128_170101_firmante1_4f02ac.npz,gracias,gracias,0.932
+stgcn,en_vivo,palabras_nuevas/gracias/20261128_170104_firmante1_aec691.npz,gracias,gracias,0.936
+stgcn,en_vivo,palabras_nuevas/gracias/20261128_170107_firmante1_e684d0.npz,gracias,gracias,0.924
+stgcn,en_vivo,palabras_nuevas/gracias/20261128_170258_firmante2_2a0510.npz,gracias,gracias,0.932
+stgcn,en_vivo,palabras_nuevas/gracias/20261128_170305_firmante2_d7ceb1.npz,gracias,gracias,0.934
+stgcn,en_vivo,palabras_nuevas/gracias/20261128_170309_firmante2_d734c0.npz,gracias,gracias,0.938
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_205849_firmante2_317dca.npz,lejos,lejos,0.757
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_205856_firmante2_a59c17.npz,lejos,ir,0.275
+stgcn,en_vivo,palabras_nuevas/lejos/20261128_205900_firmante2_f6120d.npz,lejos,lejos,0.757
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_221640_abel_a7cdcb.npz,como estas,como estas,0.921
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_221646_abel_65aefd.npz,como estas,como estas,0.899
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_222033_marcos_492344.npz,como estas,como estas,0.918
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_222039_marcos_f2f4e4.npz,como estas,como estas,0.916
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_222300_marcos_63b3b1.npz,estoy bien,estoy bien,0.926
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_222307_marcos_edc5ce.npz,estoy bien,estoy bien,0.922
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_222615_juan_df3955.npz,estoy bien,estoy bien,0.91
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_222619_juan_a8460e.npz,estoy bien,estoy bien,0.908
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_222753_juan_fd2908.npz,mas o menos,mas o menos,0.924
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_222757_juan_b6c9b0.npz,mas o menos,mas o menos,0.928
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_223043_ruben_c37e90.npz,mas o menos,mas o menos,0.938
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_223047_ruben_9fbc60.npz,mas o menos,mas o menos,0.937
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_224025_abel_de3093.npz,mas o menos,mas o menos,0.396
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_224028_abel_87717c.npz,mas o menos,mas o menos,0.933
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_224136_abel_e2f590.npz,estoy bien,estoy bien,0.926
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_224139_abel_b9f6cc.npz,estoy bien,estoy bien,0.925
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_224304_juan_304429.npz,como estas,como estas,0.891
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_224308_juan_74308e.npz,como estas,como estas,0.918
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_224455_marcos_34acbb.npz,mas o menos,mas o menos,0.936
+stgcn,en_vivo,palabras_nuevas/mas o menos/20261129_224458_marcos_8d48c1.npz,mas o menos,mas o menos,0.944
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_224628_ruben_18a54e.npz,como estas,como estas,0.93
+stgcn,en_vivo,palabras_nuevas/como estas/20261129_224632_ruben_463f4a.npz,como estas,como estas,0.928
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_224732_ruben_412343.npz,estoy bien,estoy bien,0.926
+stgcn,en_vivo,palabras_nuevas/estoy bien/20261129_224735_ruben_476842.npz,estoy bien,estoy bien,0.926
+stgcn,persona_nueva,retroalimentacion/hola/20261129_102028_firmante1_a25903.npz,hola,hola,0.946
+stgcn,persona_nueva,retroalimentacion/gracias/20261129_102046_firmante1_11a661.npz,gracias,gracias,0.805
+stgcn,persona_nueva,retroalimentacion/cerca/20261129_102055_firmante1_c7e434.npz,cerca,cerca,0.851
+stgcn,persona_nueva,retroalimentacion/mama/20261129_102107_firmante1_898606.npz,mama,mama,0.212
+stgcn,persona_nueva,retroalimentacion/papa/20261129_102116_firmante1_c8f93d.npz,papa,papa,0.902
+stgcn,persona_nueva,retroalimentacion/lejos/20261129_102149_firmante1_d49ebd.npz,lejos,lejos,0.884
+stgcn,persona_nueva,retroalimentacion/hospital/20261129_102200_firmante1_1fce2a.npz,hospital,hospital,0.55
+stgcn,persona_nueva,retroalimentacion/claro/20261129_102213_firmante1_4b033b.npz,claro,oscuro,0.367
+stgcn,persona_nueva,retroalimentacion/oscuro/20261129_102232_firmante1_ac7cbb.npz,oscuro,oscuro,0.636
+stgcn,persona_nueva,retroalimentacion/verdad/20261129_102241_firmante1_3eb614.npz,verdad,ayudar,0.255
+stgcn,persona_nueva,retroalimentacion/falso/20261129_102302_firmante1_b0ae25.npz,falso,hospital,0.353
+stgcn,persona_nueva,retroalimentacion/si/20261129_102317_firmante1_cb8438.npz,si,si,0.339
+stgcn,persona_nueva,retroalimentacion/no/20261129_102332_firmante1_fdba91.npz,no,hospital,0.362
+stgcn,persona_nueva,retroalimentacion/buenos dias/20261129_102352_firmante1_23e858.npz,buenos dias,dormir,0.249
+stgcn,persona_nueva,retroalimentacion/buenas tardes/20261129_102406_firmante1_4de529.npz,buenas tardes,hospital,0.333
+stgcn,persona_nueva,retroalimentacion/cocinar/20261129_102426_firmante1_cf5e59.npz,cocinar,cocinar,0.332
+stgcn,persona_nueva,retroalimentacion/escribir/20261129_102455_firmante1_866ad5.npz,escribir,falso,0.746
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221716_leo_509e4b.npz,como estas,como estas,0.798
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221722_leo_e7bbc4.npz,como estas,como estas,0.925
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221727_leo_9c11a1.npz,como estas,como estas,0.919
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221734_leo_a7440b.npz,como estas,como estas,0.924
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221740_leo_e303b6.npz,como estas,como estas,0.929
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221746_leo_3b2705.npz,como estas,como estas,0.912
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221753_leo_0f239e.npz,como estas,como estas,0.93
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221759_leo_95546a.npz,como estas,como estas,0.926
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221806_leo_1cc8db.npz,como estas,como estas,0.919
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221812_leo_56f362.npz,como estas,como estas,0.923
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221821_leo_4389b1.npz,como estas,como estas,0.894
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221828_leo_3bceba.npz,como estas,como estas,0.763
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221835_leo_e9822a.npz,como estas,como estas,0.925
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221845_leo_ad79a9.npz,como estas,como estas,0.916
+stgcn,persona_nueva,palabras_nuevas/como estas/20261129_221851_leo_556be1.npz,como estas,como estas,0.915
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222329_leo_4d5132.npz,estoy bien,estoy bien,0.924
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222336_leo_d5526b.npz,estoy bien,estoy bien,0.908
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222342_leo_c20cec.npz,estoy bien,estoy bien,0.923
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222348_leo_3c50ab.npz,estoy bien,estoy bien,0.925
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222354_leo_58f952.npz,estoy bien,estoy bien,0.93
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222359_leo_19a10c.npz,estoy bien,estoy bien,0.927
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222404_leo_58c860.npz,estoy bien,estoy bien,0.928
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222409_leo_995f74.npz,estoy bien,estoy bien,0.462
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222414_leo_99bef1.npz,estoy bien,estoy bien,0.749
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222419_leo_c156a1.npz,estoy bien,estoy bien,0.835
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222424_leo_8fd40c.npz,estoy bien,estoy bien,0.922
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222428_leo_097a5f.npz,estoy bien,estoy bien,0.924
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222432_leo_201c87.npz,estoy bien,estoy bien,0.922
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222438_leo_536402.npz,estoy bien,estoy bien,0.911
+stgcn,persona_nueva,palabras_nuevas/estoy bien/20261129_222443_leo_aef8a3.npz,estoy bien,estoy bien,0.927
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222813_leo_c18a7c.npz,mas o menos,mas o menos,0.934
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222817_leo_182e72.npz,mas o menos,mas o menos,0.926
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222822_leo_f1d326.npz,mas o menos,mas o menos,0.925
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222826_leo_6a908d.npz,mas o menos,mas o menos,0.928
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222831_leo_293770.npz,mas o menos,mas o menos,0.922
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222837_leo_f05158.npz,mas o menos,mas o menos,0.919
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222841_leo_d3db5f.npz,mas o menos,mas o menos,0.925
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222846_leo_dc828c.npz,mas o menos,mas o menos,0.923
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222852_leo_481379.npz,mas o menos,mas o menos,0.926
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222856_leo_3c31d3.npz,mas o menos,mas o menos,0.931
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222902_leo_e8d31e.npz,mas o menos,mas o menos,0.938
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222907_leo_d0e7b4.npz,mas o menos,mas o menos,0.928
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222912_leo_27ba84.npz,mas o menos,mas o menos,0.939
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222913_leo_bab829.npz,mas o menos,falso,0.806
+stgcn,persona_nueva,palabras_nuevas/mas o menos/20261129_222917_leo_8c56db.npz,mas o menos,mas o menos,0.936

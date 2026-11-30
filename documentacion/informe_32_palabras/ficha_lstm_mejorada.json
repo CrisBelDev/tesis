@@ -1,0 +1,65 @@
+{
+ "experimento": "lstm_mejorada",
+ "descripcion": "LSTM mejorada (3 capas + atención), manos + rostro y hombros",
+ "tipo": "lstm",
+ "clases": [
+  "ayudar",
+  "buenas tardes",
+  "buenos dias",
+  "cerca",
+  "chau",
+  "claro",
+  "cocinar",
+  "comer",
+  "comprar",
+  "dormir",
+  "escribir",
+  "esposa",
+  "esposo",
+  "falso",
+  "familia",
+  "hola",
+  "hospital",
+  "ir",
+  "lo siento",
+  "mama",
+  "no",
+  "nombre",
+  "oscuro",
+  "papa",
+  "porfavor",
+  "practicar",
+  "puedo",
+  "si",
+  "te amo",
+  "verdad",
+  "gracias",
+  "lejos"
+ ],
+ "entrenamiento": {
+  "mejor_epoca": 33,
+  "mejor_val_accuracy": 0.8195876479148865,
+  "parametros": 968060,
+  "duracion": "0h 15m 34s",
+  "tf": "2.21.0",
+  "gpu": true
+ },
+ "prueba": {
+  "exactitud_video": 0.7955390334572491,
+  "aciertos": 214,
+  "videos": 269,
+  "f1_macro_video": 0.8047718658148003,
+  "p_binomial_80": 0.607673825821831
+ },
+ "en_vivo": {
+  "exactitud": 1.0,
+  "aciertos": 171,
+  "muestras": 171
+ },
+ "persona_nueva": {
+  "exactitud": 0.7647058823529411,
+  "aciertos": 13,
+  "muestras": 17
+ },
+ "exportado": "2026-11-30T01:20:25"
+}

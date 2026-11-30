@@ -31,7 +31,10 @@
   "te amo",
   "verdad",
   "gracias",
-  "lejos"
+  "lejos",
+  "como estas",
+  "estoy bien",
+  "mas o menos"
  ],
  "corpus_con_cuerpo": {
   "test/True": 273,
@@ -39,28 +42,29 @@
   "validation/True": 277
  },
  "muestras_camara": {
-  "en_vivo/palabras_nuevas": 19,
+  "en_vivo/palabras_nuevas": 43,
   "en_vivo/retroalimentacion": 152,
+  "persona_nueva/palabras_nuevas": 45,
   "persona_nueva/retroalimentacion": 17,
-  "train/palabras_nuevas": 96,
-  "train/retroalimentacion": 720,
-  "validation/palabras_nuevas": 19
+  "train/palabras_nuevas": 228,
+  "train/retroalimentacion": 1003,
+  "validation/palabras_nuevas": 43
  },
  "train": {
-  "ventanas": 14529,
-  "grupos": 2093,
+  "ventanas": 17275,
+  "grupos": 2507,
   "por_fuente": {
    "corpus": 10465,
-   "retroalimentacion": 3334,
-   "palabras_nuevas": 730
+   "retroalimentacion": 4727,
+   "palabras_nuevas": 2083
   }
  },
  "validation": {
-  "ventanas": 1164,
-  "grupos": 292,
+  "ventanas": 1296,
+  "grupos": 316,
   "por_fuente": {
    "corpus": 1081,
-   "palabras_nuevas": 83
+   "palabras_nuevas": 215
   }
  },
  "test": {
@@ -71,19 +75,20 @@
   }
  },
  "en_vivo": {
-  "ventanas": 1358,
-  "grupos": 171,
+  "ventanas": 1603,
+  "grupos": 195,
   "por_fuente": {
    "retroalimentacion": 1145,
-   "palabras_nuevas": 213
+   "palabras_nuevas": 458
   }
  },
  "persona_nueva": {
-  "ventanas": 117,
-  "grupos": 17,
+  "ventanas": 645,
+  "grupos": 62,
   "por_fuente": {
+   "palabras_nuevas": 528,
    "retroalimentacion": 117
   }
  },
- "duracion": "0h 08m 27s"
+ "duracion": "0h 25m 26s"
 }
