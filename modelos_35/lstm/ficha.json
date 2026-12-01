@@ -1,0 +1,68 @@
+{
+ "experimento": "lstm",
+ "descripcion": "LSTM Bidireccional, manos + rostro y hombros",
+ "tipo": "lstm",
+ "clases": [
+  "ayudar",
+  "buenas tardes",
+  "buenos dias",
+  "cerca",
+  "chau",
+  "claro",
+  "cocinar",
+  "comer",
+  "comprar",
+  "dormir",
+  "escribir",
+  "esposa",
+  "esposo",
+  "falso",
+  "familia",
+  "hola",
+  "hospital",
+  "ir",
+  "lo siento",
+  "mama",
+  "no",
+  "nombre",
+  "oscuro",
+  "papa",
+  "porfavor",
+  "practicar",
+  "puedo",
+  "si",
+  "te amo",
+  "verdad",
+  "gracias",
+  "lejos",
+  "como estas",
+  "estoy bien",
+  "mas o menos"
+ ],
+ "entrenamiento": {
+  "mejor_epoca": 68,
+  "mejor_val_accuracy": 0.845678985118866,
+  "parametros": 496163,
+  "duracion": "0h 33m 44s",
+  "tf": "2.21.0",
+  "gpu": true
+ },
+ "prueba": {
+  "exactitud_video": 0.7769516728624535,
+  "aciertos": 209,
+  "videos": 269,
+  "f1_macro_video": 0.7717305032805845,
+  "p_binomial_80": 0.8463736822906609
+ },
+ "en_vivo": {
+  "exactitud": 0.9948717948717949,
+  "aciertos": 194,
+  "muestras": 195
+ },
+ "persona_nueva": {
+  "exactitud": 0.9516129032258065,
+  "aciertos": 59,
+  "muestras": 62
+ },
+ "exportado": "2026-11-30T07:30:19"
+}

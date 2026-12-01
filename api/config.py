@@ -38,15 +38,27 @@ RUTA_CLASES = _ruta_clases()
 RUTA_MODELO_MANOS_WEB = RAIZ_PROYECTO / "datos" / "mediapipe" / "hand_landmarker.task"
 RUTA_MODELO_POSE_WEB = RAIZ_PROYECTO / "datos" / "mediapipe" / "pose_landmarker_full.task"
 
-# Un solo vocabulario: el del modelo instalado. Su clave es el número de palabras ("32", "35"…).
-VOCABULARIO_DEFECTO = str(_num_clases(RUTA_CLASES) or 32)
+# Dos vocabularios: el modelo estable de la tesis (32 palabras, modelos/) se carga por defecto y el
+# experimento posterior de 35 palabras (modelos_35/) se puede elegir. Cada uno trae su oficial.json.
+DIRECTORIO_MODELOS_35 = Path(os.getenv("SIRSENAS_MODELOS_35", str(RAIZ_PROYECTO / "modelos_35")))
+
+
+def _clases_de(directorio: Path) -> Path:
+    try:
+        exp = json.loads((directorio / "oficial.json").read_text(encoding="utf-8")).get("lstm")
+        return directorio / str(exp) / "ficha.json"
+    except (OSError, ValueError):
+        return RUTA_CLASES
+
+
+VOCABULARIO_DEFECTO = os.getenv("VOCABULARIO_DEFECTO", "32")
 VOCABULARIOS = {
-    VOCABULARIO_DEFECTO: {
-        "nombre": f"{VOCABULARIO_DEFECTO} palabras",
-        "estado": "SIRSEÑAS (entrenado en Colab)",
-        "clases": RUTA_CLASES,
-    },
+    "32": {"nombre": "32 palabras", "estado": "Modelo estable de la tesis", "directorio": DIRECTORIO_MODELOS,
+           "clases": _clases_de(DIRECTORIO_MODELOS)},
 }
+if (DIRECTORIO_MODELOS_35 / "oficial.json").exists():
+    VOCABULARIOS["35"] = {"nombre": "35 palabras", "estado": "Experimento con el prototipo (fuera de la hipótesis)",
+                          "directorio": DIRECTORIO_MODELOS_35, "clases": _clases_de(DIRECTORIO_MODELOS_35)}
 # Relación ancho/alto por defecto de la cámara si el navegador no la envía (640×480)
 ASPECTO_CAMARA_DEFECTO = 4 / 3
 

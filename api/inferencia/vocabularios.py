@@ -27,11 +27,11 @@ def cargar_clases(ruta: Path) -> List[str]:
 
 def resumen_vocabularios() -> Dict[str, Any]:
     """Descripción pública (para /metadatos): vocabulario y modelos de cada casilla con sus métricas."""
-    from api.config import DIRECTORIO_MODELOS
     from api.inferencia.selector_modelo import experimentos_disponibles, oficial
-    of = oficial()
     salida = {}
     for clave, v in VOCABULARIOS.items():
+        of = oficial(clave)
+        DIRECTORIO_MODELOS = Path(v["directorio"])
         modelos = {}
         for casilla in ("lstm", "st_gcn"):
             exp = of.get(casilla)
@@ -46,7 +46,7 @@ def resumen_vocabularios() -> Dict[str, Any]:
             "exactitud_por_video": {c: (m["prueba"] or {}).get("exactitud_video") for c, m in modelos.items()},
             "videos_prueba": next(((m["prueba"] or {}).get("videos") for m in modelos.values() if m["prueba"]), None),
             "modelos": modelos,
-            "experimentos_disponibles": experimentos_disponibles(),
+            "experimentos_disponibles": experimentos_disponibles(clave),
             "disponible": {c: m["experimento"] is not None for c, m in modelos.items()},
             "clases": cargar_clases(v["clases"]) if Path(v["clases"]).exists() else [],
         }

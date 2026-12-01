@@ -34,35 +34,32 @@
   "te amo",
   "verdad",
   "gracias",
-  "lejos",
-  "como estas",
-  "estoy bien",
-  "mas o menos"
+  "lejos"
  ],
  "entrenamiento": {
-  "mejor_epoca": 68,
-  "mejor_val_accuracy": 0.845678985118866,
-  "parametros": 496163,
-  "duracion": "0h 33m 44s",
+  "mejor_epoca": 56,
+  "mejor_val_accuracy": 0.8230240345001221,
+  "parametros": 495776,
+  "duracion": "0h 22m 50s",
   "tf": "2.21.0",
   "gpu": true
  },
  "prueba": {
-  "exactitud_video": 0.7769516728624535,
-  "aciertos": 209,
+  "exactitud_video": 0.8438661710037175,
+  "aciertos": 227,
   "videos": 269,
-  "f1_macro_video": 0.7717305032805845,
-  "p_binomial_80": 0.8463736822906609
+  "f1_macro_video": 0.8522747769507529,
+  "p_binomial_80": 0.03950254684853291
  },
  "en_vivo": {
-  "exactitud": 0.9948717948717949,
-  "aciertos": 194,
-  "muestras": 195
+  "exactitud": 1.0,
+  "aciertos": 171,
+  "muestras": 171
  },
  "persona_nueva": {
-  "exactitud": 0.9516129032258065,
-  "aciertos": 59,
-  "muestras": 62
+  "exactitud": 0.8235294117647058,
+  "aciertos": 14,
+  "muestras": 17
  },
- "exportado": "2026-11-30T07:30:19"
+ "exportado": "2026-11-30T01:20:23"
 }

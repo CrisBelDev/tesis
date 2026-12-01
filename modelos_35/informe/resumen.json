@@ -1,0 +1,1747 @@
+{
+ "v4_tesis": {
+  "exactitud_video": 0.8148148148148148,
+  "videos": 270
+ },
+ "modelos": {
+  "lstm_manos": {
+   "test": {
+    "exactitud_ventana": 0.732484076433121,
+    "exactitud_video": 0.8029739776951673,
+    "aciertos": 216,
+    "videos": 269,
+    "f1_macro_video": 0.8039192177765917,
+    "p_binomial_80": 0.4878533449069884,
+    "cota_inferior_95": 0.7587966386030285,
+    "predice_palabra_nueva": 0,
+    "mcnemar_vs_v4": {
+     "solo_v4": 17,
+     "solo_nuevo": 13,
+     "p": 0.583882420770365
+    },
+    "pares": {
+     "mama/papa": [
+      2,
+      8,
+      1,
+      7
+     ],
+     "esposo/esposa": [
+      2,
+      7,
+      1,
+      7
+     ],
+     "claro/oscuro": [
+      0,
+      8,
+      0,
+      14
+     ],
+     "papa/hola": [
+      0,
+      7,
+      0,
+      8
+     ],
+     "mama/hola": [
+      0,
+      8,
+      0,
+      8
+     ]
+    },
+    "f1_por_clase": {
+     "ayudar": 0.909,
+     "buenas tardes": 0.737,
+     "buenos dias": 0.842,
+     "cerca": 0.6,
+     "chau": 0.8,
+     "claro": 0.5,
+     "cocinar": 1.0,
+     "comer": 0.88,
+     "comprar": 0.875,
+     "dormir": 0.923,
+     "escribir": 0.957,
+     "esposa": 0.615,
+     "esposo": 0.571,
+     "falso": 0.889,
+     "familia": 0.8,
+     "hola": 1.0,
+     "hospital": 0.889,
+     "ir": 0.643,
+     "lo siento": 0.909,
+     "mama": 0.75,
+     "no": 0.889,
+     "nombre": 0.875,
+     "oscuro": 0.897,
+     "papa": 0.75,
+     "porfavor": 0.923,
+     "practicar": 0.778,
+     "puedo": 0.4,
+     "si": 0.842,
+     "te amo": 0.8,
+     "verdad": 0.875
+    }
+   },
+   "en_vivo": {
+    "exactitud": 1.0,
+    "aciertos": 195,
+    "muestras": 195,
+    "exactitud_balanceada": 1.0,
+    "aciertos_con_confianza_70": 0.9794871794871794,
+    "exactitud_abel": 1.0,
+    "exactitud_firmante1": 1.0,
+    "exactitud_firmante2": 1.0,
+    "exactitud_juan": 1.0,
+    "exactitud_marcos": 1.0,
+    "exactitud_ruben": 1.0,
+    "firmantes": {
+     "abel": [
+      6,
+      6
+     ],
+     "firmante1": [
+      109,
+      109
+     ],
+     "firmante2": [
+      62,
+      62
+     ],
+     "juan": [
+      6,
+      6
+     ],
+     "marcos": [
+      6,
+      6
+     ],
+     "ruben": [
+      6,
+      6
+     ]
+    },
+    "por_palabra": {
+     "ayudar": [
+      3,
+      3
+     ],
+     "buenas tardes": [
+      5,
+      5
+     ],
+     "buenos dias": [
+      2,
+      2
+     ],
+     "cerca": [
+      10,
+      10
+     ],
+     "chau": [
+      2,
+      2
+     ],
+     "claro": [
+      2,
+      2
+     ],
+     "cocinar": [
+      2,
+      2
+     ],
+     "comer": [
+      4,
+      4
+     ],
+     "como estas": [
+      8,
+      8
+     ],
+     "comprar": [
+      3,
+      3
+     ],
+     "dormir": [
+      4,
+      4
+     ],
+     "escribir": [
+      1,
+      1
+     ],
+     "esposa": [
+      2,
+      2
+     ],
+     "estoy bien": [
+      8,
+      8
+     ],
+     "falso": [
+      4,
+      4
+     ],
+     "familia": [
+      4,
+      4
+     ],
+     "gracias": [
+      7,
+      7
+     ],
+     "hola": [
+      5,
+      5
+     ],
+     "hospital": [
+      2,
+      2
+     ],
+     "ir": [
+      1,
+      1
+     ],
+     "lejos": [
+      12,
+      12
+     ],
+     "lo siento": [
+      42,
+      42
+     ],
+     "mama": [
+      4,
+      4
+     ],
+     "mas o menos": [
+      8,
+      8
+     ],
+     "no": [
+      8,
+      8
+     ],
+     "nombre": [
+      14,
+      14
+     ],
+     "oscuro": [
+      7,
+      7
+     ],
+     "porfavor": [
+      6,
+      6
+     ],
+     "practicar": [
+      1,
+      1
+     ],
+     "puedo": [
+      4,
+      4
+     ],
+     "si": [
+      2,
+      2
+     ],
+     "te amo": [
+      8,
+      8
+     ]
+    },
+    "palabras_nuevas": [
+     43,
+     43
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      4,
+      0,
+      0
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "claro/oscuro": [
+      0,
+      2,
+      0,
+      7
+     ],
+     "papa/hola": [
+      0,
+      0,
+      0,
+      5
+     ],
+     "mama/hola": [
+      0,
+      4,
+      0,
+      5
+     ]
+    }
+   },
+   "persona_nueva": {
+    "exactitud": 0.9193548387096774,
+    "aciertos": 57,
+    "muestras": 62,
+    "exactitud_balanceada": 0.7966666666666666,
+    "aciertos_con_confianza_70": 0.8387096774193549,
+    "exactitud_firmante3": 0.7647058823529411,
+    "exactitud_leo": 0.9777777777777777,
+    "firmantes": {
+     "firmante3": [
+      13,
+      17
+     ],
+     "leo": [
+      44,
+      45
+     ]
+    },
+    "por_palabra": {
+     "buenas tardes": [
+      0,
+      1
+     ],
+     "buenos dias": [
+      0,
+      1
+     ],
+     "cerca": [
+      1,
+      1
+     ],
+     "claro": [
+      1,
+      1
+     ],
+     "cocinar": [
+      1,
+      1
+     ],
+     "como estas": [
+      15,
+      15
+     ],
+     "escribir": [
+      1,
+      1
+     ],
+     "estoy bien": [
+      15,
+      15
+     ],
+     "falso": [
+      1,
+      1
+     ],
+     "gracias": [
+      1,
+      1
+     ],
+     "hola": [
+      1,
+      1
+     ],
+     "hospital": [
+      0,
+      1
+     ],
+     "lejos": [
+      1,
+      1
+     ],
+     "mama": [
+      1,
+      1
+     ],
+     "mas o menos": [
+      14,
+      15
+     ],
+     "no": [
+      1,
+      1
+     ],
+     "oscuro": [
+      1,
+      1
+     ],
+     "papa": [
+      1,
+      1
+     ],
+     "si": [
+      0,
+      1
+     ],
+     "verdad": [
+      1,
+      1
+     ]
+    },
+    "palabras_nuevas": [
+     46,
+     47
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "claro/oscuro": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "papa/hola": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "mama/hola": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   "entrenamiento": {
+    "mejor_epoca": 53,
+    "mejor_val_accuracy": 0.8155864477157593,
+    "parametros": 448035,
+    "duracion": "0h 28m 53s",
+    "tf": "2.21.0",
+    "gpu": true
+   }
+  },
+  "lstm": {
+   "test": {
+    "exactitud_ventana": 0.7333939945404914,
+    "exactitud_video": 0.7769516728624535,
+    "aciertos": 209,
+    "videos": 269,
+    "f1_macro_video": 0.7717305032805845,
+    "p_binomial_80": 0.8463736822906609,
+    "cota_inferior_95": 0.7311538887078011,
+    "predice_palabra_nueva": 1,
+    "mcnemar_vs_v4": {
+     "solo_v4": 26,
+     "solo_nuevo": 15,
+     "p": 0.11834981273562842
+    },
+    "pares": {
+     "mama/papa": [
+      0,
+      8,
+      1,
+      7
+     ],
+     "esposo/esposa": [
+      1,
+      7,
+      1,
+      7
+     ],
+     "claro/oscuro": [
+      1,
+      8,
+      0,
+      14
+     ],
+     "papa/hola": [
+      0,
+      7,
+      0,
+      8
+     ],
+     "mama/hola": [
+      0,
+      8,
+      0,
+      8
+     ]
+    },
+    "f1_por_clase": {
+     "ayudar": 0.783,
+     "buenas tardes": 0.471,
+     "buenos dias": 0.762,
+     "cerca": 0.556,
+     "chau": 0.833,
+     "claro": 0.615,
+     "cocinar": 0.667,
+     "comer": 0.833,
+     "comprar": 0.571,
+     "dormir": 0.933,
+     "escribir": 0.917,
+     "esposa": 0.5,
+     "esposo": 0.714,
+     "falso": 0.727,
+     "familia": 0.762,
+     "hola": 0.941,
+     "hospital": 0.929,
+     "ir": 0.667,
+     "lo siento": 1.0,
+     "mama": 0.842,
+     "no": 0.947,
+     "nombre": 0.8,
+     "oscuro": 0.828,
+     "papa": 0.857,
+     "porfavor": 0.933,
+     "practicar": 0.824,
+     "puedo": 0.72,
+     "si": 0.8,
+     "te amo": 0.714,
+     "verdad": 0.706
+    }
+   },
+   "en_vivo": {
+    "exactitud": 0.9948717948717949,
+    "aciertos": 194,
+    "muestras": 195,
+    "exactitud_balanceada": 0.9955357142857143,
+    "aciertos_con_confianza_70": 0.9897435897435898,
+    "exactitud_abel": 1.0,
+    "exactitud_firmante1": 1.0,
+    "exactitud_firmante2": 0.9838709677419355,
+    "exactitud_juan": 1.0,
+    "exactitud_marcos": 1.0,
+    "exactitud_ruben": 1.0,
+    "firmantes": {
+     "abel": [
+      6,
+      6
+     ],
+     "firmante1": [
+      109,
+      109
+     ],
+     "firmante2": [
+      61,
+      62
+     ],
+     "juan": [
+      6,
+      6
+     ],
+     "marcos": [
+      6,
+      6
+     ],
+     "ruben": [
+      6,
+      6
+     ]
+    },
+    "por_palabra": {
+     "ayudar": [
+      3,
+      3
+     ],
+     "buenas tardes": [
+      5,
+      5
+     ],
+     "buenos dias": [
+      2,
+      2
+     ],
+     "cerca": [
+      10,
+      10
+     ],
+     "chau": [
+      2,
+      2
+     ],
+     "claro": [
+      2,
+      2
+     ],
+     "cocinar": [
+      2,
+      2
+     ],
+     "comer": [
+      4,
+      4
+     ],
+     "como estas": [
+      8,
+      8
+     ],
+     "comprar": [
+      3,
+      3
+     ],
+     "dormir": [
+      4,
+      4
+     ],
+     "escribir": [
+      1,
+      1
+     ],
+     "esposa": [
+      2,
+      2
+     ],
+     "estoy bien": [
+      8,
+      8
+     ],
+     "falso": [
+      4,
+      4
+     ],
+     "familia": [
+      4,
+      4
+     ],
+     "gracias": [
+      7,
+      7
+     ],
+     "hola": [
+      5,
+      5
+     ],
+     "hospital": [
+      2,
+      2
+     ],
+     "ir": [
+      1,
+      1
+     ],
+     "lejos": [
+      12,
+      12
+     ],
+     "lo siento": [
+      42,
+      42
+     ],
+     "mama": [
+      4,
+      4
+     ],
+     "mas o menos": [
+      8,
+      8
+     ],
+     "no": [
+      8,
+      8
+     ],
+     "nombre": [
+      14,
+      14
+     ],
+     "oscuro": [
+      6,
+      7
+     ],
+     "porfavor": [
+      6,
+      6
+     ],
+     "practicar": [
+      1,
+      1
+     ],
+     "puedo": [
+      4,
+      4
+     ],
+     "si": [
+      2,
+      2
+     ],
+     "te amo": [
+      8,
+      8
+     ]
+    },
+    "palabras_nuevas": [
+     43,
+     43
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      4,
+      0,
+      0
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "claro/oscuro": [
+      0,
+      2,
+      1,
+      7
+     ],
+     "papa/hola": [
+      0,
+      0,
+      0,
+      5
+     ],
+     "mama/hola": [
+      0,
+      4,
+      0,
+      5
+     ]
+    }
+   },
+   "persona_nueva": {
+    "exactitud": 0.9516129032258065,
+    "aciertos": 59,
+    "muestras": 62,
+    "exactitud_balanceada": 0.8966666666666667,
+    "aciertos_con_confianza_70": 0.9193548387096774,
+    "exactitud_firmante3": 0.8823529411764706,
+    "exactitud_leo": 0.9777777777777777,
+    "firmantes": {
+     "firmante3": [
+      15,
+      17
+     ],
+     "leo": [
+      44,
+      45
+     ]
+    },
+    "por_palabra": {
+     "buenas tardes": [
+      0,
+      1
+     ],
+     "buenos dias": [
+      1,
+      1
+     ],
+     "cerca": [
+      1,
+      1
+     ],
+     "claro": [
+      1,
+      1
+     ],
+     "cocinar": [
+      0,
+      1
+     ],
+     "como estas": [
+      15,
+      15
+     ],
+     "escribir": [
+      1,
+      1
+     ],
+     "estoy bien": [
+      15,
+      15
+     ],
+     "falso": [
+      1,
+      1
+     ],
+     "gracias": [
+      1,
+      1
+     ],
+     "hola": [
+      1,
+      1
+     ],
+     "hospital": [
+      1,
+      1
+     ],
+     "lejos": [
+      1,
+      1
+     ],
+     "mama": [
+      1,
+      1
+     ],
+     "mas o menos": [
+      14,
+      15
+     ],
+     "no": [
+      1,
+      1
+     ],
+     "oscuro": [
+      1,
+      1
+     ],
+     "papa": [
+      1,
+      1
+     ],
+     "si": [
+      1,
+      1
+     ],
+     "verdad": [
+      1,
+      1
+     ]
+    },
+    "palabras_nuevas": [
+     46,
+     47
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "claro/oscuro": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "papa/hola": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "mama/hola": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   "entrenamiento": {
+    "mejor_epoca": 68,
+    "mejor_val_accuracy": 0.845678985118866,
+    "parametros": 496163,
+    "duracion": "0h 33m 44s",
+    "tf": "2.21.0",
+    "gpu": true
+   }
+  },
+  "lstm_mejorada": {
+   "test": {
+    "exactitud_ventana": 0.7552320291173794,
+    "exactitud_video": 0.8215613382899628,
+    "aciertos": 221,
+    "videos": 269,
+    "f1_macro_video": 0.8306323334917884,
+    "p_binomial_80": 0.21111268938027766,
+    "cota_inferior_95": 0.7787014471075839,
+    "predice_palabra_nueva": 2,
+    "mcnemar_vs_v4": {
+     "solo_v4": 19,
+     "solo_nuevo": 20,
+     "p": 1.0
+    },
+    "pares": {
+     "mama/papa": [
+      0,
+      8,
+      1,
+      7
+     ],
+     "esposo/esposa": [
+      1,
+      7,
+      1,
+      7
+     ],
+     "claro/oscuro": [
+      0,
+      8,
+      0,
+      14
+     ],
+     "papa/hola": [
+      0,
+      7,
+      1,
+      8
+     ],
+     "mama/hola": [
+      0,
+      8,
+      0,
+      8
+     ]
+    },
+    "f1_por_clase": {
+     "ayudar": 0.857,
+     "buenas tardes": 0.778,
+     "buenos dias": 0.667,
+     "cerca": 0.609,
+     "chau": 0.833,
+     "claro": 0.8,
+     "cocinar": 0.941,
+     "comer": 0.96,
+     "comprar": 0.769,
+     "dormir": 0.933,
+     "escribir": 0.909,
+     "esposa": 0.769,
+     "esposo": 0.769,
+     "falso": 1.0,
+     "familia": 0.842,
+     "hola": 0.824,
+     "hospital": 0.815,
+     "ir": 0.759,
+     "lo siento": 0.923,
+     "mama": 0.889,
+     "no": 1.0,
+     "nombre": 0.667,
+     "oscuro": 0.828,
+     "papa": 0.75,
+     "porfavor": 1.0,
+     "practicar": 0.875,
+     "puedo": 0.696,
+     "si": 0.889,
+     "te amo": 0.769,
+     "verdad": 0.8
+    }
+   },
+   "en_vivo": {
+    "exactitud": 1.0,
+    "aciertos": 195,
+    "muestras": 195,
+    "exactitud_balanceada": 1.0,
+    "aciertos_con_confianza_70": 0.9897435897435898,
+    "exactitud_abel": 1.0,
+    "exactitud_firmante1": 1.0,
+    "exactitud_firmante2": 1.0,
+    "exactitud_juan": 1.0,
+    "exactitud_marcos": 1.0,
+    "exactitud_ruben": 1.0,
+    "firmantes": {
+     "abel": [
+      6,
+      6
+     ],
+     "firmante1": [
+      109,
+      109
+     ],
+     "firmante2": [
+      62,
+      62
+     ],
+     "juan": [
+      6,
+      6
+     ],
+     "marcos": [
+      6,
+      6
+     ],
+     "ruben": [
+      6,
+      6
+     ]
+    },
+    "por_palabra": {
+     "ayudar": [
+      3,
+      3
+     ],
+     "buenas tardes": [
+      5,
+      5
+     ],
+     "buenos dias": [
+      2,
+      2
+     ],
+     "cerca": [
+      10,
+      10
+     ],
+     "chau": [
+      2,
+      2
+     ],
+     "claro": [
+      2,
+      2
+     ],
+     "cocinar": [
+      2,
+      2
+     ],
+     "comer": [
+      4,
+      4
+     ],
+     "como estas": [
+      8,
+      8
+     ],
+     "comprar": [
+      3,
+      3
+     ],
+     "dormir": [
+      4,
+      4
+     ],
+     "escribir": [
+      1,
+      1
+     ],
+     "esposa": [
+      2,
+      2
+     ],
+     "estoy bien": [
+      8,
+      8
+     ],
+     "falso": [
+      4,
+      4
+     ],
+     "familia": [
+      4,
+      4
+     ],
+     "gracias": [
+      7,
+      7
+     ],
+     "hola": [
+      5,
+      5
+     ],
+     "hospital": [
+      2,
+      2
+     ],
+     "ir": [
+      1,
+      1
+     ],
+     "lejos": [
+      12,
+      12
+     ],
+     "lo siento": [
+      42,
+      42
+     ],
+     "mama": [
+      4,
+      4
+     ],
+     "mas o menos": [
+      8,
+      8
+     ],
+     "no": [
+      8,
+      8
+     ],
+     "nombre": [
+      14,
+      14
+     ],
+     "oscuro": [
+      7,
+      7
+     ],
+     "porfavor": [
+      6,
+      6
+     ],
+     "practicar": [
+      1,
+      1
+     ],
+     "puedo": [
+      4,
+      4
+     ],
+     "si": [
+      2,
+      2
+     ],
+     "te amo": [
+      8,
+      8
+     ]
+    },
+    "palabras_nuevas": [
+     43,
+     43
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      4,
+      0,
+      0
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "claro/oscuro": [
+      0,
+      2,
+      0,
+      7
+     ],
+     "papa/hola": [
+      0,
+      0,
+      0,
+      5
+     ],
+     "mama/hola": [
+      0,
+      4,
+      0,
+      5
+     ]
+    }
+   },
+   "persona_nueva": {
+    "exactitud": 0.9032258064516129,
+    "aciertos": 56,
+    "muestras": 62,
+    "exactitud_balanceada": 0.7466666666666667,
+    "aciertos_con_confianza_70": 0.8709677419354839,
+    "exactitud_firmante3": 0.7058823529411765,
+    "exactitud_leo": 0.9777777777777777,
+    "firmantes": {
+     "firmante3": [
+      12,
+      17
+     ],
+     "leo": [
+      44,
+      45
+     ]
+    },
+    "por_palabra": {
+     "buenas tardes": [
+      0,
+      1
+     ],
+     "buenos dias": [
+      0,
+      1
+     ],
+     "cerca": [
+      1,
+      1
+     ],
+     "claro": [
+      0,
+      1
+     ],
+     "cocinar": [
+      0,
+      1
+     ],
+     "como estas": [
+      15,
+      15
+     ],
+     "escribir": [
+      0,
+      1
+     ],
+     "estoy bien": [
+      15,
+      15
+     ],
+     "falso": [
+      1,
+      1
+     ],
+     "gracias": [
+      1,
+      1
+     ],
+     "hola": [
+      1,
+      1
+     ],
+     "hospital": [
+      1,
+      1
+     ],
+     "lejos": [
+      1,
+      1
+     ],
+     "mama": [
+      1,
+      1
+     ],
+     "mas o menos": [
+      14,
+      15
+     ],
+     "no": [
+      1,
+      1
+     ],
+     "oscuro": [
+      1,
+      1
+     ],
+     "papa": [
+      1,
+      1
+     ],
+     "si": [
+      1,
+      1
+     ],
+     "verdad": [
+      1,
+      1
+     ]
+    },
+    "palabras_nuevas": [
+     46,
+     47
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "claro/oscuro": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "papa/hola": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "mama/hola": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   "entrenamiento": {
+    "mejor_epoca": 48,
+    "mejor_val_accuracy": 0.8387345671653748,
+    "parametros": 968447,
+    "duracion": "0h 25m 07s",
+    "tf": "2.21.0",
+    "gpu": true
+   }
+  },
+  "stgcn": {
+   "test": {
+    "exactitud_ventana": 0.7306642402183804,
+    "exactitud_video": 0.8215613382899628,
+    "aciertos": 221,
+    "videos": 269,
+    "f1_macro_video": 0.82083980246936,
+    "p_binomial_80": 0.21111268938027766,
+    "cota_inferior_95": 0.7787014471075839,
+    "predice_palabra_nueva": 1,
+    "mcnemar_vs_v4": {
+     "solo_v4": 20,
+     "solo_nuevo": 21,
+     "p": 1.0
+    },
+    "pares": {
+     "mama/papa": [
+      2,
+      8,
+      0,
+      7
+     ],
+     "esposo/esposa": [
+      0,
+      7,
+      1,
+      7
+     ],
+     "claro/oscuro": [
+      0,
+      8,
+      0,
+      14
+     ],
+     "papa/hola": [
+      0,
+      7,
+      0,
+      8
+     ],
+     "mama/hola": [
+      0,
+      8,
+      0,
+      8
+     ]
+    },
+    "f1_por_clase": {
+     "ayudar": 0.87,
+     "buenas tardes": 0.556,
+     "buenos dias": 1.0,
+     "cerca": 0.72,
+     "chau": 0.875,
+     "claro": 0.714,
+     "cocinar": 0.588,
+     "comer": 0.917,
+     "comprar": 0.8,
+     "dormir": 0.933,
+     "escribir": 0.917,
+     "esposa": 0.615,
+     "esposo": 0.933,
+     "falso": 1.0,
+     "familia": 0.842,
+     "hola": 0.933,
+     "hospital": 0.923,
+     "ir": 0.759,
+     "lo siento": 1.0,
+     "mama": 0.857,
+     "no": 0.842,
+     "nombre": 0.667,
+     "oscuro": 0.966,
+     "papa": 0.824,
+     "porfavor": 1.0,
+     "practicar": 0.9,
+     "puedo": 0.353,
+     "si": 0.941,
+     "te amo": 0.714,
+     "verdad": 0.667
+    }
+   },
+   "en_vivo": {
+    "exactitud": 0.9948717948717949,
+    "aciertos": 194,
+    "muestras": 195,
+    "exactitud_balanceada": 0.9973958333333333,
+    "aciertos_con_confianza_70": 0.9641025641025641,
+    "exactitud_abel": 1.0,
+    "exactitud_firmante1": 1.0,
+    "exactitud_firmante2": 0.9838709677419355,
+    "exactitud_juan": 1.0,
+    "exactitud_marcos": 1.0,
+    "exactitud_ruben": 1.0,
+    "firmantes": {
+     "abel": [
+      6,
+      6
+     ],
+     "firmante1": [
+      109,
+      109
+     ],
+     "firmante2": [
+      61,
+      62
+     ],
+     "juan": [
+      6,
+      6
+     ],
+     "marcos": [
+      6,
+      6
+     ],
+     "ruben": [
+      6,
+      6
+     ]
+    },
+    "por_palabra": {
+     "ayudar": [
+      3,
+      3
+     ],
+     "buenas tardes": [
+      5,
+      5
+     ],
+     "buenos dias": [
+      2,
+      2
+     ],
+     "cerca": [
+      10,
+      10
+     ],
+     "chau": [
+      2,
+      2
+     ],
+     "claro": [
+      2,
+      2
+     ],
+     "cocinar": [
+      2,
+      2
+     ],
+     "comer": [
+      4,
+      4
+     ],
+     "como estas": [
+      8,
+      8
+     ],
+     "comprar": [
+      3,
+      3
+     ],
+     "dormir": [
+      4,
+      4
+     ],
+     "escribir": [
+      1,
+      1
+     ],
+     "esposa": [
+      2,
+      2
+     ],
+     "estoy bien": [
+      8,
+      8
+     ],
+     "falso": [
+      4,
+      4
+     ],
+     "familia": [
+      4,
+      4
+     ],
+     "gracias": [
+      7,
+      7
+     ],
+     "hola": [
+      5,
+      5
+     ],
+     "hospital": [
+      2,
+      2
+     ],
+     "ir": [
+      1,
+      1
+     ],
+     "lejos": [
+      11,
+      12
+     ],
+     "lo siento": [
+      42,
+      42
+     ],
+     "mama": [
+      4,
+      4
+     ],
+     "mas o menos": [
+      8,
+      8
+     ],
+     "no": [
+      8,
+      8
+     ],
+     "nombre": [
+      14,
+      14
+     ],
+     "oscuro": [
+      7,
+      7
+     ],
+     "porfavor": [
+      6,
+      6
+     ],
+     "practicar": [
+      1,
+      1
+     ],
+     "puedo": [
+      4,
+      4
+     ],
+     "si": [
+      2,
+      2
+     ],
+     "te amo": [
+      8,
+      8
+     ]
+    },
+    "palabras_nuevas": [
+     42,
+     43
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      4,
+      0,
+      0
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "claro/oscuro": [
+      0,
+      2,
+      0,
+      7
+     ],
+     "papa/hola": [
+      0,
+      0,
+      0,
+      5
+     ],
+     "mama/hola": [
+      0,
+      4,
+      0,
+      5
+     ]
+    }
+   },
+   "persona_nueva": {
+    "exactitud": 0.8709677419354839,
+    "aciertos": 54,
+    "muestras": 62,
+    "exactitud_balanceada": 0.6466666666666667,
+    "aciertos_con_confianza_70": 0.7741935483870968,
+    "exactitud_firmante3": 0.5882352941176471,
+    "exactitud_leo": 0.9777777777777777,
+    "firmantes": {
+     "firmante3": [
+      10,
+      17
+     ],
+     "leo": [
+      44,
+      45
+     ]
+    },
+    "por_palabra": {
+     "buenas tardes": [
+      0,
+      1
+     ],
+     "buenos dias": [
+      0,
+      1
+     ],
+     "cerca": [
+      1,
+      1
+     ],
+     "claro": [
+      0,
+      1
+     ],
+     "cocinar": [
+      1,
+      1
+     ],
+     "como estas": [
+      15,
+      15
+     ],
+     "escribir": [
+      0,
+      1
+     ],
+     "estoy bien": [
+      15,
+      15
+     ],
+     "falso": [
+      0,
+      1
+     ],
+     "gracias": [
+      1,
+      1
+     ],
+     "hola": [
+      1,
+      1
+     ],
+     "hospital": [
+      1,
+      1
+     ],
+     "lejos": [
+      1,
+      1
+     ],
+     "mama": [
+      1,
+      1
+     ],
+     "mas o menos": [
+      14,
+      15
+     ],
+     "no": [
+      0,
+      1
+     ],
+     "oscuro": [
+      1,
+      1
+     ],
+     "papa": [
+      1,
+      1
+     ],
+     "si": [
+      1,
+      1
+     ],
+     "verdad": [
+      0,
+      1
+     ]
+    },
+    "palabras_nuevas": [
+     46,
+     47
+    ],
+    "pares": {
+     "mama/papa": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "esposo/esposa": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "claro/oscuro": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "papa/hola": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "mama/hola": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   "entrenamiento": {
+    "mejor_epoca": 60,
+    "mejor_val_accuracy": 0.7970678806304932,
+    "parametros": 321016,
+    "duracion": "0h 35m 16s",
+    "tf": "2.21.0",
+    "gpu": true
+   }
+  }
+ },
+ "entorno": {
+  "fecha": "2026-11-30T07:30:04",
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "mediapipe": "1.2.3",
+  "numpy": "2.5.5",
+  "scikit_learn": "1.9.1",
+  "gpu": [
+   "/physical_device:GPU:0"
+  ],
+  "determinista": false,
+  "semilla": 42,
+  "paquete_creado": "2026-11-29T23:53:50"
+ }
+}

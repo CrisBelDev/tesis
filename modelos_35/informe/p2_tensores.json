@@ -1,0 +1,94 @@
+{
+ "clases": [
+  "ayudar",
+  "buenas tardes",
+  "buenos dias",
+  "cerca",
+  "chau",
+  "claro",
+  "cocinar",
+  "comer",
+  "comprar",
+  "dormir",
+  "escribir",
+  "esposa",
+  "esposo",
+  "falso",
+  "familia",
+  "hola",
+  "hospital",
+  "ir",
+  "lo siento",
+  "mama",
+  "no",
+  "nombre",
+  "oscuro",
+  "papa",
+  "porfavor",
+  "practicar",
+  "puedo",
+  "si",
+  "te amo",
+  "verdad",
+  "gracias",
+  "lejos",
+  "como estas",
+  "estoy bien",
+  "mas o menos"
+ ],
+ "corpus_con_cuerpo": {
+  "test/True": 273,
+  "train/True": 1287,
+  "validation/True": 277
+ },
+ "muestras_camara": {
+  "en_vivo/palabras_nuevas": 43,
+  "en_vivo/retroalimentacion": 152,
+  "persona_nueva/palabras_nuevas": 45,
+  "persona_nueva/retroalimentacion": 17,
+  "train/palabras_nuevas": 228,
+  "train/retroalimentacion": 1003,
+  "validation/palabras_nuevas": 43
+ },
+ "train": {
+  "ventanas": 17275,
+  "grupos": 2507,
+  "por_fuente": {
+   "corpus": 10465,
+   "retroalimentacion": 4727,
+   "palabras_nuevas": 2083
+  }
+ },
+ "validation": {
+  "ventanas": 1296,
+  "grupos": 316,
+  "por_fuente": {
+   "corpus": 1081,
+   "palabras_nuevas": 215
+  }
+ },
+ "test": {
+  "ventanas": 1099,
+  "grupos": 269,
+  "por_fuente": {
+   "corpus": 1099
+  }
+ },
+ "en_vivo": {
+  "ventanas": 1603,
+  "grupos": 195,
+  "por_fuente": {
+   "retroalimentacion": 1145,
+   "palabras_nuevas": 458
+  }
+ },
+ "persona_nueva": {
+  "ventanas": 645,
+  "grupos": 62,
+  "por_fuente": {
+   "palabras_nuevas": 528,
+   "retroalimentacion": 117
+  }
+ },
+ "duracion": "0h 25m 26s"
+}

@@ -1,13 +1,11 @@
 {
- "lstm": "lstm_mejorada",
+ "lstm": "lstm",
  "st_gcn": "stgcn",
- "criterio": "elección manual para el prototipo de 35 palabras: la LSTM elegida por val_accuracy (lstm) bajó a 77.70 % en el conjunto de prueba (McNemar contra la LSTM de 32 palabras p = 0.02) y se usa lstm_mejorada (82.16 %). Esta elección se hizo viendo el conjunto de prueba: el resultado de la tesis es el modelo de 32 palabras (documentacion/informe_32_palabras, etiqueta git tesis-32-palabras).",
- "criterio_colab": "mejor val_accuracy (validación), nunca el conjunto de prueba",
- "eleccion_colab": {"lstm": "lstm", "st_gcn": "stgcn"},
+ "criterio": "mejor val_accuracy (validación), nunca el conjunto de prueba",
  "val_accuracy": {
-  "lstm_manos": 0.8155864477157593,
-  "lstm": 0.845678985118866,
-  "lstm_mejorada": 0.8387345671653748,
-  "stgcn": 0.7970678806304932
+  "lstm_manos": 0.7843642830848694,
+  "lstm": 0.8230240345001221,
+  "lstm_mejorada": 0.8195876479148865,
+  "stgcn": 0.7654638886451721
  }
 }
