@@ -1,0 +1,33 @@
+{
+  "modelo": "ST-GCN LSB V3",
+  "checkpoint": "F:\\simulacion\\modelado\\modelos_v3_stgcn\\mejor_modelo_stgcn.keras",
+  "sha256": "f9357d54b1fd71c701d1daa911fa20f10c38c346b467b1d5f5a5ef8fcdb6a17a",
+  "parametros_totales": 1050448,
+  "tiempo_total_inferencia_s": 43.20902228355408,
+  "latencia_ms_por_secuencia": 56.70475365295811,
+  "secuencias_evaluadas": 762,
+  "videos_evaluados": 187,
+  "metricas_secuencia": {
+    "accuracy": 0.8346456692913385,
+    "precision_macro": 0.8493917373057711,
+    "precision_weighted": 0.845869592492238,
+    "recall_macro": 0.8553796755567269,
+    "recall_weighted": 0.8346456692913385,
+    "f1_macro": 0.8473877667539821,
+    "f1_weighted": 0.8350661273136931
+  },
+  "metricas_video_soft_voting": {
+    "accuracy": 0.8663101604278075,
+    "precision_macro": 0.8954381692868536,
+    "recall_macro": 0.8741236541236542,
+    "f1_macro": 0.8799503054172118,
+    "f1_weighted": 0.8684614317848134
+  },
+  "metricas_video_hard_voting": {
+    "accuracy": 0.8770053475935828,
+    "precision_macro": 0.9042054473304473,
+    "recall_macro": 0.8842198079698079,
+    "f1_macro": 0.8898980888784223,
+    "f1_weighted": 0.8791600381280714
+  }
+}

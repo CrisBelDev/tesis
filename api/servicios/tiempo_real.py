@@ -208,7 +208,15 @@ class SesionCamara:
 
     def _cuadros(self, k0: int, k1: int):
         """X, M, H, P de los cuadros canónicos con índice en [k0, k1)."""
-        seleccion = [(v, m, c) for k, v, m, c in self.historial_cuadros if k0 <= k < k1]
+        # El historial está ordenado por k: se recorre desde el final y se corta al pasar k0, en vez de
+        # revisar los hasta 10 minutos de cuadros guardados en cada ventana.
+        seleccion = []
+        for k, v, m, c in reversed(self.historial_cuadros):
+            if k < k0:
+                break
+            if k < k1:
+                seleccion.append((v, m, c))
+        seleccion.reverse()
         X = np.asarray([v for v, _, _ in seleccion], dtype=np.float32).reshape(-1, 126)
         M = np.asarray([m for _, m, _ in seleccion], dtype=bool).reshape(-1, 2)
         H = np.full((len(seleccion), 2, 21, 3), np.nan, np.float32)

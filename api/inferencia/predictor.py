@@ -21,6 +21,7 @@ logger = logging.getLogger(__name__)
 class PredictorSirsenas:
     def __init__(self, carpeta: Path, casilla: str):
         self.m = ModeloEntrenado(carpeta)
+        self.carpeta = Path(carpeta).resolve()
         self.casilla = casilla                      # 'lstm' o 'st_gcn' en la interfaz
         self.tipo_modelo = casilla
         self.experimento = self.m.experimento

@@ -1,0 +1,335 @@
+{
+ "secuencias_test": 1095,
+ "videos_test": 270,
+ "clases": 30,
+ "modelos": {
+  "lr": {
+   "secuencia": {
+    "accuracy": 0.6118721461187214,
+    "precision_macro": 0.6093473116035286,
+    "recall_macro": 0.6497061439147934,
+    "f1_macro": 0.611700511182424
+   },
+   "video_soft": {
+    "accuracy": 0.6814814814814815,
+    "precision_macro": 0.7020751933251933,
+    "recall_macro": 0.7048553298553301,
+    "f1_macro": 0.6862997683036116
+   },
+   "hipotesis": {
+    "aciertos": 184,
+    "n": 270,
+    "exactitud": 0.6814814814814815,
+    "p_binomial": 0.9999984771634027,
+    "cota_inferior_95": 0.6316510777603046,
+    "supera_80": false
+   },
+   "exactitud_video_palabras_originales": 0.7165775401069518,
+   "exactitud_video_palabras_nuevas": 0.6024096385542169,
+   "confianza_media_en_errores": 0.4820939079481368,
+   "confusiones_principales": [
+    [
+     "mama",
+     "papa",
+     17,
+     34
+    ],
+    [
+     "cerca",
+     "ayudar",
+     11,
+     74
+    ],
+    [
+     "ir",
+     "buenas tardes",
+     11,
+     66
+    ],
+    [
+     "esposo",
+     "esposa",
+     9,
+     25
+    ],
+    [
+     "hospital",
+     "hola",
+     9,
+     59
+    ],
+    [
+     "porfavor",
+     "lo siento",
+     8,
+     39
+    ],
+    [
+     "cerca",
+     "nombre",
+     7,
+     74
+    ],
+    [
+     "comprar",
+     "cocinar",
+     7,
+     22
+    ],
+    [
+     "puedo",
+     "ir",
+     7,
+     60
+    ],
+    [
+     "buenos dias",
+     "dormir",
+     6,
+     45
+    ]
+   ]
+  },
+  "lstm": {
+   "secuencia": {
+    "accuracy": 0.7433789954337899,
+    "precision_macro": 0.7377250124163196,
+    "recall_macro": 0.7641873521586277,
+    "f1_macro": 0.7406814651450411
+   },
+   "video_soft": {
+    "accuracy": 0.8148148148148148,
+    "precision_macro": 0.8131325156325157,
+    "recall_macro": 0.8141540866540867,
+    "f1_macro": 0.8056160054102321
+   },
+   "hipotesis": {
+    "aciertos": 220,
+    "n": 270,
+    "exactitud": 0.8148148148148148,
+    "p_binomial": 0.3010414622702548,
+    "cota_inferior_95": 0.7715487062375422,
+    "supera_80": false
+   },
+   "exactitud_video_palabras_originales": 0.8609625668449198,
+   "exactitud_video_palabras_nuevas": 0.7108433734939759,
+   "confianza_media_en_errores": 0.8576956391334534,
+   "confusiones_principales": [
+    [
+     "mama",
+     "papa",
+     16,
+     34
+    ],
+    [
+     "ir",
+     "esposo",
+     11,
+     66
+    ],
+    [
+     "puedo",
+     "esposa",
+     10,
+     60
+    ],
+    [
+     "cerca",
+     "ayudar",
+     9,
+     74
+    ],
+    [
+     "papa",
+     "mama",
+     9,
+     25
+    ],
+    [
+     "esposo",
+     "esposa",
+     8,
+     25
+    ],
+    [
+     "puedo",
+     "nombre",
+     7,
+     60
+    ],
+    [
+     "ayudar",
+     "lo siento",
+     6,
+     41
+    ],
+    [
+     "cerca",
+     "nombre",
+     6,
+     74
+    ],
+    [
+     "cerca",
+     "buenas tardes",
+     5,
+     74
+    ]
+   ]
+  },
+  "stgcn": {
+   "secuencia": {
+    "accuracy": 0.7251141552511415,
+    "precision_macro": 0.7297670367726656,
+    "recall_macro": 0.7545610383925848,
+    "f1_macro": 0.7257773107083688
+   },
+   "video_soft": {
+    "accuracy": 0.7851851851851852,
+    "precision_macro": 0.8094803344803344,
+    "recall_macro": 0.7971740296740297,
+    "f1_macro": 0.786778950545554
+   },
+   "hipotesis": {
+    "aciertos": 212,
+    "n": 270,
+    "exactitud": 0.7851851851851852,
+    "p_binomial": 0.7557464374637921,
+    "cota_inferior_95": 0.7399652334600214,
+    "supera_80": false
+   },
+   "exactitud_video_palabras_originales": 0.8021390374331551,
+   "exactitud_video_palabras_nuevas": 0.7469879518072289,
+   "confianza_media_en_errores": 0.8039934039115906,
+   "confusiones_principales": [
+    [
+     "mama",
+     "papa",
+     12,
+     34
+    ],
+    [
+     "puedo",
+     "ir",
+     10,
+     60
+    ],
+    [
+     "ir",
+     "esposo",
+     9,
+     66
+    ],
+    [
+     "cerca",
+     "ayudar",
+     8,
+     74
+    ],
+    [
+     "cerca",
+     "nombre",
+     8,
+     74
+    ],
+    [
+     "buenos dias",
+     "oscuro",
+     7,
+     45
+    ],
+    [
+     "cerca",
+     "buenas tardes",
+     7,
+     74
+    ],
+    [
+     "nombre",
+     "oscuro",
+     7,
+     33
+    ],
+    [
+     "comer",
+     "familia",
+     6,
+     40
+    ],
+    [
+     "ir",
+     "verdad",
+     6,
+     66
+    ]
+   ]
+  }
+ },
+ "comparaciones": {
+  "lstm_vs_stgcn": {
+   "mcnemar": {
+    "solo_A": 23,
+    "solo_B": 15,
+    "chi2": 1.2894736842105263,
+    "p": 0.25614496660352326
+   },
+   "bootstrap_stgcn_menos_lstm": {
+    "media": -0.029448148148148143,
+    "ic95": [
+     -0.07407407407407407,
+     0.014814814814814815
+    ],
+    "p": 0.24
+   }
+  },
+  "lstm_vs_lr": {
+   "solo_A": 46,
+   "solo_B": 10,
+   "chi2": 21.875,
+   "p": 2.910004830722975e-06
+  },
+  "stgcn_vs_lr": {
+   "solo_A": 46,
+   "solo_B": 18,
+   "chi2": 11.390625,
+   "p": 0.0007381569085501342
+  }
+ },
+ "videos_originales_comparables": 187,
+ "comparacion_con_20_palabras": {
+  "lstm": {
+   "exactitud_20_palabras": 0.8556149732620321,
+   "exactitud_30_palabras": 0.8609625668449198,
+   "diferencia": 0.005347593582887722,
+   "mcnemar": {
+    "solo_A": 5,
+    "solo_B": 6,
+    "chi2": 0.0,
+    "p": 1.0
+   },
+   "empeora_significativamente": false,
+   "errores_por_confundir_con_palabra_nueva": 11
+  },
+  "stgcn": {
+   "exactitud_20_palabras": 0.8663101604278075,
+   "exactitud_30_palabras": 0.8021390374331551,
+   "diferencia": -0.06417112299465244,
+   "mcnemar": {
+    "solo_A": 13,
+    "solo_B": 1,
+    "chi2": 8.642857142857142,
+    "p": 0.0032834609860690426
+   },
+   "empeora_significativamente": true,
+   "errores_por_confundir_con_palabra_nueva": 18
+  }
+ },
+ "decision": {
+  "mejor_modelo": "lstm",
+  "criterio_1_supera_80": false,
+  "criterio_2_no_empeora_20_palabras": false,
+  "stgcn_terminado": true,
+  "recomendacion": "MANTENER la versión de 20 palabras (documentar 30 como trabajo futuro)"
+ },
+ "duracion": "0h 01m 00s"
+}

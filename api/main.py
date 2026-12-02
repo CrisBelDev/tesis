@@ -5,6 +5,7 @@ import mimetypes
 import os
 import sys
 import tempfile
+import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import List, Optional, Tuple
@@ -26,6 +27,7 @@ from api.config import (
     FORMATOS_VIDEO_PERMITIDOS,
     MODELO_DEFECTO,
     VOCABULARIO_DEFECTO,
+    VOCABULARIOS,
     DIRECTORIO_MODELOS,
     RUTA_CLASES,
     RUTA_OFICIAL,
@@ -78,6 +80,18 @@ async def ciclo_vida(app: FastAPI):
                     p_lstm.experimento, p_stgcn.experimento, len(p_lstm.nombres_clases))
     except Exception as error:
         logger.warning("Carga inicial de modelos diferida: %s", getattr(error, "detail", error))
+
+    # Los demás vocabularios (p. ej. el de 35 palabras) se cargan en segundo plano: así, al elegirlos,
+    # la cámara no espera los ~20 s de construir y verificar sus modelos.
+    def precargar_resto():
+        for v in VOCABULARIOS:
+            if v != VOCABULARIO_DEFECTO:
+                try:
+                    obtener_ambos_predictores(v)
+                    logger.info("Vocabulario %s precargado.", v)
+                except Exception as error:
+                    logger.warning("No se pudo precargar el vocabulario %s: %s", v, getattr(error, "detail", error))
+    threading.Thread(target=precargar_resto, name="precarga_vocabularios", daemon=True).start()
     yield
     logger.info("Servicio API detenido.")
 

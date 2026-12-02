@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.842032967032967,
+  "f1_macro": 0.8472524835851101,
+  "f1_weighted": 0.8385950338709963,
+  "mejor_epoca": 40,
+  "secuencias_val": 728
+}

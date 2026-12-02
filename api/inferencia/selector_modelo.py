@@ -68,7 +68,10 @@ def obtener_predictor(tipo_modelo: Optional[str] = None, vocabulario: Optional[s
         raise HTTPException(status_code=503, detail=f"No hay modelo para «{casilla}» en {carpeta}.")
     with _bloqueo:
         clave = (vocab, casilla)
-        if clave not in _instancias or _instancias[clave].experimento != exp:
+        # Se compara por carpeta: el nombre de la carpeta (p. ej. lstm_definitivo) no es la clave interna
+        # del experimento que trae ficha.json (p. ej. lstm). Comparar con esa clave recargaba el modelo
+        # en cada llamada y volvía lenta la traducción en vivo.
+        if clave not in _instancias or _instancias[clave].carpeta != (carpeta / exp).resolve():
             _instancias[clave] = PredictorSirsenas(carpeta / exp, casilla)
         return _instancias[clave]
 
