@@ -11,7 +11,7 @@ param([int]$Puerto = 8060, [switch]$Publico)
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 if (-not (Test-Path ".venv\Scripts\python.exe")) { throw "Primero ejecuta .\instalar.ps1" }
-if (-not (Test-Path "modelos\oficial.json")) { throw "No hay modelos en modelos\ : instala unos con .\importar_modelos.ps1 modelos_sirsenas.zip" }
+if (-not (Test-Path "modelos_32_tesis\oficial.json")) { throw "No hay modelos en modelos_32_tesis\ (restáuralos con git)" }
 
 if ($Publico) {
     $cf = (Get-Command cloudflared -ErrorAction SilentlyContinue).Source
