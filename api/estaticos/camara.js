@@ -202,6 +202,7 @@
   // Pronunciación correcta de las etiquetas del vocabulario (las clases no llevan tildes).
   const PRONUNCIACION = {
     "buenos dias": "buenos días", mama: "mamá", papa: "papá", porfavor: "por favor", si: "sí",
+    "como estas": "cómo estás", "mas o menos": "más o menos",
   };
   let vozEspanol = null;
   let palabrasLeidas = new Set();
@@ -777,6 +778,7 @@
       headers: { "Content-Type": "application/json" },
       // El modelo v5 mide la mano respecto al rostro y los hombros: necesita la relación ancho/alto
       body: JSON.stringify({ modelo: selector.value, una_sena_por_pausa: interruptorPausa.checked,
+                             vocabulario: window.vocabularioSeleccionado?.() ?? null,
                              aspecto: video.videoWidth && video.videoHeight ? video.videoWidth / video.videoHeight : null }),
     });
     const datos = await resp.json();
@@ -1005,7 +1007,8 @@
     if (!e) return;
     tituloEjemplo.textContent = PRONUNCIACION[e.palabra] ?? e.palabra;
     tituloEjemplo.dataset.palabra = e.palabra;
-    detalleEjemplo.textContent = `Ejemplo del corpus de entrenamiento · ${e.duracion_segundos.toFixed(1).replace(".", ",")} s`;
+    detalleEjemplo.textContent = `${e.origen === "camara" ? "Grabación del autor con la cámara del prototipo" : "Ejemplo del corpus de entrenamiento"}` +
+      ` · ${e.duracion_segundos.toFixed(1).replace(".", ",")} s`;
     avisoEjemplo.hidden = true;
     videoEjemplo.src = RUTA_EJEMPLOS + encodeURIComponent(e.archivo);
     videoEjemplo.playbackRate = velocidad;
@@ -1042,10 +1045,12 @@
     avisoEjemplo.textContent = "No se pudo reproducir este ejemplo en el navegador.";
   });
 
-  fetch(RUTA_EJEMPLOS + "ejemplos.json")
+  fetch(RUTA_EJEMPLOS + "ejemplos.json", { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
     .then((d) => {
-      ejemplos = d.ejemplos ?? [];
+      // Solo las palabras del vocabulario elegido (32 de la tesis o 35 del experimento)
+      const vocab = window.vocabularioSeleccionado?.() ?? "32";
+      ejemplos = (d.ejemplos ?? []).filter((e) => !e.vocabularios || e.vocabularios.includes(vocab));
       contadorDiccionario.textContent = `${ejemplos.length} palabras`;
       pintarBotones();
     })
@@ -1075,7 +1080,8 @@
   let pendiente = null;           // evaluación en curso (cámara en pausa)
 
   fetch("/metadatos").then((r) => r.json()).then((d) => {
-    clasesEvaluacion = d.clases ?? [];
+    const vocab = window.vocabularioSeleccionado?.() ?? d.vocabulario_defecto;
+    clasesEvaluacion = d.vocabularios?.[vocab]?.clases ?? d.clases ?? [];
     listaSenasObjetivo.innerHTML = clasesEvaluacion.map((c) => `<option value="${escapar(nombreVisible(c))}"></option>`).join("");
     actualizarProgreso();
   }).catch(() => {});

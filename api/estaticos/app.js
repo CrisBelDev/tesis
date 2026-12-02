@@ -46,8 +46,32 @@ let vocabularios = {
 };
 const pct1 = (v) => `${((v ?? 0) * 100).toFixed(1).replace(".", ",")} %`;
 
+// Vocabulario elegido en la barra superior (se recuerda entre visitas); por defecto, el de la tesis.
 function vocabularioSeleccionado() {
-  return document.querySelector('input[name="vocabulario"]:checked')?.value ?? vocabularioDefecto;
+  const v = localStorage.getItem("vocabulario");
+  return v === "32" || v === "35" ? v : vocabularioDefecto;
+}
+window.vocabularioSeleccionado = vocabularioSeleccionado;
+document.getElementById("selectorVocabulario")?.addEventListener("change", (ev) => {
+  localStorage.setItem("vocabulario", ev.target.value);
+  location.reload();
+});
+
+// Texto que explica de dónde salen las exactitudes de la cabecera.
+function textoOrigenCifras(clave, v) {
+  const m = v?.modelos ?? {};
+  const linea = (c, nombre) => {
+    const p = m[c]?.prueba;
+    return p ? `${nombre}: ${p.aciertos} de ${p.videos} videos (${pct1(p.exactitud_video)})` : `${nombre}: sin datos`;
+  };
+  const base = `Son la exactitud por video en el conjunto de prueba: ${v?.videos_prueba ?? 269} videos de las 30 palabras del ` +
+    `corpus que nunca se usaron para entrenar. Cada video cuenta como acierto si el modelo reconoce su palabra. ` +
+    `${linea("lstm", "LSTM")}; ${linea("st_gcn", "GNN (ST-GCN)")}. `;
+  return clave === "35"
+    ? base + "Es el experimento posterior de 35 palabras: la LSTM de esta casilla (3 capas + atención) se eligió después " +
+      "de ver el conjunto de prueba, por eso no se usa para la hipótesis. Detalle en modelos_35_experimento/LEEME.md."
+    : base + "Es el modelo de la tesis: con 227 aciertos de 269, la prueba binomial confirma que su exactitud supera el 80 % " +
+      "(p = 0,0395). Detalle en modelos_32_tesis/LEEME.md y en la tesis (sección 4.8).";
 }
 
 fetch("/metadatos")
@@ -56,8 +80,16 @@ fetch("/metadatos")
     clasesVocabulario = d.clases ?? [];
     if (d.vocabularios) vocabularios = d.vocabularios;
     if (d.vocabulario_defecto) vocabularioDefecto = d.vocabulario_defecto;
-    // Fichas de la cabecera: exactitud en el conjunto de prueba de los modelos que trae modelos/oficial.json
-    const v = vocabularios[vocabularioDefecto];
+    // Fichas de la cabecera: exactitud en el conjunto de prueba de los modelos del vocabulario elegido
+    const clave = vocabularioSeleccionado();
+    const v = vocabularios[clave];
+    const sel = document.getElementById("selectorVocabulario");
+    if (sel) {
+      [...sel.options].forEach((o) => { o.disabled = !vocabularios[o.value]; });
+      sel.value = clave;
+    }
+    clasesVocabulario = v?.clases?.length ? v.clases : clasesVocabulario;
+    document.querySelectorAll("[data-origen-cifras]").forEach((el) => { el.textContent = textoOrigenCifras(clave, v); });
     document.querySelectorAll("[data-exactitud]").forEach((el) => {
       const x = v?.exactitud_por_video?.[el.dataset.exactitud];
       el.textContent = x == null ? "—" : pct1(x);
@@ -67,7 +99,8 @@ fetch("/metadatos")
   .catch(() => {});
 
 // Nombre para mostrar de cada palabra (con tildes y espacios); la etiqueta del modelo no cambia.
-const NOMBRES_VISIBLES = { "buenos dias": "buenos días", mama: "mamá", papa: "papá", porfavor: "por favor", si: "sí" };
+const NOMBRES_VISIBLES = { "buenos dias": "buenos días", mama: "mamá", papa: "papá", porfavor: "por favor", si: "sí",
+  "como estas": "cómo estás", "mas o menos": "más o menos" };
 const nombreVisible = (p) => NOMBRES_VISIBLES[p] ?? p;
 
 function escaparTexto(cadena) {

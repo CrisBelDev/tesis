@@ -10,7 +10,12 @@
    "duracion_segundos": 3.29,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 1,
@@ -21,7 +26,12 @@
    "duracion_segundos": 1.9,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 2,
@@ -32,7 +42,12 @@
    "duracion_segundos": 1.6,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 3,
@@ -43,7 +58,12 @@
    "duracion_segundos": 2.73,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 4,
@@ -54,7 +74,12 @@
    "duracion_segundos": 1.76,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 5,
@@ -65,7 +90,12 @@
    "duracion_segundos": 1.6,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 6,
@@ -76,7 +106,12 @@
    "duracion_segundos": 2.1,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 7,
@@ -87,7 +122,12 @@
    "duracion_segundos": 1.3,
    "resolucion": "640x480",
    "probabilidad_lstm": 0.9998,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 8,
@@ -98,7 +138,12 @@
    "duracion_segundos": 2.06,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 9,
@@ -109,7 +154,12 @@
    "duracion_segundos": 2.68,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 10,
@@ -120,7 +170,12 @@
    "duracion_segundos": 2.64,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 11,
@@ -131,7 +186,12 @@
    "duracion_segundos": 4.22,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 12,
@@ -142,7 +202,12 @@
    "duracion_segundos": 2.01,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 13,
@@ -153,7 +218,12 @@
    "duracion_segundos": 1.51,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 14,
@@ -164,7 +234,12 @@
    "duracion_segundos": 2.23,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 15,
@@ -175,7 +250,12 @@
    "duracion_segundos": 2.83,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 16,
@@ -186,7 +266,12 @@
    "duracion_segundos": 2.87,
    "resolucion": "1280x720",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 17,
@@ -197,7 +282,12 @@
    "duracion_segundos": 1.5,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 18,
@@ -208,7 +298,12 @@
    "duracion_segundos": 2.64,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 19,
@@ -219,7 +314,12 @@
    "duracion_segundos": 2.47,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 20,
@@ -230,7 +330,12 @@
    "duracion_segundos": 1.93,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 21,
@@ -241,7 +346,12 @@
    "duracion_segundos": 1.94,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 22,
@@ -252,7 +362,12 @@
    "duracion_segundos": 2.47,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 23,
@@ -263,7 +378,12 @@
    "duracion_segundos": 1.83,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 24,
@@ -274,7 +394,12 @@
    "duracion_segundos": 2.73,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 25,
@@ -285,7 +410,12 @@
    "duracion_segundos": 2.84,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 26,
@@ -296,7 +426,12 @@
    "duracion_segundos": 2.13,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 27,
@@ -307,7 +442,12 @@
    "duracion_segundos": 1.8,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 28,
@@ -318,7 +458,12 @@
    "duracion_segundos": 2.63,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
   },
   {
    "indice": 29,
@@ -329,7 +474,75 @@
    "duracion_segundos": 1.77,
    "resolucion": "640x480",
    "probabilidad_lstm": 1.0,
-   "candidatos_evaluados": 12
+   "candidatos_evaluados": 12,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "corpus"
+  },
+  {
+   "indice": 30,
+   "palabra": "gracias",
+   "archivo": "30_gracias.webm",
+   "archivo_original": "20261129_220305_abel_972c55.webm",
+   "grabacion_local": true,
+   "duracion_segundos": 2.03,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "camara"
+  },
+  {
+   "indice": 31,
+   "palabra": "lejos",
+   "archivo": "31_lejos.webm",
+   "archivo_original": "20261129_215910_abel_847f37.webm",
+   "grabacion_local": true,
+   "duracion_segundos": 2.47,
+   "vocabularios": [
+    "32",
+    "35"
+   ],
+   "origen": "camara"
+  },
+  {
+   "indice": 32,
+   "palabra": "como estas",
+   "archivo": "32_como_estas.webm",
+   "archivo_original": "20261129_221517_abel_9c9d01.webm",
+   "grabacion_local": true,
+   "duracion_segundos": 3.17,
+   "vocabularios": [
+    "35"
+   ],
+   "origen": "camara"
+  },
+  {
+   "indice": 33,
+   "palabra": "estoy bien",
+   "archivo": "33_estoy_bien.webm",
+   "archivo_original": "20261129_224120_abel_5af6dd.webm",
+   "grabacion_local": true,
+   "duracion_segundos": 2.0,
+   "vocabularios": [
+    "35"
+   ],
+   "origen": "camara"
+  },
+  {
+   "indice": 34,
+   "palabra": "mas o menos",
+   "archivo": "34_mas_o_menos.webm",
+   "archivo_original": "20261129_224016_abel_b0f405.webm",
+   "grabacion_local": true,
+   "duracion_segundos": 2.43,
+   "vocabularios": [
+    "35"
+   ],
+   "origen": "camara"
   }
- ]
+ ],
+ "criterio_nuevas": "Palabras fuera del corpus: grabación del autor con la cámara del prototipo (.webm), la de duración mediana entre sus muestras."
 }

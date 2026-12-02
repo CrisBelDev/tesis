@@ -1905,3 +1905,10 @@ body:not(.modo-palabras) #progresoCaptura { display: none !important; }
 .dialogo-caja p { margin: 0 0 1.25rem; line-height: 1.5; }
 .dialogo-botones { display: flex; gap: 0.75rem; flex-wrap: wrap; }
 .dialogo-botones button[hidden] { display: none; }
+
+/* Selector de vocabulario (32 de la tesis / 35 del experimento) y origen de las cifras */
+.selector-vocabulario { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; color: inherit; }
+.selector-vocabulario .control-select { padding: 0.25rem 0.5rem; font-size: 0.8rem; width: auto; }
+.origen-cifras { margin-top: 0.4rem; font-size: 0.85rem; }
+.origen-cifras summary { cursor: pointer; color: var(--acento, #0f766e); font-weight: 600; }
+.origen-cifras p { margin: 0.4rem 0 0; max-width: 60ch; line-height: 1.45; }

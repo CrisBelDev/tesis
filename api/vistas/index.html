@@ -55,6 +55,13 @@
       </nav>
 
       <div class="acciones-barra">
+        <label class="selector-vocabulario" title="Vocabulario del modelo: el de la tesis (32 palabras) o el experimento de 35">
+          <span>Vocabulario</span>
+          <select id="selectorVocabulario" class="control-select">
+            <option value="32">32 palabras · tesis</option>
+            <option value="35">35 palabras · experimento</option>
+          </select>
+        </label>
         <span id="estadoSistema" class="estado-sistema" title="Estado del servidor y de los modelos">
           <span class="punto-estado"></span><span class="texto-estado">Conectando…</span>
         </span>
@@ -72,6 +79,7 @@
       <div>
         <h1>Análisis de video</h1>
         <p>Sube un video con una o varias señas y obtén las palabras reconocidas, su confianza y la verificación por palabra.</p>
+        <details class="origen-cifras"><summary>¿De dónde salen estas cifras?</summary><p data-origen-cifras>Cargando…</p></details>
       </div>
       <div class="ficha-modelos">
         <span class="ficha"><strong class="num-palabras">32</strong> palabras</span>
@@ -91,6 +99,7 @@
       <div>
         <h1>Traducción en vivo</h1>
         <p>Realiza las señas frente a la cámara: el sistema las traduce en tiempo real y te permite evaluar cada resultado.</p>
+        <details class="origen-cifras"><summary>¿De dónde salen estas cifras?</summary><p data-origen-cifras>Cargando…</p></details>
       </div>
       <div class="ficha-modelos">
         <span class="ficha"><strong class="num-palabras">32</strong> palabras</span>
@@ -418,7 +427,7 @@
       document.querySelectorAll("details[data-abierto-escritorio]").forEach((d) => { d.open = true; });
     }
   </script>
-  <script src="/estaticos/app.js?v=7.3"></script>
-  <script src="/estaticos/camara.js?v=3.8"></script>
+  <script src="/estaticos/app.js?v=7.4"></script>
+  <script src="/estaticos/camara.js?v=3.10"></script>
 </body>
 </html>
