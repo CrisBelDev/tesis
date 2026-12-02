@@ -149,7 +149,7 @@ async def metadatos():
         "vocabularios": resumen_vocabularios(),
         "modalidad_defecto": MODELO_DEFECTO,
         "modalidades_disponibles": {
-            "lstm": f"LSTM con manos + rostro y hombros ({VOCABULARIO_DEFECTO} palabras; el experimento lo fija modelos/oficial.json)",
+            "lstm": f"LSTM con manos + rostro y hombros ({VOCABULARIO_DEFECTO} palabras; el experimento lo fija modelos_32_tesis/oficial.json)",
             "st_gcn": f"ST-GCN, grafo de 53 nodos (manos + rostro y hombros, {VOCABULARIO_DEFECTO} palabras)",
             "comparacion": "Ejecución dual e independiente de ambos modelos con reporte comparativo",
         },
@@ -281,7 +281,7 @@ async def reiniciar_sesion_endpoint(
 
 @app.post("/camara/iniciar", summary="Iniciar una sesión de reconocimiento con la cámara")
 async def camara_iniciar(
-    modelo: str = Body("lstm", embed=True, description="'lstm', 'st_gcn', 'comparacion' o el nombre de un experimento (lstm_manos, lstm_mejorada…)"),
+    modelo: str = Body("lstm", embed=True, description="'lstm', 'st_gcn', 'comparacion' o la carpeta de un experimento (lstm_solo_manos, lstm_mejorada…)"),
     vocabulario: Optional[str] = Body(None, embed=True),
     confianza_minima: Optional[float] = Body(None, embed=True, ge=0.0, le=1.0),
     una_sena_por_pausa: bool = Body(True, embed=True, description="Una sola palabra por tramo entre pausas"),

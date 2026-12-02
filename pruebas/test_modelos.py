@@ -1,4 +1,4 @@
-"""Los modelos de modelos/ cargan, reproducen sus predicciones de control y coinciden en sus dos formatos."""
+"""Los modelos de modelos_32_tesis/ cargan, reproducen sus predicciones de control y coinciden en sus dos formatos."""
 
 import json
 
@@ -7,7 +7,7 @@ import pytest
 
 from conftest import RAIZ
 
-MODELOS = RAIZ / "modelos"
+MODELOS = RAIZ / "modelos_32_tesis"
 CARPETAS = sorted(d for d in MODELOS.iterdir() if (d / "pesos.npz").exists()) if MODELOS.exists() else []
 
 

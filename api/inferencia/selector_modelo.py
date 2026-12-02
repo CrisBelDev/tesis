@@ -1,8 +1,8 @@
 """Selector de predictores ('lstm', 'st_gcn', 'comparacion') por vocabulario.
 
-Cada vocabulario (32 palabras, estable, en modelos/; 35 palabras, experimento, en modelos_35/) trae su
+Cada vocabulario (32 palabras, estable, en modelos_32_tesis/; 35 palabras, en modelos_35_experimento/) trae su
 oficial.json, que dice qué experimento ocupa la casilla «lstm» y cuál la «st_gcn». También se puede
-pedir un experimento por su nombre (p. ej. 'lstm_manos', 'lstm_mejorada') si está en la carpeta.
+pedir un experimento por el nombre de su carpeta (p. ej. 'lstm_solo_manos', 'lstm_3capas_atencion').
 """
 
 import json

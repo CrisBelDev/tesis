@@ -1,0 +1,11 @@
+{
+ "lstm": "lstm_definitivo",
+ "st_gcn": "gnn_stgcn",
+ "criterio": "mejor val_accuracy (validación), nunca el conjunto de prueba",
+ "val_accuracy": {
+  "lstm_solo_manos": 0.7843642830848694,
+  "lstm_definitivo": 0.8230240345001221,
+  "lstm_3capas_atencion": 0.8195876479148865,
+  "gnn_stgcn": 0.7654638886451721
+ }
+}

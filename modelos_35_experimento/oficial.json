@@ -1,0 +1,16 @@
+{
+ "lstm": "lstm_3capas_atencion",
+ "st_gcn": "gnn_stgcn",
+ "criterio": "elección manual para el prototipo de 35 palabras: la LSTM elegida por val_accuracy (lstm_rostro_hombros) bajó a 77.70 % en el conjunto de prueba (McNemar contra la LSTM de 32 palabras p = 0.02) y se usa lstm_3capas_atencion (82.16 %). Esta elección se hizo viendo el conjunto de prueba: el resultado de la tesis es el modelo de 32 palabras (documentacion/informe_32_palabras, etiqueta git tesis-32-palabras).",
+ "criterio_colab": "mejor val_accuracy (validación), nunca el conjunto de prueba",
+ "eleccion_colab": {
+  "lstm": "lstm_rostro_hombros",
+  "st_gcn": "gnn_stgcn"
+ },
+ "val_accuracy": {
+  "lstm_solo_manos": 0.8155864477157593,
+  "lstm_rostro_hombros": 0.845678985118866,
+  "lstm_3capas_atencion": 0.8387345671653748,
+  "gnn_stgcn": 0.7970678806304932
+ }
+}

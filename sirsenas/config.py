@@ -26,7 +26,7 @@ def _ruta(var, defecto):
 DATOS = _ruta("SIRSENAS_DATOS", RAIZ / "datos")
 TRABAJO = _ruta("SIRSENAS_TRABAJO", RAIZ / "trabajo")
 TENSORES = _ruta("SIRSENAS_TENSORES", TRABAJO / "tensores")
-MODELOS = _ruta("SIRSENAS_MODELOS", RAIZ / "modelos")
+MODELOS = _ruta("SIRSENAS_MODELOS", RAIZ / "modelos_32_tesis")
 
 D_LANDMARKS = TRABAJO / "landmarks"          # un .npz por video del corpus
 D_ENTRENADOS = TRABAJO / "modelos"           # pesos durante el entrenamiento

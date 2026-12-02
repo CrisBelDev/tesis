@@ -1,5 +1,7 @@
 r"""
-Instala en modelos\ los modelos que salen de un entrenamiento (Colab o local): modelos_sirsenas.zip.
+Instala en modelos_importados\ los modelos que salen de un entrenamiento (Colab o local): modelos_sirsenas.zip.
+No toca modelos_32_tesis\ (modelo de la tesis) ni modelos_35_experimento\; para usar los nuevos en la API,
+apunta SIRSENAS_MODELOS a esa carpeta o pásala con --destino.
 
     .venv\Scripts\python.exe herramientas\importar_modelos.py ruta\a\modelos_sirsenas.zip
 
@@ -8,7 +10,7 @@ Pasos:
 2. Comprueba cada modelo: reconstruye la arquitectura, carga pesos.npz y verifica que reproduce sus
    predicciones de control. Si alguno falla, no se instala nada.
 3. Vuelve a generar modelo.keras con la versión de Keras de este equipo (y lo verifica).
-4. Mueve los modelos actuales a modelos_respaldo\<fecha>\ y deja los nuevos en modelos\.
+4. Si el destino ya tiene modelos, los mueve a modelos_respaldo\<fecha>\ y deja los nuevos en el destino.
 """
 
 import argparse
@@ -32,7 +34,7 @@ from sirsenas.catalogo import EXPERIMENTOS, ModeloEntrenado, exportar_keras  # n
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("zip", type=Path, help="modelos_sirsenas.zip descargado de Colab o generado por entrenar_local.ps1")
-    ap.add_argument("--destino", type=Path, default=C.MODELOS)
+    ap.add_argument("--destino", type=Path, default=RAIZ / "modelos_importados")
     a = ap.parse_args()
     if not a.zip.exists():
         sys.exit(f"No existe {a.zip}")

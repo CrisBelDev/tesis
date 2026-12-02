@@ -6,9 +6,9 @@ from pathlib import Path
 
 RAIZ_PROYECTO = Path(__file__).resolve().parent.parent          # F:\simulacion3
 
-# Modelos entrenados en Colab (modelos_sirsenas.zip descomprimido en simulacion3/modelos/):
+# Modelos entrenados en Colab. modelos_32_tesis/ es el modelo estable de la tesis (32 palabras):
 #   oficial.json dice qué experimento ocupa la casilla «lstm» y cuál la «st_gcn» del prototipo.
-DIRECTORIO_MODELOS = Path(os.getenv("SIRSENAS_MODELOS", str(RAIZ_PROYECTO / "modelos")))
+DIRECTORIO_MODELOS = Path(os.getenv("SIRSENAS_MODELOS", str(RAIZ_PROYECTO / "modelos_32_tesis")))
 RUTA_OFICIAL = DIRECTORIO_MODELOS / "oficial.json"
 
 
@@ -38,9 +38,9 @@ RUTA_CLASES = _ruta_clases()
 RUTA_MODELO_MANOS_WEB = RAIZ_PROYECTO / "datos" / "mediapipe" / "hand_landmarker.task"
 RUTA_MODELO_POSE_WEB = RAIZ_PROYECTO / "datos" / "mediapipe" / "pose_landmarker_full.task"
 
-# Dos vocabularios: el modelo estable de la tesis (32 palabras, modelos/) se carga por defecto y el
-# experimento posterior de 35 palabras (modelos_35/) se puede elegir. Cada uno trae su oficial.json.
-DIRECTORIO_MODELOS_35 = Path(os.getenv("SIRSENAS_MODELOS_35", str(RAIZ_PROYECTO / "modelos_35")))
+# Dos vocabularios: el modelo estable de la tesis (32 palabras, modelos_32_tesis/) se carga por defecto y el
+# experimento posterior de 35 palabras (modelos_35_experimento/) se puede elegir. Cada uno trae su oficial.json.
+DIRECTORIO_MODELOS_35 = Path(os.getenv("SIRSENAS_MODELOS_35", str(RAIZ_PROYECTO / "modelos_35_experimento")))
 
 
 def _clases_de(directorio: Path) -> Path:
